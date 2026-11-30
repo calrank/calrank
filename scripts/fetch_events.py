@@ -247,43 +247,20 @@ def fetch_roadrun_deadline(detail_url: str) -> str | None:
     return None
 
 
-def roadrun_next_year_params() -> dict:
-    """내년 1월 1일(한국 시간)부터의 목록. 기본 목록은 올해 말까지만 보여 줘서 내년 대회가 통째로 빠졌다.
-    로드런 '전체일정' 주소(list.php?today=<초 단위 시각>&todays=Y)의 today 값을 내년 1월 1일 0시(KST)로 바꾼 것이다."""
+def roadrun_next_year_form() -> dict:
+    """내년 목록. 로드런 검색 폼은 주소를 바꾸지 않고 POST 로 년도(syear_key)를 보낸다.
+    기본 목록은 올해 말까지만 보여 줘서 내년 대회가 통째로 빠졌다. (2026-11-30 폼 구조를 직접 확인)"""
     from datetime import timezone, timedelta
-    kst = timezone(timedelta(hours=9))
-    y = datetime.now(kst).year + 1
-    return {"today": int(datetime(y, 1, 1, tzinfo=kst).timestamp()), "todays": "Y"}
-
-
-def _roadrun_probe():
-    """임시 진단: 로드런 검색 폼의 전송 방식과 필드 이름·값을 로그에 찍는다(확인 뒤 지운다)."""
-    try:
-        r = requests.get(ROADRUN_URL, timeout=15, headers=HEADERS)
-        r.encoding = r.apparent_encoding
-        sp = BeautifulSoup(r.text, "html.parser")
-        for f in sp.find_all("form"):
-            print("  [probe] form action=%r method=%r" % (f.get("action"), f.get("method")))
-            for el in f.find_all(["select", "input"]):
-                if el.name == "select":
-                    opts = [(o.get("value"), o.get_text(strip=True)) for o in el.find_all("option")][:14]
-                    print("  [probe]   select name=%r options=%s" % (el.get("name"), opts))
-                else:
-                    print("  [probe]   input name=%r type=%r value=%r" % (el.get("name"), el.get("type"), el.get("value")))
-        for sc in sp.find_all("script"):
-            t = sc.get_text()
-            if "year" in t.lower() or "submit" in t.lower():
-                print("  [probe] script:", t.strip()[:300].replace("\n", " "))
-    except Exception as exc:
-        print("  [probe] 실패:", exc)
+    y = datetime.now(timezone(timedelta(hours=9))).year + 1
+    return {"course1_key": "", "syoil_key": "", "take_key": "", "area_key": "", "syear_key": str(y),
+            "smonth_key": "", "search_f": "", "search_k": ""}
 
 
 def fetch_roadrun() -> list[dict]:
-    _roadrun_probe()
     events = _fetch_roadrun_page(None)
     seen = {e["id"] for e in events}
     try:
-        extra = _fetch_roadrun_page(roadrun_next_year_params())
+        extra = _fetch_roadrun_page(roadrun_next_year_form())
     except Exception as exc:  # 내년 목록이 막혀도 기본 목록 수집은 유지한다
         print(f"  [roadrun] 내년 목록 수집 실패: {exc}")
         extra = []
@@ -292,8 +269,11 @@ def fetch_roadrun() -> list[dict]:
     return events + added
 
 
-def _fetch_roadrun_page(params: dict | None) -> list[dict]:
-    resp = requests.get(ROADRUN_URL, params=params, timeout=15, headers=HEADERS)
+def _fetch_roadrun_page(form: dict | None) -> list[dict]:
+    if form:
+        resp = requests.post(ROADRUN_URL, data=form, timeout=15, headers=HEADERS)
+    else:
+        resp = requests.get(ROADRUN_URL, timeout=15, headers=HEADERS)
     resp.encoding = resp.apparent_encoding
     soup = BeautifulSoup(resp.text, "html.parser")
 
