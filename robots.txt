@@ -22,5 +22,6 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
+Sitemap: https://calrank.kr/sitemap-core.xml
 Sitemap: https://calrank.kr/sitemap.xml
 Sitemap: https://calrank.kr/sitemap-events.xml

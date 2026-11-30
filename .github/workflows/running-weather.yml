@@ -42,10 +42,13 @@ jobs:
         # 단계를 하나씩 적으면 또 빠뜨린다 — 한 벌로 묶어 둔 것을 쓴다.
         run: python scripts/sync_all.py
 
+      - name: Core sitemap
+        run: python scripts/build_core_sitemap.py
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add running-weather.html running-weather.json sitemap.xml
+          git add running-weather.html running-weather.json sitemap.xml sitemap-core.xml
           git diff --staged --quiet || git commit -m "chore: update running weather"
           git push
