@@ -19061,8 +19061,7 @@
       "하프",
       "10km",
       "5km",
-      "패밀리런",
-      "하프 · 10km · 5km · 패밀리런"
+      "패밀리런"
     ],
     "organizer": "대전시 중구 육상연맹",
     "organizerPhone": "042-255-7917",
@@ -19135,8 +19134,7 @@
     "region": "경기",
     "distances": [
       "하프",
-      "10km",
-      "하프 · 10km"
+      "10km"
     ],
     "organizer": "경기도",
     "organizerPhone": null,
@@ -19324,8 +19322,7 @@
     "region": "경북",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "굿피플",
     "organizerPhone": "00-1600-3949",
@@ -19350,8 +19347,7 @@
     "distances": [
       "50k",
       "34k",
-      "21k",
-      "50km · 34km · 21km"
+      "21k"
     ],
     "organizer": "에코라인",
     "organizerPhone": "010-5605-9059",
@@ -19446,7 +19442,6 @@
       "하프",
       "10km",
       "5km",
-      "풀 · 하프 · 10km · 5km",
       "풀코스"
     ],
     "organizer": "부여군마라톤연합회",
@@ -19817,8 +19812,7 @@
     "region": "전남",
     "distances": [
       "하프",
-      "10km",
-      "하프 · 10km"
+      "10km"
     ],
     "organizer": "일레븐브리지마라톤조직위원회",
     "organizerPhone": "061-921-6600",
@@ -20231,8 +20225,7 @@
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "아산시 마라톤 협회",
     "organizerPhone": "041-543-4592",
@@ -20304,8 +20297,7 @@
     "region": "서울",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "(사)대한생활체육마라톤협회",
     "organizerPhone": "00-1644-4219",
@@ -20330,8 +20322,7 @@
     "distances": [
       "10km",
       "5km",
-      "5km 슬로조깅",
-      "10km · 5km"
+      "5km 슬로조깅"
     ],
     "organizer": "사상구청,사상구체육회",
     "organizerPhone": "051-310-4128",
@@ -20381,8 +20372,7 @@
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "과천시체육회",
     "organizerPhone": "031-575-7243",
@@ -20453,8 +20443,7 @@
     "region": "서울",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "송파구육상연맹",
     "organizerPhone": "010-5071-3432",
@@ -20478,8 +20467,7 @@
     "region": "경남",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "배내골 주민자치위원회",
     "organizerPhone": "070-7766-1238",
@@ -20717,8 +20705,7 @@
     "distances": [
       "하프",
       "14km",
-      "7km",
-      "하프 · 14km · 7km"
+      "7km"
     ],
     "organizer": "청양군육상연맹",
     "organizerPhone": "010-4401-2829",
@@ -20792,8 +20779,7 @@
       "하프",
       "10km",
       "5km",
-      "5km 가족달리기",
-      "하프 · 10km · 5km · 5km 가족달리기"
+      "5km 가족달리기"
     ],
     "organizer": "경기신문",
     "organizerPhone": "010-4573-3330",
@@ -20814,11 +20800,10 @@
     "date": "2026-11-08",
     "time": "미확인",
     "location": "강남구 대치유수지 체육공원",
-    "region": "서울",
+    "region": "전국",
     "distances": [
       "하프",
-      "10km",
-      "하프 · 10km"
+      "10km"
     ],
     "organizer": "강남구육상연맹",
     "organizerPhone": "010-6364-4749",
@@ -20842,8 +20827,7 @@
     "region": "서울",
     "distances": [
       "10km",
-      "6.1km",
-      "10km · 6.1km"
+      "6.1km"
     ],
     "organizer": "민주화운동기념사업회",
     "organizerPhone": "031-575-7243",
@@ -20936,8 +20920,7 @@
     "region": "경기",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "안성시 체육회 / 경인일보",
     "organizerPhone": "010-3482-6615",
@@ -20987,8 +20970,7 @@
       "10km",
       "5km",
       "3km(학생부)",
-      "5인1조(10km)",
-      "10km · 5km · 3km(학생부) · 5인1조(10km)"
+      "5인1조(10km)"
     ],
     "organizer": "안산시체육회/안산시육상연맹",
     "organizerPhone": "031-339-6338",
@@ -21297,8 +21279,7 @@
     "distances": [
       "10km",
       "5km",
-      "3km(가족런)",
-      "10km · 5km · 3km"
+      "3km(가족런)"
     ],
     "organizer": "롯데마트, 롯데슈퍼, 기아대책",
     "organizerPhone": "070-8656-9035",
@@ -21322,8 +21303,7 @@
     "region": "충북",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "스타콜 & 롤링스톤 코리아",
     "organizerPhone": "010-7708-4382",
@@ -21647,8 +21627,7 @@
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "국제신문",
     "organizerPhone": "00-1522-4897",
@@ -21746,8 +21725,7 @@
     "region": "경기",
     "distances": [
       "하프",
-      "10km",
-      "하프 · 10km"
+      "10km"
     ],
     "organizer": "가민,러너블",
     "organizerPhone": "02-2031-1935",
@@ -21796,7 +21774,6 @@
     "distances": [
       "20km",
       "10km",
-      "29km · 9km",
       "29km"
     ],
     "organizer": "{사}소아암환우돕기 조직위",
@@ -21849,7 +21826,6 @@
       "하프",
       "10km",
       "4.4km",
-      "풀 · 하프 · 10km · 4.4km",
       "풀코스"
     ],
     "organizer": "전국마라톤협회",
@@ -21922,8 +21898,7 @@
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "고창군체육회",
     "organizerPhone": "063-561-5211",
@@ -21949,8 +21924,7 @@
       "16km",
       "36km",
       "16km/36km",
-      "51.8km",
-      "16km · 36km · 47km"
+      "51.8km"
     ],
     "organizer": "한국백혈병소아암협회/시유케이컴",
     "organizerPhone": "00-1899-8610",
@@ -21998,8 +21972,7 @@
     "distances": [
       "10km",
       "5km",
-      "15km",
-      "15km · 10km"
+      "15km"
     ],
     "organizer": "나눔레이스조직위원회",
     "organizerPhone": "02-2135-1297",
@@ -22025,8 +21998,7 @@
       "10km",
       "5km",
       "가족코스",
-      "건강코스",
-      "10km · 5km · 가족런"
+      "건강코스"
     ],
     "organizer": "대전서구육상연맹/중걷마런",
     "organizerPhone": "042-543-5210",
@@ -22076,7 +22048,6 @@
       "하프",
       "10km",
       "6km코스",
-      "풀 · 하프 · 10km · 6km코스",
       "풀코스"
     ],
     "organizer": "손기정기념재단",
@@ -22101,8 +22072,7 @@
     "region": "경남",
     "distances": [
       "하프",
-      "10km",
-      "하프 · 10km"
+      "10km"
     ],
     "organizer": "창원시육상연맹",
     "organizerPhone": "070-4443-4392",
@@ -22148,8 +22118,7 @@
     "location": "뚝섬한강공원 수변무대 앞 광장",
     "region": "서울",
     "distances": [
-      "5km",
-      "5km (비경쟁 마라톤)"
+      "5km"
     ],
     "organizer": "에코나우",
     "organizerPhone": "02-556-3012",
@@ -22173,8 +22142,7 @@
     "region": "대구",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "영남일보",
     "organizerPhone": "00-1600-3949",
@@ -22223,8 +22191,7 @@
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "(사)행복한가게",
     "organizerPhone": "02-877-3335",
@@ -22251,8 +22218,7 @@
       "10km",
       "5km",
       "WALK 5km",
-      "WALK 10km",
-      "하프 · 10km · 5km · WALK 5km · WALK 10km"
+      "WALK 10km"
     ],
     "organizer": "인천광역시연수구걷기협회",
     "organizerPhone": "070-4098-1114",
@@ -22320,8 +22286,7 @@
     "region": "부산",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "굿피플",
     "organizerPhone": "00-1600-3949",
@@ -22342,12 +22307,11 @@
     "date": "2026-11-21",
     "time": "미확인",
     "location": "남해공설운동장",
-    "region": "경남",
+    "region": "전국",
     "distances": [
       "풀",
       "30km",
-      "12km",
-      "풀 · 30km · 12km"
+      "12km"
     ],
     "organizer": "주식회사 락앤런",
     "organizerPhone": "063-353-2025",
@@ -22373,8 +22337,7 @@
       "10km",
       "5km",
       "10k 커플런",
-      "10k 단체전(5인1조)",
-      "10km · 5km · 10k 커플런 · 10k 단체전(5인1조)"
+      "10k 단체전(5인1조)"
     ],
     "organizer": "주식회사 세정",
     "organizerPhone": "010-8017-1833",
@@ -22521,8 +22484,7 @@
     "region": "서울",
     "distances": [
       "하프",
-      "10km",
-      "하프 · 10km"
+      "10km"
     ],
     "organizer": "서울신문/ 아식스",
     "organizerPhone": "02-785-1915",
@@ -22621,8 +22583,7 @@
     "distances": [
       "5km",
       "19km",
-      "27km",
-      "20km · 15km · 5km"
+      "27km"
     ],
     "organizer": "경남관광재단",
     "organizerPhone": "070-4443-4392",
@@ -22830,8 +22791,7 @@
     "region": "서울",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "ZEISS/런코리아",
     "organizerPhone": "00-1566-1936",
@@ -22852,12 +22812,11 @@
     "date": "2026-11-22",
     "time": "미확인",
     "location": "(영등포) 영롱이 억새구장",
-    "region": "서울",
+    "region": "전국",
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "세계일보, (사)한국마라톤연맹",
     "organizerPhone": "02-2647-4488",
@@ -23049,7 +23008,6 @@
       "풀",
       "10km",
       "5km",
-      "풀 · 10km · 5km",
       "풀코스"
     ],
     "organizer": "인천시,대한육상경기연맹",
@@ -23122,8 +23080,7 @@
     "region": "경기",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "나눔레이스조직위원회",
     "organizerPhone": "02-2135-1297",
@@ -23171,8 +23128,7 @@
     "distances": [
       "10km",
       "100m",
-      "200m",
-      "10km · 100m · 200m"
+      "200m"
     ],
     "organizer": "대구광역시체육회",
     "organizerPhone": "010-3503-4558",
@@ -23366,8 +23322,7 @@
     "region": "서울",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "사우나 민족",
     "organizerPhone": "02-111-1111",
@@ -23391,8 +23346,7 @@
     "region": "광주",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "전남광주통합특별시 서구",
     "organizerPhone": "063-535-0495",
@@ -23418,7 +23372,6 @@
       "7km코스",
       "3.5km코스",
       "패밀리런",
-      "7km코스 · 3.5km코스",
       "5km",
       "7km",
       "3.5km"
@@ -23445,8 +23398,7 @@
     "region": "서울",
     "distances": [
       "10km",
-      "5km",
-      "10km · 5km"
+      "5km"
     ],
     "organizer": "가톨릭평화방송/런코리아",
     "organizerPhone": "00-1566-1936",
@@ -23607,8 +23559,7 @@
       "10km",
       "5km",
       "5km가족부(2인1조)",
-      "10km 단체전(3인1조)",
-      "10km · 5km"
+      "10km 단체전(3인1조)"
     ],
     "organizer": "대흥리마을공동체,정읍시공동체협",
     "organizerPhone": "010-4654-0495",
@@ -23658,8 +23609,7 @@
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "강원도민일보, 원주시육상연맹",
     "organizerPhone": "031-821-9951",
@@ -23720,8 +23670,7 @@
     "distances": [
       "하프",
       "10km",
-      "5km",
-      "하프 · 10km · 5km"
+      "5km"
     ],
     "organizer": "서울육상연맹",
     "organizerPhone": "00-1600-4525",
@@ -23792,7 +23741,8 @@
     "distances": [
       "5km",
       "10km",
-      "10km,5km"
+      "10km,5km",
+      "10km · 5km"
     ],
     "organizer": "(사)행복한가게",
     "organizerPhone": null,
@@ -23828,6 +23778,7 @@
       "하프",
       "10km",
       "5km",
+      "하프 · 10km · 5km",
       "하프,10km,5km"
     ],
     "organizer": "(사)대한생활체육회",
@@ -23853,6 +23804,7 @@
     "distances": [
       "5km",
       "12km",
+      "5km · 12km",
       "5km,12km"
     ],
     "organizer": "전국마라톤협회",
@@ -23927,6 +23879,7 @@
       "10km",
       "5km",
       "마니아",
+      "하프 · 10km · 5km",
       "하프,10km,5km,마니아"
     ],
     "organizer": "스포테인",
@@ -24026,6 +23979,7 @@
     "distances": [
       "23K",
       "10K",
+      "23K · 10K",
       "23K,10K"
     ],
     "organizer": "완주군/완주군체육회",
@@ -24073,7 +24027,8 @@
     "region": "충남",
     "distances": [
       "10km",
-      "5km"
+      "5km",
+      "10km · 5km"
     ],
     "organizer": "천안시체육회, 대전일보사",
     "organizerPhone": "042-335-2543",
@@ -24112,6 +24067,52 @@
     "applyUrl": "https://cltoo.com/ko/product/341"
   },
   {
+    "id": "rw-2026-월드-레코드-국제-마라톤-축제-with-사웨-2026-12-05",
+    "sport": "marathon",
+    "sportLabel": "마라톤",
+    "name": "2026 월드 레코드 국제 마라톤 축제 with 사웨",
+    "date": "2026-12-05",
+    "time": "미확인",
+    "location": "충남",
+    "region": "충남",
+    "distances": [
+      "14km"
+    ],
+    "organizer": null,
+    "organizerPhone": null,
+    "regDeadline": "2026-09-20",
+    "regClosed": null,
+    "lat": null,
+    "lng": null,
+    "saves": 0,
+    "savesTrend7d": 0,
+    "sourceUrl": "https://runningwikii.com/",
+    "applyUrl": "https://runningwikii.com/entry/world-record-marathon-sawe/"
+  },
+  {
+    "id": "rw-2026-허그런-2026-12-05",
+    "sport": "marathon",
+    "sportLabel": "마라톤",
+    "name": "2026 허그런",
+    "date": "2026-12-05",
+    "time": "미확인",
+    "location": "서울",
+    "region": "서울",
+    "distances": [
+      "10km · 5km"
+    ],
+    "organizer": null,
+    "organizerPhone": null,
+    "regDeadline": "2026-11-08",
+    "regClosed": null,
+    "lat": null,
+    "lng": null,
+    "saves": 0,
+    "savesTrend7d": 0,
+    "sourceUrl": "https://runningwikii.com/",
+    "applyUrl": "https://runningwikii.com/entry/hug-run-2026/"
+  },
+  {
     "id": "rm-황영조-로드레이스-2026-12-06",
     "sport": "marathon",
     "sportLabel": "마라톤",
@@ -24123,7 +24124,8 @@
     "distances": [
       "10km",
       "하프",
-      "하프,10km"
+      "하프,10km",
+      "하프 · 10km"
     ],
     "organizer": "인천광역시육상연맹",
     "organizerPhone": "00-1866-1718",
@@ -24158,6 +24160,7 @@
     "distances": [
       "풀",
       "10km",
+      "풀 · 10km",
       "풀코스",
       "풀,10km"
     ],
@@ -24208,6 +24211,7 @@
       "하프",
       "10km",
       "5km",
+      "하프 · 10km · 5km",
       "하프,10km,5km"
     ],
     "organizer": "양산시체육회, 양산육상연맹",
@@ -24267,7 +24271,8 @@
     "distances": [
       "10km",
       "5km",
-      "10km,5km"
+      "10km,5km",
+      "10km · 5km"
     ],
     "organizer": "런앤런",
     "organizerPhone": "02-2632-0912",
@@ -24304,6 +24309,7 @@
       "5km",
       "5km가족.커플부(2인1조)",
       "10km 단체전(3인1조)",
+      "10km · 5km",
       "10km,5km,5km가족.커플부(2인1조),10km 단체전(3인1조)"
     ],
     "organizer": "정읍시육상연맹",
@@ -24439,6 +24445,7 @@
       "10km",
       "5km",
       "걷기",
+      "10km · 5km · 걷기",
       "10km,5km,걷기"
     ],
     "organizer": "소풍",
@@ -24465,7 +24472,8 @@
       "하프",
       "10km",
       "5km",
-      "하프,10km,5km"
+      "하프,10km,5km",
+      "하프 · 10km · 5km"
     ],
     "organizer": "(사)한국유튜브방송협회",
     "organizerPhone": "02-336-1588",
@@ -24501,6 +24509,7 @@
       "하프",
       "10km",
       "5km",
+      "하프 · 10km · 5km",
       "하프,10km,5km"
     ],
     "organizer": "새마펄스",
@@ -24528,6 +24537,7 @@
       "5km",
       "15km",
       "28km",
+      "10km · 5km · 15km · 28km",
       "10km,5km,15km,28km"
     ],
     "organizer": "연합뉴스,하남시,한국체육대학교",
@@ -24553,6 +24563,7 @@
     "distances": [
       "10km",
       "5km",
+      "10km · 5km",
       "10km,5km"
     ],
     "organizer": "채널A",
@@ -24577,7 +24588,8 @@
     "region": "강원",
     "distances": [
       "15km",
-      "7.5km"
+      "7.5km",
+      "15km · 7.5km · 100m"
     ],
     "organizer": "평창관광문화재단",
     "organizerPhone": "033-832-7001",
@@ -24602,6 +24614,7 @@
     "distances": [
       "10km",
       "5km",
+      "10km · 5km",
       "10km,5km"
     ],
     "organizer": "화성시러닝크루연맹",
@@ -24655,6 +24668,7 @@
       "하프",
       "10km",
       "5km",
+      "풀 · 하프 · 10km · 5km",
       "풀코스",
       "풀,하프,10km,5km"
     ],
@@ -24707,6 +24721,7 @@
       "하프",
       "10km",
       "5km",
+      "하프 · 10km · 5km",
       "하프,10km,5km"
     ],
     "organizer": "기호일보, 로드스포츠",
@@ -24776,13 +24791,13 @@
     "date": "2026-12-13",
     "time": "미확인",
     "location": "일자산보훈병원앞",
-    "region": "",
+    "region": "서울",
     "distances": [
       "8km · 4km"
     ],
     "organizer": null,
     "organizerPhone": null,
-    "regDeadline": null,
+    "regDeadline": "2026-12-09",
     "regClosed": null,
     "lat": null,
     "lng": null,
@@ -24803,7 +24818,8 @@
     "distances": [
       "하프",
       "10km",
-      "5km"
+      "5km",
+      "하프 · 10km · 5km"
     ],
     "organizer": "(사)재한다문화총연합회",
     "organizerPhone": "02-2636-7775",
@@ -24834,12 +24850,13 @@
     "date": "2026-12-19",
     "time": "미확인",
     "location": "금산세계인삼엑스포주차장",
-    "region": "전국",
+    "region": "충남",
     "distances": [
       "풀",
       "10km",
       "4km",
-      "20km"
+      "20km",
+      "풀 · 20km · 10km · 4km"
     ],
     "organizer": "전국마라톤협회",
     "organizerPhone": "042- 638-1080",
@@ -24889,6 +24906,29 @@
     }
   },
   {
+    "id": "rw-2026-슬로우런마라톤-2026-12-20",
+    "sport": "marathon",
+    "sportLabel": "마라톤",
+    "name": "2026 슬로우런마라톤",
+    "date": "2026-12-20",
+    "time": "미확인",
+    "location": "서울",
+    "region": "서울",
+    "distances": [
+      "10km · 5km"
+    ],
+    "organizer": null,
+    "organizerPhone": null,
+    "regDeadline": "2026-11-30",
+    "regClosed": null,
+    "lat": null,
+    "lng": null,
+    "saves": 0,
+    "savesTrend7d": 0,
+    "sourceUrl": "https://runningwikii.com/",
+    "applyUrl": "https://runningwikii.com/entry/slow-run-marathon-2026/"
+  },
+  {
     "id": "rm-코리아-시즌-레이스-2026-12-26",
     "sport": "marathon",
     "sportLabel": "마라톤",
@@ -24901,6 +24941,7 @@
       "5km",
       "10km",
       "하프",
+      "하프 · 10km · 5km",
       "하프,10km,5km"
     ],
     "organizer": "(사)한국경비원협회중앙회",
