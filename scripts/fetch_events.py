@@ -172,7 +172,10 @@ def parse_date_cell(text: str) -> str | None:
     if not m:
         return None
     month, day = int(m.group(1)), int(m.group(2))
-    year = guess_year(month, day)
+    # 로드런 목록은 날짜 칸 첫 줄에 연도(2027 등)를 적는다. 있으면 그대로 쓴다.
+    # 월/일만으로 추정하면 내년 9월 대회가 올해(지난) 9월로 잘못 들어간다.
+    ym = re.search(r"(20\d{2})\s*\n?\s*" + re.escape(m.group(0)), text)
+    year = int(ym.group(1)) if ym else guess_year(month, day)
     return f"{year:04d}-{month:02d}-{day:02d}"
 
 
@@ -244,8 +247,30 @@ def fetch_roadrun_deadline(detail_url: str) -> str | None:
     return None
 
 
+def roadrun_next_year_params() -> dict:
+    """내년 1월 1일(한국 시간)부터의 목록. 기본 목록은 올해 말까지만 보여 줘서 내년 대회가 통째로 빠졌다.
+    로드런 '전체일정' 주소(list.php?today=<초 단위 시각>&todays=Y)의 today 값을 내년 1월 1일 0시(KST)로 바꾼 것이다."""
+    from datetime import timezone, timedelta
+    kst = timezone(timedelta(hours=9))
+    y = datetime.now(kst).year + 1
+    return {"today": int(datetime(y, 1, 1, tzinfo=kst).timestamp()), "todays": "Y"}
+
+
 def fetch_roadrun() -> list[dict]:
-    resp = requests.get(ROADRUN_URL, timeout=15, headers=HEADERS)
+    events = _fetch_roadrun_page(None)
+    seen = {e["id"] for e in events}
+    try:
+        extra = _fetch_roadrun_page(roadrun_next_year_params())
+    except Exception as exc:  # 내년 목록이 막혀도 기본 목록 수집은 유지한다
+        print(f"  [roadrun] 내년 목록 수집 실패: {exc}")
+        extra = []
+    added = [e for e in extra if e["id"] not in seen]
+    print(f"  [roadrun] 기본 목록 {len(events)}건 + 내년 목록 {len(added)}건 추가")
+    return events + added
+
+
+def _fetch_roadrun_page(params: dict | None) -> list[dict]:
+    resp = requests.get(ROADRUN_URL, params=params, timeout=15, headers=HEADERS)
     resp.encoding = resp.apparent_encoding
     soup = BeautifulSoup(resp.text, "html.parser")
 
