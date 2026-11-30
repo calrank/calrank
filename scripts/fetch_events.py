@@ -256,7 +256,30 @@ def roadrun_next_year_params() -> dict:
     return {"today": int(datetime(y, 1, 1, tzinfo=kst).timestamp()), "todays": "Y"}
 
 
+def _roadrun_probe():
+    """임시 진단: 로드런 검색 폼의 전송 방식과 필드 이름·값을 로그에 찍는다(확인 뒤 지운다)."""
+    try:
+        r = requests.get(ROADRUN_URL, timeout=15, headers=HEADERS)
+        r.encoding = r.apparent_encoding
+        sp = BeautifulSoup(r.text, "html.parser")
+        for f in sp.find_all("form"):
+            print("  [probe] form action=%r method=%r" % (f.get("action"), f.get("method")))
+            for el in f.find_all(["select", "input"]):
+                if el.name == "select":
+                    opts = [(o.get("value"), o.get_text(strip=True)) for o in el.find_all("option")][:14]
+                    print("  [probe]   select name=%r options=%s" % (el.get("name"), opts))
+                else:
+                    print("  [probe]   input name=%r type=%r value=%r" % (el.get("name"), el.get("type"), el.get("value")))
+        for sc in sp.find_all("script"):
+            t = sc.get_text()
+            if "year" in t.lower() or "submit" in t.lower():
+                print("  [probe] script:", t.strip()[:300].replace("\n", " "))
+    except Exception as exc:
+        print("  [probe] 실패:", exc)
+
+
 def fetch_roadrun() -> list[dict]:
+    _roadrun_probe()
     events = _fetch_roadrun_page(None)
     seen = {e["id"] for e in events}
     try:
