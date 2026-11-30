@@ -13,6 +13,8 @@
   function el(t, c, x) { var e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; }
   function ago(iso) { var d = Math.floor((Date.now() - new Date(iso)) / 864e5); return d <= 0 ? "오늘" : d + "일 전"; }
   function mark(s) { try { if (typeof window.calrankEvt === "function") window.calrankEvt("step", s); } catch (e) { /* 무시 */ } }
+  // 카드가 화면에 절반 이상 보이면 한 번 센다(gu-view). 못 본 건지, 보고도 안 누른 건지 가르는 분모다.
+  (function () { try { var t = sec; if (!t || !("IntersectionObserver" in window)) return; var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); mark("gu-view"); } }, { threshold: 0.5 }); io.observe(t); } catch (e) { /* 무시 */ } })();
   function load() { CalrankAuth.rpc("gear_use_summary", { p_gear: id }).then(function (r) { var d = r && !r.error && Array.isArray(r.data) ? r.data[0] : null; last = d || { good_n: 0, bad_n: 0, long_n: 0 }; paint(last); }); }
   function say(t) { var p = sec.querySelector(".gu-msg"); if (p) p.textContent = t; }
   function send(ans) {

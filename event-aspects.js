@@ -17,6 +17,8 @@
     });
   }
   function mark(s) { try { if (typeof window.calrankEvt === "function") window.calrankEvt("step", s); } catch (e) { /* 무시 */ } }
+  // 카드가 화면에 절반 이상 보이면 한 번 센다(ea-view). 못 본 건지, 보고도 안 누른 건지 가르는 분모다.
+  (function () { try { var t = box; if (!t || !("IntersectionObserver" in window)) return; var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); mark("ea-view"); } }, { threshold: 0.5 }); io.observe(t); } catch (e) { /* 무시 */ } })();
   function say(x) { var p = box.querySelector(".asp-msg"); if (p) p.textContent = x; }
   function name(a) { for (var i = 0; i < ASP.length; i++) if (ASP[i][0] === a) return ASP[i][1]; return a; }
   function send(a, ans) {
