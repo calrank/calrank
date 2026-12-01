@@ -26,6 +26,10 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r scripts/requirements.txt
+      - name: Install browser (JS 로 그려지는 페이지용)
+        run: |
+          pip install playwright
+          playwright install --with-deps chromium
       - name: Read entry fees
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}

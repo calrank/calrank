@@ -101,6 +101,32 @@ def allowed(url: str) -> bool:
 SUBLINK = re.compile(r"대회\s*요강|대회\s*안내|참가\s*안내|접수\s*안내|참가\s*신청|신청\s*안내|참가\s*요강|종목|코스\s*안내|Registration|Entry", re.I)
 
 
+def fetch_rendered(url: str):
+    """자바스크립트로 그려지는 페이지를 헤드리스 브라우저로 열어 글자를 얻는다. playwright 가 없으면 빈 글자."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception:
+        return "", []
+    try:
+        with sync_playwright() as pw:
+            br = pw.chromium.launch()
+            pg = br.new_page(user_agent=UA)
+            pg.goto(url, wait_until="networkidle", timeout=25000)
+            pg.wait_for_timeout(1500)
+            text = pg.inner_text("body")
+            links = []
+            for a in pg.query_selector_all("a[href]")[:300]:
+                lt = (a.inner_text() or "").strip()
+                if lt and SUBLINK.search(lt) and len(lt) <= 24:
+                    h = a.get_attribute("href") or ""
+                    if h.startswith("http") and urlparse(h).netloc == urlparse(url).netloc and h != url:
+                        links.append((lt, h.split("#")[0]))
+            br.close()
+            return text, links[:3]
+    except Exception:
+        return "", []
+
+
 def fetch_text(url: str):
     """(글자, 상태, 링크목록). 상태: ok / robots / http / fail / nontext. 링크는 (글자, 주소) 쌍."""
     if not allowed(url):
@@ -227,6 +253,11 @@ def main():
             time.sleep(wait + random.uniform(0.1, 0.4))
         text, st, links = fetch_text(u)
         last_host_at[host] = time.time()
+        if st == "ok" and len(text) < 300:             # 글자가 거의 없으면 자바스크립트로 그려지는 페이지다
+            rt, rl = fetch_rendered(u)
+            if len(rt) > len(text):
+                text, links = rt, rl
+                stat["rendered"] = stat.get("rendered", 0) + 1
         fees = extract_fees(text) if st == "ok" else []
         if st == "ok" and not fees:
             for lt, u2 in links[:2]:                  # 메인에 없으면 '대회요강·참가안내' 같은 하위 링크를 한 번 따라간다
@@ -256,7 +287,7 @@ def main():
     n = len(todo)
     print(f"[entry-fees] 대상 {n}건: 참가비 읽음 {stat['ok_fee']}, 페이지는 열렸으나 못 읽음 {stat['ok_nofee']}, "
           f"robots 금지 {stat['robots']}, HTTP 오류 {stat['http']}, 접속 실패 {stat['fail']}, 글자 아님 {stat['nontext']}, "
-          f"그중 AI 로 읽음 {stat.get('llm_fee', 0)}")
+          f"그중 AI 로 읽음 {stat.get('llm_fee', 0)}, 브라우저로 다시 연 페이지 {stat.get('rendered', 0)}")
     for s in samples:
         print("  ", s)
     if a.write:
