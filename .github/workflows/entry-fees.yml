@@ -33,7 +33,7 @@ jobs:
           if [ "${{ inputs.write }}" = "true" ]; then
             python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --write
           else
-            python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}"
+            python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --diagnose
           fi
       - name: Commit
         if: ${{ inputs.write == 'true' }}

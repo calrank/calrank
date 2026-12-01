@@ -30,7 +30,7 @@ UA = "Mozilla/5.0 (compatible; calrank-bot/1.0; +https://calrank.kr/about.html)"
 KST = timezone(timedelta(hours=9))
 RETRY_DAYS = 7             # 못 읽은 페이지는 일주일 뒤에 다시 본다
 MAX_BYTES = 1_500_000
-KEY = re.compile(r"참가비|참가료|참가신청비|등록비|신청비|참가 ?금|Entry ?Fee|참가비용", re.I)
+KEY = re.compile(r"참가\s*비|참가\s*료|참가\s*신청\s*비|등록\s*비|등록\s*금|신청\s*비|참가\s*금|접수\s*비|신청\s*금액|참가\s*금액|Entry\s*Fee|Registration\s*Fee|참가비용", re.I)
 # 같은 줄이나 바로 뒤 줄에서 '이름 + 금액' 쌍을 찾는다. 금액은 쉼표 있는 숫자(30,000원) 또는 N만원.
 AMT = re.compile(r"(\d{1,3}(?:,\d{3})+|\d{4,6})\s*원|(\d{1,2}(?:\.\d)?)\s*만\s*원")
 NOISE = re.compile(r"환불|취소|배송|택배|기념품|보험|할인|쿠폰|적립|포인트|보증금|위약")
@@ -54,8 +54,8 @@ def extract_fees(text: str) -> list[dict]:
     for i, line in enumerate(lines):
         if not KEY.search(line):
             continue
-        block = " ".join(lines[i:i + 6])              # 키워드 줄과 그 뒤 5줄
-        block = block[KEY.search(block).start():][:600]
+        block = " ".join(lines[i:i + 14])             # 키워드 줄과 그 뒤 13줄(표는 줄마다 한 칸씩 나온다)
+        block = block[KEY.search(block).start():][:900]
         cut = NOISE.search(block)
         if cut:
             block = block[:cut.start()]               # 환불·기념품 같은 낱말 뒤는 참가비가 아니다
@@ -67,7 +67,7 @@ def extract_fees(text: str) -> list[dict]:
             if not (1000 <= amt <= 500000):
                 continue
             label = clean_label(block[prev_end:m.start()])
-            label = re.sub(r"^.*?(?:참가비|참가료|참가신청비|등록비|신청비)\s*[:\-–]?\s*", "", label)
+            label = re.sub(r"^.*?(?:참가\s*비|참가\s*료|참가신청비|등록\s*비|신청\s*비|접수\s*비)\s*[:\-–]?\s*", "", label)
             prev_end = m.end()
             key = (label, amt)
             if key in seen:
@@ -98,26 +98,38 @@ def allowed(url: str) -> bool:
     return _robots[host].can_fetch(UA, url)
 
 
+SUBLINK = re.compile(r"대회\s*요강|대회\s*안내|참가\s*안내|접수\s*안내|참가\s*신청|신청\s*안내|참가\s*요강|종목|코스\s*안내|Registration|Entry", re.I)
+
+
 def fetch_text(url: str):
-    """(글자, 상태). 상태: ok / robots / http / fail / nontext"""
+    """(글자, 상태, 링크목록). 상태: ok / robots / http / fail / nontext. 링크는 (글자, 주소) 쌍."""
     if not allowed(url):
-        return "", "robots"
+        return "", "robots", []
     try:
         resp = requests.get(url, timeout=15, headers={"User-Agent": UA}, stream=True)
         if resp.status_code != 200:
-            return "", "http"
+            return "", "http", []
         ct = resp.headers.get("Content-Type", "")
         if "html" not in ct and "text" not in ct:
-            return "", "nontext"
+            return "", "nontext", []
         raw = resp.raw.read(MAX_BYTES, decode_content=True)
         enc = resp.encoding or resp.apparent_encoding or "utf-8"
         html = raw.decode(enc, errors="replace")
         soup = BeautifulSoup(html, "html.parser")
+        links = []
+        base_host = urlparse(url).netloc
+        for a in soup.find_all("a", href=True):
+            lt = a.get_text(" ", strip=True)
+            if lt and SUBLINK.search(lt) and len(lt) <= 24:
+                from urllib.parse import urljoin
+                u2 = urljoin(url, a["href"]).split("#")[0]
+                if u2.startswith("http") and urlparse(u2).netloc == base_host and u2 != url and (lt, u2) not in links:
+                    links.append((lt, u2))
         for t in soup(["script", "style", "noscript"]):
             t.decompose()
-        return soup.get_text("\n", strip=True), "ok"
+        return soup.get_text("\n", strip=True), "ok", links[:3]
     except Exception:
-        return "", "fail"
+        return "", "fail", []
 
 
 # ---- 규칙이 못 읽은 페이지를 AI 가 읽는다(선택: ANTHROPIC_API_KEY 가 있을 때만) ----
@@ -185,6 +197,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--diagnose", action="store_true", help="못 읽은 페이지의 구조를 출력")
     a = ap.parse_args()
     today = datetime.now(KST).date().isoformat()
     ev = json.load(open(ROOT / "events.json", encoding="utf-8"))
@@ -194,6 +207,8 @@ def main():
         u = (e.get("applyUrl") or "").strip()
         if e["date"] < today or not u.startswith("http") or u == (e.get("sourceUrl") or ""):
             continue
+        if re.search(r"취소|연기|중단", e.get("name", "")):
+            continue                                  # 취소·연기된 대회는 참가비를 보여 줄 이유가 없다
         old = book.get(e["id"])
         if old and old.get("fees"):
             continue                                  # 이미 읽은 것은 다시 안 읽는다
@@ -210,9 +225,23 @@ def main():
         wait = 1.0 - (time.time() - last_host_at.get(host, 0))
         if wait > 0:
             time.sleep(wait + random.uniform(0.1, 0.4))
-        text, st = fetch_text(u)
+        text, st, links = fetch_text(u)
         last_host_at[host] = time.time()
         fees = extract_fees(text) if st == "ok" else []
+        if st == "ok" and not fees:
+            for lt, u2 in links[:2]:                  # 메인에 없으면 '대회요강·참가안내' 같은 하위 링크를 한 번 따라간다
+                time.sleep(1.0 + random.uniform(0.1, 0.4))
+                t2, st2, _ = fetch_text(u2)
+                if st2 == "ok":
+                    fees = extract_fees(t2)
+                    if fees:
+                        text = t2
+                        break
+        if a.diagnose and st == "ok" and not fees:
+            ks = [l for l in text.split("\n") if KEY.search(l)][:3]
+            print(f"  [진단] {host} 글자 {len(text)}자 · 키워드줄 {len([l for l in text.split(chr(10)) if KEY.search(l)])}개 · '원' {len(re.findall('원', text))}개 · 하위링크 {[x[0] for x in links]}")
+            for k in ks:
+                print("        키워드줄:", k[:90])
         via = "rule"
         if st == "ok" and not fees:
             fees = llm_fees(text); via = "llm" if fees else "rule"
