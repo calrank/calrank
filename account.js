@@ -541,3 +541,17 @@
     open();
   });
 })();
+
+// 푸터의 "문의·제휴" 옆에 관리자 로그인 링크만 작게 붙인다. 페이지 자체는 noindex 이고 관리자 계정이 아니면 아무것도 보이지 않는다.
+// 모든 페이지가 이 파일을 불러오므로 푸터를 만드는 생성기를 하나씩 고치지 않아도 된다.
+(function () {
+  function add() {
+    try {
+      if (/\/admin\.html$/.test(location.pathname)) return;
+      var p = document.querySelector(".footer-links"); if (!p || p.querySelector("a[href='admin.html']")) return;
+      p.appendChild(document.createTextNode(" · "));
+      var a = document.createElement("a"); a.href = "admin.html"; a.rel = "nofollow"; a.textContent = "관리자"; p.appendChild(a);
+    } catch (e) { /* 무시 */ }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", add); else add();
+})();

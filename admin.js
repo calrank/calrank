@@ -42,11 +42,64 @@
     });
   }
 
+  // 탭: 검토(장소 제보·닉네임 신고) / 현황 / 기록. 기록·현황은 DB 함수(admin_logs_v1.sql)가 있어야 보인다.
+  var tabs = null, cur = "review";
+  var STEP = [["gq-calc", "등급표 계산"], ["gq-save", "등급표 저장"], ["gu-view", "기어 참여 카드 노출"], ["gu-login", "기어 참여 로그인 단계"], ["gu-submit", "기어 참여 제출"], ["aff-view", "제휴 배너 노출"], ["aff-click", "제휴 링크 클릭"]];
+  var KIND = { access_ok: "접근 성공", access_denied: "접근 거부", action: "조치" };
+  function fmt(iso) { var d = new Date(iso); return d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2) + " " + ("0" + d.getHours()).slice(-2) + ":" + ("0" + d.getMinutes()).slice(-2); }
+  function showTab(k) { cur = k; paintTabs(); if (k === "overview") overview(); else if (k === "logs") logs(); else list(); }
+  function paintTabs() {
+    if (!tabs) { tabs = el("div"); tabs.style.cssText = "display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px"; body.parentNode.insertBefore(tabs, body); }
+    tabs.innerHTML = "";
+    [["review", "검토"], ["overview", "현황"], ["logs", "기록"]].forEach(function (o) {
+      var b = el("button", "me-btn", o[1]); b.type = "button";
+      if (cur !== o[0]) { b.style.background = "transparent"; b.style.border = "1px solid currentColor"; b.style.color = "inherit"; }
+      b.onclick = function () { showTab(o[0]); }; tabs.appendChild(b);
+    });
+  }
+  function overview() {
+    CalrankAuth.rpc("admin_overview").then(function (r) {
+      if (!r || r.error || !r.data) return note("현황을 불러오지 못했습니다. (관리자 기록용 DB 함수가 아직 적용되지 않았을 수 있습니다.)");
+      var d = r.data; body.innerHTML = "";
+      var c = card(); c.appendChild(el("p", "me-note", "최근 7일 단계 이벤트"));
+      var ul = el("ul", "me-list"); c.appendChild(ul);
+      STEP.forEach(function (s) { var li = el("li"); li.appendChild(el("span", "", s[1])); li.appendChild(el("span", "me-note", String((d.steps7d || {})[s[0]] || 0) + "회")); ul.appendChild(li); });
+      var c2 = card(); c2.appendChild(el("p", "me-note", "운영 상태"));
+      var u2 = el("ul", "me-list"); c2.appendChild(u2);
+      [["진행 중 실험", d.experiments_active + "개"],
+       ["제휴 상품 데이터", d.affiliate_rows + "건" + (d.affiliate_last ? " · 마지막 갱신 " + ago(d.affiliate_last) : " (쿠팡 파트너스 승인·키 등록 전)")],
+       ["관리자 화면 접근 거부", "오늘 " + d.denied_today + "건 · 7일 " + d.denied_7d + "건"]].forEach(function (x) {
+        var li = el("li"); li.appendChild(el("span", "", x[0])); li.appendChild(el("span", "me-note", x[1])); u2.appendChild(li); });
+    });
+  }
+  function logs() {
+    CalrankAuth.rpc("admin_audit_list", { p_limit: 200 }).then(function (r) {
+      var rs = rows(r); if (!rs) return note("기록을 불러오지 못했습니다. (관리자 기록용 DB 함수가 아직 적용되지 않았을 수 있습니다.)");
+      body.innerHTML = ""; var c = card();
+      c.appendChild(el("p", "me-note", "관리자 화면 접근과 조치 기록 (최근 " + rs.length + "건)"));
+      var ul = el("ul", "me-list"); c.appendChild(ul);
+      if (!rs.length) c.appendChild(el("p", "me-note", "기록이 없습니다."));
+      rs.forEach(function (x) {
+        var li = el("li"); li.appendChild(el("span", "me-tag" + (x.kind === "access_denied" ? " no" : ""), KIND[x.kind] || x.kind));
+        li.appendChild(el("span", "", (x.action || "") + (x.target ? " · " + x.target : "")));
+        li.appendChild(el("span", "me-note", x.who + " · " + fmt(x.at))); ul.appendChild(li);
+      });
+    });
+  }
+
+  function enter(ok) {
+    if (ok) { showTab(cur); return; }
+    var c = note("관리자 계정으로 로그인해 주세요."); var b = el("button", "me-btn", "로그인"); b.type = "button"; b.style.marginTop = "14px"; b.onclick = function () { CalrankAuth.openSheet(); }; c.appendChild(b);
+  }
   function start() {
-    var u = CalrankAuth.user();
-    if (!u) { var c = note("로그인한 운영자 계정으로 열어 주세요."); var b = el("button", "me-btn", "로그인"); b.type = "button"; b.style.marginTop = "14px"; b.onclick = function () { CalrankAuth.openSheet(); }; c.appendChild(b); return; }
-    CalrankAuth.rpc("is_admin").then(function (r) { if (r && !r.error && r.data === true) list(); else note("운영자 권한이 없는 계정입니다."); });
+    // 화면을 연 것 자체를 기록한다(로그인 전이어도). DB 함수가 아직 없으면 예전 방식(is_admin)으로 판단한다.
+    CalrankAuth.rpc("admin_enter").then(function (r) {
+      if (r && !r.error && typeof r.data === "boolean") return enter(r.data);
+      if (!CalrankAuth.user()) return enter(false);
+      CalrankAuth.rpc("is_admin").then(function (x) { if (x && !x.error && x.data === true) { showTab("review"); } else note("운영자 권한이 없는 계정입니다."); });
+    });
   }
   var t = 0, w = setInterval(function () { if (window.CalrankAuth || ++t > 50) { clearInterval(w); if (window.CalrankAuth) start(); else body.textContent = "불러오지 못했습니다. 새로고침해 주세요."; } }, 100);
-  window.addEventListener("calrank:auth", function () { setTimeout(start, 100); });
+  var last = 0;
+  window.addEventListener("calrank:auth", function () { var n = Date.now(); if (n - last < 1500) return; last = n; setTimeout(start, 100); });
 })();
