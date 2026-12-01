@@ -1,5 +1,5 @@
 -- 관리자 활동·접근 기록 + 현황 요약. 2026-12-01
--- 적용 전 확인용 초안입니다(아직 운영 DB 에 적용하지 않았습니다). 기존 admin_v1.sql 의 admins·is_admin() 위에 얹습니다.
+-- 2026-12-01 운영 DB 에 적용 완료(migration admin_logs_v1). 기존 admin_v1.sql 의 admins·is_admin() 위에 얹습니다.
 -- 원칙: 기록 테이블은 RLS 로 잠그고 anon/authenticated 에 직접 권한을 주지 않는다. 읽기·쓰기는 아래 security definer 함수로만 한다.
 
 create table if not exists public.admin_audit (
