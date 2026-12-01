@@ -12,6 +12,9 @@ on:
       url:
         description: "이 주소들만 읽어 보기(공백으로 구분, 비우면 일반 실행)"
         default: ""
+      ocr:
+        description: "true 면 규칙이 못 읽은 페이지의 이미지 포스터를 OCR 로 읽는다(낮은 신뢰)"
+        default: "false"
       write:
         description: "true 면 data/entry_fees.json 에 기록하고 커밋"
         default: "false"
@@ -31,22 +34,24 @@ jobs:
       - run: pip install -r scripts/requirements.txt
       - name: Install browser (JS 로 그려지는 페이지용)
         run: |
-          pip install playwright
+          pip install playwright pillow
           playwright install --with-deps chromium
+          sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-kor
       - name: Read entry fees
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IN_URLS: ${{ inputs.url }}
+          IN_OCR: ${{ inputs.ocr }}
         run: |
           # 입력값은 환경변수로 받는다(주소의 & 가 셸 명령으로 해석되지 않게).
           if [ -n "$IN_URLS" ]; then
             args=()
             for u in $IN_URLS; do args+=(--url "$u"); done
-            python scripts/fetch_entry_fees.py "${args[@]}"
+            python scripts/fetch_entry_fees.py "${args[@]}" --ocr
           elif [ "${{ inputs.write }}" = "true" ]; then
-            python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --write
+            python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --write $([ "$IN_OCR" = "true" ] && echo --ocr)
           else
-            python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --diagnose
+            python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --diagnose $([ "$IN_OCR" = "true" ] && echo --ocr)
           fi
       - name: Commit
         if: ${{ inputs.write == 'true' }}

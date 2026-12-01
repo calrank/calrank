@@ -158,6 +158,109 @@ def fetch_text(url: str):
         return "", "fail", []
 
 
+# ---- 이미지 포스터 읽기(OCR, 무료): 참가비가 그림에만 있는 페이지용 -------------------------------
+# 낮은 신뢰로 취급한다. 숫자를 잘못 읽을 수 있어서 저장할 때 via="ocr" 로 표시하고 공개 전에 사람이 본다.
+import io
+import shutil
+import subprocess
+import tempfile
+
+DIST = re.compile(r"풀코스|풀|하프|FULL|HALF|MARATHON|마라톤|\d{1,3}\s*(?:km|k)\b|\d{1,3}\s*K\b", re.I)
+
+
+def page_images(url: str) -> list:
+    """헤드리스 브라우저로 페이지를 열어 큰 이미지 주소를 모은다(크기 큰 순서 최대 5개)."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except Exception:
+        return []
+    try:
+        with sync_playwright() as pw:
+            br = pw.chromium.launch()
+            pg = br.new_page(user_agent=UA, viewport={"width": 1200, "height": 1000})
+            pg.goto(url, wait_until="networkidle", timeout=25000)
+            pg.wait_for_timeout(2000)
+            imgs = pg.evaluate("""() => Array.from(document.images).map(i => ({src: i.currentSrc || i.src, w: i.naturalWidth, h: i.naturalHeight}))""")
+            br.close()
+        imgs = [i for i in imgs if i["src"].startswith("http") and i["w"] >= 400 and i["h"] >= 300 and not i["src"].lower().endswith(".svg")]
+        imgs.sort(key=lambda i: i["w"] * i["h"], reverse=True)
+        out, seen = [], set()
+        for i in imgs:
+            if i["src"] not in seen:
+                seen.add(i["src"]); out.append(i["src"])
+        return out[:5]
+    except Exception:
+        return []
+
+
+def ocr_image(src: str) -> str:
+    """이미지 한 장을 내려받아 tesseract(한국어+영어)로 읽는다. 긴 이미지는 조각내어 읽는다."""
+    if not shutil.which("tesseract"):
+        return ""
+    try:
+        from PIL import Image
+        r = requests.get(src, timeout=20, headers={"User-Agent": UA}, stream=True)
+        if r.status_code != 200:
+            return ""
+        raw = r.raw.read(6_000_000, decode_content=True)
+        im = Image.open(io.BytesIO(raw)).convert("RGB")
+        if im.width < 1000:
+            k = 1000 / im.width
+            im = im.resize((1000, int(im.height * k)))
+        texts, step, ov = [], 1600, 120
+        y = 0
+        while y < im.height:
+            crop = im.crop((0, y, im.width, min(im.height, y + step)))
+            with tempfile.NamedTemporaryFile(suffix=".png") as f:
+                crop.save(f.name)
+                out = subprocess.run(["tesseract", f.name, "stdout", "-l", "kor+eng", "--psm", "6"],
+                                     capture_output=True, text=True, timeout=60).stdout
+            texts.append(out)
+            if y + step >= im.height:
+                break
+            y += step - ov
+        return "\n".join(texts)
+    except Exception:
+        return ""
+
+
+def extract_fees_ocr(text: str) -> list:
+    """OCR 글자에서 '거리 + 금액' 쌍만 뽑는다. 거리 낱말이 없는 금액(옵션·추가 요금)은 버린다."""
+    lines = [l.strip() for l in text.split("\n") if l.strip()]
+    found, seen = [], set()
+    for i, line in enumerate(lines):
+        if NOISE.search(line):
+            continue
+        for m in AMT.finditer(line):
+            amt = amount_of(m)
+            if not (1000 <= amt <= 500000):
+                continue
+            ctx = line[:m.start()] or ""
+            d = DIST.search(ctx)
+            if not d and i > 0:
+                d = DIST.search(lines[i - 1][-20:])
+            if not d:
+                continue
+            label = clean_label(d.group(0))
+            if (label, amt) in seen:
+                continue
+            seen.add((label, amt))
+            found.append({"label": label, "amount": amt})
+    return found[:8]
+
+
+def ocr_fees(url: str):
+    """페이지의 큰 이미지들을 읽어 (금액목록, 읽은이미지수). 도구가 없으면 ([], 0)."""
+    if not shutil.which("tesseract"):
+        return [], 0
+    imgs = page_images(url)
+    for n, src in enumerate(imgs, 1):
+        fees = extract_fees_ocr(ocr_image(src))
+        if fees:
+            return fees, n
+    return [], len(imgs)
+
+
 # ---- 규칙이 못 읽은 페이지를 AI 가 읽는다(선택: ANTHROPIC_API_KEY 가 있을 때만) ----
 import os
 
@@ -224,6 +327,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--write", action="store_true")
     ap.add_argument("--url", action="append", help="이 주소만 읽어 보고 결과를 출력(파일에 쓰지 않는다)")
+    ap.add_argument("--ocr", action="store_true", help="규칙이 못 읽은 페이지의 이미지를 OCR 로 읽는다(낮은 신뢰)")
     ap.add_argument("--diagnose", action="store_true", help="못 읽은 페이지의 구조를 출력")
     a = ap.parse_args()
     if a.url:
@@ -235,7 +339,10 @@ def main():
                     text, links = rt, rl
             fees = extract_fees(text) if st == "ok" else []
             amts = re.findall(r"[^\n]{0,24}\d{1,3}(?:,\d{3})+\s*원[^\n]{0,10}", text)
-            print(f"[url] {u}\n  상태 {st} · 글자 {len(text)}자 · 규칙으로 읽음 {fees}\n  '원' 근처 줄 {len(amts)}개: {amts[:8]}\n  하위링크 {links}")
+            ofees, nimg = ([], 0)
+            if a.ocr and st == "ok" and not fees:
+                ofees, nimg = ocr_fees(u)
+            print(f"[url] {u}\n  OCR: 이미지 {nimg}장 읽음 → {ofees}\n  상태 {st} · 글자 {len(text)}자 · 규칙으로 읽음 {fees}\n  '원' 근처 줄 {len(amts)}개: {amts[:8]}\n  하위링크 {links}")
         return
     today = datetime.now(KST).date().isoformat()
     ev = json.load(open(ROOT / "events.json", encoding="utf-8"))
@@ -280,6 +387,11 @@ def main():
                     if fees:
                         text = t2
                         break
+        if a.ocr and st == "ok" and not fees:
+            ofees, _ = ocr_fees(u)
+            if ofees:
+                fees, via = ofees, "ocr"
+                stat["ocr_fee"] = stat.get("ocr_fee", 0) + 1
         if a.diagnose and st == "ok" and not fees:
             ks = [l for l in text.split("\n") if KEY.search(l)][:3]
             print(f"  [진단] {host} 글자 {len(text)}자 · 키워드줄 {len([l for l in text.split(chr(10)) if KEY.search(l)])}개 · '원' {len(re.findall('원', text))}개 · 하위링크 {[x[0] for x in links]}")
