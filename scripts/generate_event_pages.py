@@ -318,6 +318,19 @@ def build_event_jsonld(ev: dict, url: str, desc: str) -> dict:
         schema["location"]["address"]["addressRegion"] = ev["region"]
     if ev.get("organizer"):
         schema["organizer"] = {"@type": "Organization", "name": ev["organizer"]}
+    # 접수 정보(offers). 신청 주소가 대회 고유 주소일 때만 넣는다(수집처 목록 주소는 대회 고유 주소가 아니다).
+    # 참가비는 수집하지 않으므로 price 는 넣지 않는다(지어내지 않는다). 접수 마감 여부를 아는 경우에만 availability 를 적는다.
+    apply = (ev.get("applyUrl") or "").strip()
+    if apply.startswith("http") and apply != (ev.get("sourceUrl") or "").strip():
+        offer = {"@type": "Offer", "url": apply}
+        if ev.get("regClosed") is True:
+            offer["availability"] = "https://schema.org/SoldOut"
+        elif ev.get("regClosed") is False:
+            offer["availability"] = "https://schema.org/InStock"
+        dl = (ev.get("regDeadline") or "")[:10]
+        if re.match(r"^\d{4}-\d{2}-\d{2}$", dl):
+            offer["validThrough"] = dl
+        schema["offers"] = offer
     # aggregateRating은 실제 후기가 있을 때 event.js가 채워 넣는다. 여기선 절대 넣지 않는다.
     return schema
 
