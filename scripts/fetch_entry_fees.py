@@ -289,7 +289,11 @@ def ocr_fees(url: str):
         return [], 0
     imgs = page_images(url)
     for n, src in enumerate(imgs, 1):
-        fees = extract_fees_ocr(ocr_image(src))
+        txt = ocr_image(src)
+        if DEBUG_IMG:
+            nums = re.findall(r"[^\n]{0,14}\d[\d,]{3,}[^\n]{0,8}", txt)
+            print(f"  [OCR{n}] {src[-50:]} 글자 {len(txt)}자 · 숫자 줄 {nums[:10]} · 앞부분 {txt[:140]!r}")
+        fees = extract_fees_ocr(txt)
         if fees:
             return fees, n
     return [], len(imgs)
