@@ -168,6 +168,9 @@ import tempfile
 DIST = re.compile(r"풀코스|풀|하프|FULL|HALF|MARATHON|마라톤|\d{1,3}\s*(?:km|k)\b|\d{1,3}\s*K\b", re.I)
 
 
+DEBUG_IMG = True
+
+
 def page_images(url: str) -> list:
     """헤드리스 브라우저로 페이지를 열어 큰 이미지 주소를 모은다(크기 큰 순서 최대 5개)."""
     try:
@@ -180,7 +183,16 @@ def page_images(url: str) -> list:
             pg = br.new_page(user_agent=UA, viewport={"width": 1200, "height": 1000})
             pg.goto(url, wait_until="networkidle", timeout=25000)
             pg.wait_for_timeout(2000)
-            imgs = pg.evaluate("""() => Array.from(document.images).map(i => ({src: i.currentSrc || i.src, w: i.naturalWidth, h: i.naturalHeight}))""")
+            # 긴 페이지의 지연 로딩 이미지를 깨우려고 끝까지 내려 본다.
+            for _ in range(8):
+                pg.mouse.wheel(0, 2500)
+                pg.wait_for_timeout(500)
+            imgs = pg.evaluate("""() => Array.from(document.images).map(i => ({src: i.currentSrc || i.src || i.getAttribute('data-src') || '', w: i.naturalWidth, h: i.naturalHeight}))""")
+            if DEBUG_IMG:
+                allimg = len(imgs)
+                bg = pg.evaluate("""() => Array.from(document.querySelectorAll('*')).map(e => getComputedStyle(e).backgroundImage).filter(b => b && b !== 'none').length""")
+                frames = pg.evaluate("() => document.querySelectorAll('iframe').length")
+                print(f"  [img진단] <img> {allimg}개 · 배경이미지 {bg}개 · iframe {frames}개 · 샘플 {[(i['src'][-40:], i['w'], i['h']) for i in imgs[:6]]}")
             br.close()
         imgs = [i for i in imgs if i["src"].startswith("http") and i["w"] >= 400 and i["h"] >= 300 and not i["src"].lower().endswith(".svg")]
         imgs.sort(key=lambda i: i["w"] * i["h"], reverse=True)
