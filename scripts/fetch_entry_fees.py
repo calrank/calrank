@@ -1,0 +1,240 @@
+"""대회별 공식 페이지에서 참가비를 읽어 data/entry_fees.json 에 담는다.
+
+원칙
+  - 확실히 읽힌 금액만 담는다. 애매하면 비워 둔다(틀린 금액을 보여 주는 것이 비어 있는 것보다 나쁘다).
+  - 대회마다 형식이 달라서 '참가비'류 낱말 근처의 'N원'만 본다. 이미지 포스터·PDF 는 읽지 못한다.
+  - 공개 페이지만, robots.txt 를 지키고, 호스트마다 간격을 두고 가져온다.
+  - 이 파일은 표시용 참고값이다. 화면에는 '참고용, 신청 페이지에서 확인' 을 함께 적는다.
+
+쓰는 법
+  python scripts/fetch_entry_fees.py --limit 40            # 측정(파일에 쓰지 않고 요약만 출력)
+  python scripts/fetch_entry_fees.py --write               # data/entry_fees.json 갱신
+"""
+import argparse
+import json
+import random
+import re
+import sys
+import time
+import urllib.robotparser as rp
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from urllib.parse import urlparse
+
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+OUT = ROOT / "data" / "entry_fees.json"
+UA = "Mozilla/5.0 (compatible; calrank-bot/1.0; +https://calrank.kr/about.html)"
+KST = timezone(timedelta(hours=9))
+RETRY_DAYS = 7             # 못 읽은 페이지는 일주일 뒤에 다시 본다
+MAX_BYTES = 1_500_000
+KEY = re.compile(r"참가비|참가료|참가신청비|등록비|신청비|참가 ?금|Entry ?Fee|참가비용", re.I)
+# 같은 줄이나 바로 뒤 줄에서 '이름 + 금액' 쌍을 찾는다. 금액은 쉼표 있는 숫자(30,000원) 또는 N만원.
+AMT = re.compile(r"(\d{1,3}(?:,\d{3})+|\d{4,6})\s*원|(\d{1,2}(?:\.\d)?)\s*만\s*원")
+NOISE = re.compile(r"환불|취소|배송|택배|기념품|보험|할인|쿠폰|적립|포인트|보증금|위약")
+
+
+def amount_of(m):
+    if m.group(1):
+        return int(m.group(1).replace(",", ""))
+    return int(round(float(m.group(2)) * 10000))
+
+
+def clean_label(s: str) -> str:
+    s = re.sub(r"\s+", " ", s).strip(" :-–·,/|()[]·")
+    return s[-18:].strip()
+
+
+def extract_fees(text: str) -> list[dict]:
+    """페이지 글자에서 [{label, amount}] 를 뽑는다. 읽힌 것이 없으면 빈 목록."""
+    lines = [l.strip() for l in text.split("\n") if l.strip()]
+    found, seen = [], set()
+    for i, line in enumerate(lines):
+        if not KEY.search(line):
+            continue
+        block = " ".join(lines[i:i + 6])              # 키워드 줄과 그 뒤 5줄
+        block = block[KEY.search(block).start():][:600]
+        cut = NOISE.search(block)
+        if cut:
+            block = block[:cut.start()]               # 환불·기념품 같은 낱말 뒤는 참가비가 아니다
+        if not AMT.search(block) and re.search(r"참가[비료]\s*[:\-–]?\s*무료", block):
+            return [{"label": "", "amount": 0}]
+        prev_end = 0
+        for m in AMT.finditer(block):
+            amt = amount_of(m)
+            if not (1000 <= amt <= 500000):
+                continue
+            label = clean_label(block[prev_end:m.start()])
+            label = re.sub(r"^.*?(?:참가비|참가료|참가신청비|등록비|신청비)\s*[:\-–]?\s*", "", label)
+            prev_end = m.end()
+            key = (label, amt)
+            if key in seen:
+                continue
+            seen.add(key)
+            found.append({"label": label, "amount": amt})
+        if found:
+            break                                     # 첫 번째 참가비 구역만 쓴다
+    return found[:8]
+
+
+_robots = {}
+
+
+def allowed(url: str) -> bool:
+    host = urlparse(url).netloc
+    if host not in _robots:
+        r = rp.RobotFileParser()
+        try:
+            resp = requests.get(f"{urlparse(url).scheme}://{host}/robots.txt", timeout=8, headers={"User-Agent": UA})
+            if resp.status_code == 200:
+                r.parse(resp.text.splitlines())
+            else:
+                r.parse([])                           # robots.txt 가 없으면 허용
+        except Exception:
+            r.parse([])
+        _robots[host] = r
+    return _robots[host].can_fetch(UA, url)
+
+
+def fetch_text(url: str):
+    """(글자, 상태). 상태: ok / robots / http / fail / nontext"""
+    if not allowed(url):
+        return "", "robots"
+    try:
+        resp = requests.get(url, timeout=15, headers={"User-Agent": UA}, stream=True)
+        if resp.status_code != 200:
+            return "", "http"
+        ct = resp.headers.get("Content-Type", "")
+        if "html" not in ct and "text" not in ct:
+            return "", "nontext"
+        raw = resp.raw.read(MAX_BYTES, decode_content=True)
+        enc = resp.encoding or resp.apparent_encoding or "utf-8"
+        html = raw.decode(enc, errors="replace")
+        soup = BeautifulSoup(html, "html.parser")
+        for t in soup(["script", "style", "noscript"]):
+            t.decompose()
+        return soup.get_text("\n", strip=True), "ok"
+    except Exception:
+        return "", "fail"
+
+
+# ---- 규칙이 못 읽은 페이지를 AI 가 읽는다(선택: ANTHROPIC_API_KEY 가 있을 때만) ----
+import os
+
+LLM_MODEL = os.environ.get("FEE_LLM_MODEL", "claude-haiku-4-5")
+PROMPT = """아래는 한국 스포츠 대회(마라톤·트레일·자전거 등) 공식 페이지에서 가져온 글자입니다.
+참가비(참가 신청비)만 찾아 JSON 으로만 답하세요. 형식: {"fees":[{"label":"종목 또는 거리","amount":정수(원)}],"evidence":"원문에서 그대로 옮긴 한 줄"}
+규칙: 원문에 적힌 금액만 쓰고 계산·추측하지 마세요. 환불·배송·기념품·보험 금액은 제외합니다.
+조기·일반처럼 요금이 나뉘면 가장 먼저 나오는 현재 접수 구간 하나만 쓰세요. 참가비가 없거나 불확실하면 {"fees":[]} 로 답하세요."""
+
+
+def windows(text: str) -> str:
+    """키워드 둘레만 잘라 AI 에 보낸다(비용·잡음을 줄인다). 키워드가 없으면 빈 문자열."""
+    parts, last = [], -1
+    for m in KEY.finditer(text):
+        if m.start() < last:
+            continue
+        a, b = max(0, m.start() - 200), min(len(text), m.end() + 900)
+        parts.append(text[a:b]); last = b
+        if len(parts) >= 4:
+            break
+    return "\n---\n".join(parts)[:5000]
+
+
+def verified(fees: list, text: str) -> list:
+    """AI 가 준 금액이 원문에 실제로 적혀 있는 것만 남긴다(지어낸 금액 차단)."""
+    flat = re.sub(r"[\s,]", "", text)
+    ok = []
+    for f in fees:
+        try:
+            amt = int(f["amount"])
+        except Exception:
+            continue
+        if not (1000 <= amt <= 500000):
+            continue
+        man = amt / 10000
+        forms = {str(amt), (str(int(man)) + "만원") if man == int(man) else ("%g만원" % man)}
+        if any(x in flat for x in forms):
+            ok.append({"label": str(f.get("label", ""))[:18], "amount": amt})
+    return ok[:8]
+
+
+def llm_fees(text: str) -> list:
+    key = os.environ.get("ANTHROPIC_API_KEY")
+    snippet = windows(text)
+    if not key or not snippet:
+        return []
+    try:
+        r = requests.post("https://api.anthropic.com/v1/messages", timeout=40,
+                          headers={"x-api-key": key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
+                          json={"model": LLM_MODEL, "max_tokens": 400,
+                                "messages": [{"role": "user", "content": PROMPT + "\n\n" + snippet}]})
+        if r.status_code != 200:
+            return []
+        out = "".join(b.get("text", "") for b in r.json().get("content", []))
+        m = re.search(r"\{.*\}", out, re.S)
+        data = json.loads(m.group(0)) if m else {}
+        return verified(data.get("fees") or [], text)
+    except Exception:
+        return []
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--limit", type=int, default=0)
+    ap.add_argument("--write", action="store_true")
+    a = ap.parse_args()
+    today = datetime.now(KST).date().isoformat()
+    ev = json.load(open(ROOT / "events.json", encoding="utf-8"))
+    book = json.load(open(OUT, encoding="utf-8")) if OUT.exists() else {}
+    todo = []
+    for e in sorted(ev, key=lambda x: x["date"]):
+        u = (e.get("applyUrl") or "").strip()
+        if e["date"] < today or not u.startswith("http") or u == (e.get("sourceUrl") or ""):
+            continue
+        old = book.get(e["id"])
+        if old and old.get("fees"):
+            continue                                  # 이미 읽은 것은 다시 안 읽는다
+        if old and old.get("checked", "") > (datetime.now(KST) - timedelta(days=RETRY_DAYS)).date().isoformat():
+            continue
+        todo.append(e)
+    if a.limit:
+        todo = todo[:a.limit]
+    stat = {"ok_fee": 0, "ok_nofee": 0, "robots": 0, "http": 0, "fail": 0, "nontext": 0, "llm_fee": 0}
+    samples, last_host_at = [], {}
+    for e in todo:
+        u = e["applyUrl"]
+        host = urlparse(u).netloc
+        wait = 1.0 - (time.time() - last_host_at.get(host, 0))
+        if wait > 0:
+            time.sleep(wait + random.uniform(0.1, 0.4))
+        text, st = fetch_text(u)
+        last_host_at[host] = time.time()
+        fees = extract_fees(text) if st == "ok" else []
+        via = "rule"
+        if st == "ok" and not fees:
+            fees = llm_fees(text); via = "llm" if fees else "rule"
+            stat["llm_fee"] = stat.get("llm_fee", 0) + (1 if fees else 0)
+        if st == "ok":
+            stat["ok_fee" if fees else "ok_nofee"] += 1
+        else:
+            stat[st] += 1
+        book[e["id"]] = {"fees": fees, "src": u, "checked": today, "status": st, "via": via}
+        if fees and len(samples) < 12:
+            samples.append((e["name"][:28], host, fees[:3]))
+    n = len(todo)
+    print(f"[entry-fees] 대상 {n}건: 참가비 읽음 {stat['ok_fee']}, 페이지는 열렸으나 못 읽음 {stat['ok_nofee']}, "
+          f"robots 금지 {stat['robots']}, HTTP 오류 {stat['http']}, 접속 실패 {stat['fail']}, 글자 아님 {stat['nontext']}, "
+          f"그중 AI 로 읽음 {stat.get('llm_fee', 0)}")
+    for s in samples:
+        print("  ", s)
+    if a.write:
+        OUT.parent.mkdir(exist_ok=True)
+        OUT.write_text(json.dumps(book, ensure_ascii=False, sort_keys=True, indent=0) + "\n", encoding="utf-8")
+        print(f"[entry-fees] {OUT.name} 기록 ({sum(1 for v in book.values() if v.get('fees'))}건에 금액)")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
