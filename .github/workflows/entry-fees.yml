@@ -36,10 +36,13 @@ jobs:
       - name: Read entry fees
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          IN_URLS: ${{ inputs.url }}
         run: |
-          if [ -n "${{ inputs.url }}" ]; then
-            args=""; for u in ${{ inputs.url }}; do args="$args --url $u"; done
-            python scripts/fetch_entry_fees.py $args
+          # 입력값은 환경변수로 받는다(주소의 & 가 셸 명령으로 해석되지 않게).
+          if [ -n "$IN_URLS" ]; then
+            args=()
+            for u in $IN_URLS; do args+=(--url "$u"); done
+            python scripts/fetch_entry_fees.py "${args[@]}"
           elif [ "${{ inputs.write }}" = "true" ]; then
             python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --write
           else
