@@ -223,8 +223,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--write", action="store_true")
+    ap.add_argument("--url", action="append", help="이 주소만 읽어 보고 결과를 출력(파일에 쓰지 않는다)")
     ap.add_argument("--diagnose", action="store_true", help="못 읽은 페이지의 구조를 출력")
     a = ap.parse_args()
+    if a.url:
+        for u in a.url:
+            text, st, links = fetch_text(u)
+            if st == "ok" and len(text) < 300:
+                rt, rl = fetch_rendered(u)
+                if len(rt) > len(text):
+                    text, links = rt, rl
+            fees = extract_fees(text) if st == "ok" else []
+            amts = re.findall(r"[^\n]{0,24}\d{1,3}(?:,\d{3})+\s*원[^\n]{0,10}", text)
+            print(f"[url] {u}\n  상태 {st} · 글자 {len(text)}자 · 규칙으로 읽음 {fees}\n  '원' 근처 줄 {len(amts)}개: {amts[:8]}\n  하위링크 {links}")
+        return
     today = datetime.now(KST).date().isoformat()
     ev = json.load(open(ROOT / "events.json", encoding="utf-8"))
     book = json.load(open(OUT, encoding="utf-8")) if OUT.exists() else {}

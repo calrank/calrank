@@ -9,6 +9,9 @@ on:
       limit:
         description: "이번에 볼 대회 수(0 = 전부)"
         default: "40"
+      url:
+        description: "이 주소들만 읽어 보기(공백으로 구분, 비우면 일반 실행)"
+        default: ""
       write:
         description: "true 면 data/entry_fees.json 에 기록하고 커밋"
         default: "false"
@@ -34,7 +37,10 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
-          if [ "${{ inputs.write }}" = "true" ]; then
+          if [ -n "${{ inputs.url }}" ]; then
+            args=""; for u in ${{ inputs.url }}; do args="$args --url $u"; done
+            python scripts/fetch_entry_fees.py $args
+          elif [ "${{ inputs.write }}" = "true" ]; then
             python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --write
           else
             python scripts/fetch_entry_fees.py --limit "${{ inputs.limit }}" --diagnose
