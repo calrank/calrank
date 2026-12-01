@@ -101,19 +101,38 @@ def allowed(url: str) -> bool:
 SUBLINK = re.compile(r"대회\s*요강|대회\s*안내|참가\s*안내|접수\s*안내|참가\s*신청|신청\s*안내|참가\s*요강|종목|코스\s*안내|Registration|Entry", re.I)
 
 
+def _open(pw, url):
+    br = pw.chromium.launch()
+    pg = br.new_page(user_agent=UA, viewport={"width": 1200, "height": 1000})
+    try:
+        pg.goto(url, wait_until="networkidle", timeout=25000)
+    except Exception:
+        pg.goto(url, wait_until="domcontentloaded", timeout=25000)   # 광고·통계 스크립트 때문에 idle 이 안 오는 사이트
+    pg.wait_for_timeout(2500)
+    return br, pg
+
+
+def _frame_texts(pg) -> str:
+    """본문과 iframe 안의 글자를 모두 모은다(게시판 본문이 iframe 에 들어 있는 사이트가 있다)."""
+    out = []
+    for fr in pg.frames:
+        try:
+            out.append(fr.inner_text("body"))
+        except Exception:
+            pass
+    return "\n".join(out)
+
+
 def fetch_rendered(url: str):
-    """자바스크립트로 그려지는 페이지를 헤드리스 브라우저로 열어 글자를 얻는다. playwright 가 없으면 빈 글자."""
+    """자바스크립트로 그려지는 페이지(iframe 포함)를 헤드리스 브라우저로 열어 글자를 얻는다. playwright 가 없으면 빈 글자."""
     try:
         from playwright.sync_api import sync_playwright
     except Exception:
         return "", []
     try:
         with sync_playwright() as pw:
-            br = pw.chromium.launch()
-            pg = br.new_page(user_agent=UA)
-            pg.goto(url, wait_until="networkidle", timeout=25000)
-            pg.wait_for_timeout(1500)
-            text = pg.inner_text("body")
+            br, pg = _open(pw, url)
+            text = _frame_texts(pg)
             links = []
             for a in pg.query_selector_all("a[href]")[:300]:
                 lt = (a.inner_text() or "").strip()
@@ -125,6 +144,7 @@ def fetch_rendered(url: str):
             return text, links[:3]
     except Exception:
         return "", []
+
 
 
 def fetch_text(url: str):
@@ -179,15 +199,17 @@ def page_images(url: str) -> list:
         return []
     try:
         with sync_playwright() as pw:
-            br = pw.chromium.launch()
-            pg = br.new_page(user_agent=UA, viewport={"width": 1200, "height": 1000})
-            pg.goto(url, wait_until="networkidle", timeout=25000)
-            pg.wait_for_timeout(2000)
+            br, pg = _open(pw, url)
             # 긴 페이지의 지연 로딩 이미지를 깨우려고 끝까지 내려 본다.
             for _ in range(8):
                 pg.mouse.wheel(0, 2500)
                 pg.wait_for_timeout(500)
-            imgs = pg.evaluate("""() => Array.from(document.images).map(i => ({src: i.currentSrc || i.src || i.getAttribute('data-src') || '', w: i.naturalWidth, h: i.naturalHeight}))""")
+            imgs = []
+            for fr in pg.frames:                      # iframe 안 이미지까지
+                try:
+                    imgs += fr.evaluate("""() => Array.from(document.images).map(i => ({src: i.currentSrc || i.src || i.getAttribute('data-src') || '', w: i.naturalWidth, h: i.naturalHeight}))""")
+                except Exception:
+                    pass
             if DEBUG_IMG:
                 allimg = len(imgs)
                 bg = pg.evaluate("""() => Array.from(document.querySelectorAll('*')).map(e => getComputedStyle(e).backgroundImage).filter(b => b && b !== 'none').length""")
@@ -354,6 +376,11 @@ def main():
             ofees, nimg = ([], 0)
             if a.ocr and st == "ok" and not fees:
                 ofees, nimg = ocr_fees(u)
+            if st == "ok":
+                rt, rl = fetch_rendered(u)
+                print(f"  [브라우저] 글자 {len(rt)}자(정적 {len(text)}자) · '원' {len(re.findall('원', rt))}개 · 읽음 {extract_fees(rt)}")
+                if len(rt) > len(text) and not fees:
+                    fees = extract_fees(rt)
             print(f"[url] {u}\n  OCR: 이미지 {nimg}장 읽음 → {ofees}\n  상태 {st} · 글자 {len(text)}자 · 규칙으로 읽음 {fees}\n  '원' 근처 줄 {len(amts)}개: {amts[:8]}\n  하위링크 {links}")
         return
     today = datetime.now(KST).date().isoformat()
