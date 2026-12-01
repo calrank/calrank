@@ -175,7 +175,9 @@ def _parse_km(raw):
                     km = v
                     break
             if km is None:
-                m = re.search(r"(\d+(?:\.\d+)?)\s*km", t)
+                # 트레일 대회는 "17k", "38K" 처럼 km 를 k 로 줄여 적는다. "km"만 읽으면 이런 대회가
+                # 거리 없음으로 분류돼 '얇은 페이지'(noindex·사이트맵 제외)가 된다.
+                m = re.search(r"(\d+(?:\.\d+)?)\s*k(?:m)?(?![a-z0-9])", t)
                 if m:
                     km = float(m.group(1))
             # 울트라는 Riegel 환산 신뢰도가 떨어져 제외한다
