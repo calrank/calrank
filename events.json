@@ -41,8 +41,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.8713,
-    "lng": 128.6018,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://koreaskate.or.kr/news/schedule/",
@@ -3096,8 +3096,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.2279109,
-    "lng": 128.8895378,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://koreaskate.or.kr/news/schedule/",
@@ -5767,8 +5767,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.9679984,
-    "lng": 126.7369036,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://koreaskate.or.kr/news/schedule/",
@@ -8204,13 +8204,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 37.2808823,
-    "lng": 127.4429132,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2104&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2104&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rm-러닝-프로그램-2026-서울패션로드-ddp-런더핏-run-the-fit-2026-08-22",
@@ -8456,13 +8455,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 34.8804677,
-    "lng": 128.621207,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2041&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2041&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rm-백범김구선생-탄생150주년기념-손기정하천마라톤-2026-08-29",
@@ -9033,13 +9031,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 37.3798891,
-    "lng": 126.8032255,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2098&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2098&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rr-2026-이일선마라톤-2026-09-05",
@@ -9320,13 +9317,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 33.5062324,
-    "lng": 126.5310417,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2110&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2110&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "ro-제2회-vrun-2026-2026-09-05",
@@ -10334,8 +10330,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 37.1326042,
-    "lng": 128.1913508,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://koreaskate.or.kr/news/schedule/",
@@ -11342,13 +11338,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.9479291,
-    "lng": 126.9578025,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2065&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2065&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "tri-제7회-충청북도지사배-충주탄금호-전국-철인3종-경기대회-마감-2026-09-19",
@@ -11366,13 +11361,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 36.9907334,
-    "lng": 127.9259891,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2044&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2044&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rm-t1-wish-run-2026-09-19",
@@ -11865,13 +11859,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.9479291,
-    "lng": 126.9578025,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2064&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2064&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rm-2026-인천송도국제마라톤-2026-09-20",
@@ -13010,13 +13003,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.2083966,
-    "lng": 127.46393,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2037&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2037&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rm-제20회-달서마라톤-2026-10-04",
@@ -15587,8 +15579,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 33.5568936,
-    "lng": 126.7604526,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
@@ -17256,13 +17248,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 34.854254,
-    "lng": 128.433205,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2042&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2042&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rm-2026-gtws-무주-트레일-2026-10-24",
@@ -18604,13 +18595,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 36.993,
-    "lng": 129.4006,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2111&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2111&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "cy-2026-부여-굿뜨래-그란폰도-2026-10-31",
@@ -20256,13 +20246,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 37.2982901,
-    "lng": 127.637033,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2129&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2129&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "ro-굿네이버스-충청권역x계란자조금관리위원회-2026-egg-run-2026-11-07",
@@ -21194,8 +21183,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.8237631,
-    "lng": 127.1472805,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://koreaskate.or.kr/news/schedule/",
@@ -25473,8 +25462,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 37.5610455,
-    "lng": 127.0958009,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://koreaskate.or.kr/news/schedule/",
@@ -25550,16 +25539,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.hangangmarathon.kr/",
-    "forecast": {
-      "tmn": 6.0,
-      "tmx": 11.0,
-      "morningTa": 7.4,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://www.hangangmarathon.kr/"
   },
   {
     "id": "rm-2026-전국마라톤협회-금산-골드런-마라톤-2026-12-05",
@@ -25585,16 +25565,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "http://mara1080.com/event/df4b4e7d-4fbc-4843-858c-f15c032e92cb",
-    "forecast": {
-      "tmn": 3.0,
-      "tmx": 14.0,
-      "morningTa": 5.8,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://mara1080.com/event/df4b4e7d-4fbc-4843-858c-f15c032e92cb"
   },
   {
     "id": "rm-2026월드-레코드-국제-마라톤-축제-사웨-2026-12-05",
@@ -25617,16 +25588,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "http://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d/guide/overview",
-    "forecast": {
-      "tmn": 3.0,
-      "tmx": 15.0,
-      "morningTa": 6.0,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d/guide/overview"
   },
   {
     "id": "rr-사바스티안-사웨-초청기념-월드레코드-마라톤축제-2026-12-05",
@@ -25678,16 +25640,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.irunman.kr",
-    "forecast": {
-      "tmn": 6.0,
-      "tmx": 11.0,
-      "morningTa": 7.2,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://www.irunman.kr"
   },
   {
     "id": "rr-전국마라톤협회-2026-골드런-레이스-2026-12-05",
@@ -25761,16 +25714,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://hugrun.kr",
-    "forecast": {
-      "tmn": 6.0,
-      "tmx": 11.0,
-      "morningTa": 6.8,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://hugrun.kr"
   },
   {
     "id": "rr-2026-모악트레일런-2026-12-05",
@@ -25796,16 +25740,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://samsam3315.imweb.me/75",
-    "forecast": {
-      "tmn": 6.0,
-      "tmx": 17.0,
-      "morningTa": 9.8,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://samsam3315.imweb.me/75"
   },
   {
     "id": "ro-오크밸리-윈터-하프-마라톤-2026-12-05",
@@ -25823,13 +25758,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "https://cltoo.com/ko/product/341",
-    "geoApprox": true
+    "applyUrl": "https://cltoo.com/ko/product/341"
   },
   {
     "id": "rr-2026-유관순-평화-마라톤-2026-12-05",
@@ -25854,16 +25788,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://ryugwansun.co.kr/",
-    "forecast": {
-      "tmn": 5.0,
-      "tmx": 14.0,
-      "morningTa": 7.2,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://ryugwansun.co.kr/"
   },
   {
     "id": "rm-오크밸리-윈터-마라톤-2026-12-05",
@@ -25888,16 +25813,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "https://cltoo.com/ko/product/341",
-    "forecast": {
-      "tmn": 6.0,
-      "tmx": 11.0,
-      "morningTa": 7.2,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "https://cltoo.com/ko/product/341"
   },
   {
     "id": "rw-2026-월드-레코드-국제-마라톤-축제-with-사웨-2026-12-05",
@@ -25915,8 +25831,8 @@
     "organizerPhone": null,
     "regDeadline": "2026-09-20",
     "regClosed": null,
-    "lat": 36.6593,
-    "lng": 126.6729,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningwikii.com/",
@@ -25938,8 +25854,8 @@
     "organizerPhone": null,
     "regDeadline": "2026-11-08",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningwikii.com/",
@@ -26015,16 +25931,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.busanmarathon.com",
-    "forecast": {
-      "tmn": 16.0,
-      "tmx": 17.0,
-      "morningTa": 16.2,
-      "pop": 70,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://www.busanmarathon.com"
   },
   {
     "id": "ro-부산바다마라톤-2026-12-06",
@@ -26042,8 +25949,8 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 35.1508879,
-    "lng": 129.1167806,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
@@ -26069,8 +25976,8 @@
     "organizerPhone": "051-867-0517",
     "regDeadline": "2026-10-20",
     "regClosed": null,
-    "lat": 35.3446683,
-    "lng": 129.0322653,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -26190,16 +26097,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://love.myrunup.kr",
-    "forecast": {
-      "tmn": 15.0,
-      "tmx": 19.0,
-      "morningTa": 16.6,
-      "pop": 70,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://love.myrunup.kr"
   },
   {
     "id": "rm-제20회-양산전국마라톤-2026-12-06",
@@ -26224,16 +26122,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "http://ysmarathon.kr/",
-    "forecast": {
-      "tmn": 16.0,
-      "tmx": 18.0,
-      "morningTa": 16.6,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://ysmarathon.kr/"
   },
   {
     "id": "rr-2026-화순고인돌마라톤-2026-12-06",
@@ -26259,16 +26148,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://xn--299a84k68cg1cr8pi6h5qsd0i.kr/index.asp",
-    "forecast": {
-      "tmn": 15.0,
-      "tmx": 19.0,
-      "morningTa": 16.0,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-05 02:53"
-    }
+    "applyUrl": "http://xn--299a84k68cg1cr8pi6h5qsd0i.kr/index.asp"
   },
   {
     "id": "rr-대전보문산트레일런-2026-12-06",
@@ -26704,13 +26584,12 @@
     "organizerPhone": null,
     "regDeadline": "2026-12-09",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://koreatrail.net/",
-    "geoApprox": true
+    "applyUrl": "http://koreatrail.net/"
   },
   {
     "id": "rr-제2회-청춘-릴레이-마라톤-2026-12-19",
@@ -26768,13 +26647,12 @@
     "organizerPhone": "042- 638-1080",
     "regDeadline": "2026-12-01",
     "regClosed": null,
-    "lat": 36.6593,
-    "lng": 126.6729,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
-    "geoApprox": true
+    "applyUrl": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
   },
   {
     "id": "rr-2026-슬로우런마라톤-a-k-a-동계훈련-2026-12-20",
@@ -26828,8 +26706,8 @@
     "organizerPhone": null,
     "regDeadline": "2026-11-30",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningwikii.com/",
@@ -26880,13 +26758,12 @@
     "organizerPhone": "010-3526-9120",
     "regDeadline": "2026-12-26",
     "regClosed": null,
-    "lat": 36.5754,
-    "lng": 128.5058,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.mtrailrun.kr/",
-    "geoApprox": true
+    "applyUrl": "http://www.mtrailrun.kr/"
   },
   {
     "id": "rm-2026-한강런-2026-12-28",
@@ -27004,13 +26881,12 @@
     "organizerPhone": "00-1644-4219",
     "regDeadline": "2026-12-14",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
-    "geoApprox": true
+    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/"
   },
   {
     "id": "ro-제19회-전국새해알몸마라톤-2027-01-03",
@@ -27030,8 +26906,8 @@
     "organizerPhone": "010-3503-4558",
     "regDeadline": "2026-12-10",
     "regClosed": null,
-    "lat": 35.8296157,
-    "lng": 128.6715688,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
@@ -27079,13 +26955,12 @@
     "organizerPhone": "042-638-1080",
     "regDeadline": "2026-12-30",
     "regClosed": null,
-    "lat": 36.6593,
-    "lng": 126.6729,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af",
-    "geoApprox": true
+    "applyUrl": "http://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566af"
   },
   {
     "id": "ro-제20회-제천의림지삼한초록길-알몸마라톤-2027-01-10",
@@ -27103,13 +26978,12 @@
     "organizerPhone": "010-6204-4573",
     "regDeadline": "2026-12-31",
     "regClosed": null,
-    "lat": 36.8527154,
-    "lng": 127.7153257,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://jcaaf.com/",
-    "geoApprox": true
+    "applyUrl": "http://jcaaf.com/"
   },
   {
     "id": "rr-제21회-여수해양마라톤-2027-01-10",
@@ -27130,13 +27004,12 @@
     "organizerPhone": "061-921-5500",
     "regDeadline": "2026-12-18",
     "regClosed": null,
-    "lat": 34.6429669,
-    "lng": 126.4014288,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://ysmarathon.co.kr/info/summary",
-    "geoApprox": true
+    "applyUrl": "http://ysmarathon.co.kr/info/summary"
   },
   {
     "id": "ro-2027-jeju-4full-마라톤대회-2027-01-22",
@@ -27154,13 +27027,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 33.4887737,
-    "lng": 126.4987083,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "https://www.runneron.com/marathon/2027-jeju-4full-마라톤대회",
-    "geoApprox": true
+    "applyUrl": "https://www.runneron.com/marathon/2027-jeju-4full-마라톤대회"
   },
   {
     "id": "ro-2027-북극곰-마라톤-2027-01-23",
@@ -27181,13 +27053,12 @@
     "organizerPhone": "02-2636-7775",
     "regDeadline": "2027-01-17",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://polarbearrun.kr/",
-    "geoApprox": true
+    "applyUrl": "http://polarbearrun.kr/"
   },
   {
     "id": "rr-스노우-트레일-런-태백-2027-2027-01-24",
@@ -27206,13 +27077,12 @@
     "organizerPhone": "010-5605-9059",
     "regDeadline": "2026-12-31",
     "regClosed": null,
-    "lat": 37.7725252,
-    "lng": 128.3820739,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://snowtrail.kr",
-    "geoApprox": true
+    "applyUrl": "http://snowtrail.kr"
   },
   {
     "id": "rr-대관령시리즈-겨울편-트레일런-트레킹-2027-01-30",
@@ -27307,13 +27177,12 @@
     "organizerPhone": "042- 638-1080",
     "regDeadline": "2027-12-01",
     "regClosed": null,
-    "lat": 34.6429669,
-    "lng": 126.4014288,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "https://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168",
-    "geoApprox": true
+    "applyUrl": "https://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd168"
   },
   {
     "id": "ro-희망드림-제24회-동계마라톤대회-2027-02-14",
@@ -27331,13 +27200,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://dkrun.co.kr",
-    "geoApprox": true
+    "applyUrl": "http://dkrun.co.kr"
   },
   {
     "id": "rr-2027-초코런-2027-02-14",
@@ -27379,13 +27247,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 36.8527154,
-    "lng": 127.7153257,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff617",
-    "geoApprox": true
+    "applyUrl": "http://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff617"
   },
   {
     "id": "rr-2027-희망-청춘-런-2027-02-20",
@@ -27556,13 +27423,12 @@
     "organizerPhone": "02-2647-4488",
     "regDeadline": "2027-01-10",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://dkrun.co.kr",
-    "geoApprox": true
+    "applyUrl": "http://dkrun.co.kr"
   },
   {
     "id": "rr-2027-정읍동학마라톤-2027-02-28",
@@ -27583,13 +27449,12 @@
     "organizerPhone": "063-535-0495",
     "regDeadline": "2027-01-20",
     "regClosed": null,
-    "lat": 35.8198999,
-    "lng": 127.109,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://jp.myrunup.kr",
-    "geoApprox": true
+    "applyUrl": "http://jp.myrunup.kr"
   },
   {
     "id": "rr-제11회-산불조심한국-서울마라톤-2027-02-28",
@@ -27610,8 +27475,8 @@
     "organizerPhone": "02-424-2195",
     "regDeadline": "2027-01-31",
     "regClosed": null,
-    "lat": 37.4890398,
-    "lng": 127.1072528,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -27635,8 +27500,8 @@
     "organizerPhone": "031-575-7243",
     "regDeadline": "2026-11-30",
     "regClosed": null,
-    "lat": 37.2983809,
-    "lng": 127.0099998,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -27660,8 +27525,8 @@
     "organizerPhone": "053-803-6185",
     "regDeadline": "2026-10-18",
     "regClosed": null,
-    "lat": 35.8686955,
-    "lng": 128.6019555,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -27685,13 +27550,12 @@
     "organizerPhone": "042- 638-1080",
     "regDeadline": "2027-03-01",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9",
-    "geoApprox": true
+    "applyUrl": "http://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9"
   },
   {
     "id": "rr-2027-무주-반딧불-하프-마라톤-2027-03-07",
@@ -27711,13 +27575,12 @@
     "organizerPhone": "042- 638-1080",
     "regDeadline": "2027-02-31",
     "regClosed": null,
-    "lat": 35.8198999,
-    "lng": 127.109,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://mara1080.com/event/6b68a627-24cf-4844-ac1d-9358b2a54227",
-    "geoApprox": true
+    "applyUrl": "http://mara1080.com/event/6b68a627-24cf-4844-ac1d-9358b2a54227"
   },
   {
     "id": "rr-2027-부천국제10km로드레이스-2027-03-07",
@@ -27835,13 +27698,12 @@
     "organizerPhone": "051-710-2030",
     "regDeadline": "2026-12-05",
     "regClosed": null,
-    "lat": 35.1799528,
-    "lng": 129.0752365,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://dadaeporun.kr",
-    "geoApprox": true
+    "applyUrl": "http://dadaeporun.kr"
   },
   {
     "id": "rr-제28회-이천-도자기-마라톤-2027-03-14",
@@ -27860,8 +27722,8 @@
     "organizerPhone": "042-638-1080",
     "regDeadline": "2027-03-14",
     "regClosed": null,
-    "lat": 37.2857893,
-    "lng": 127.4965559,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -27883,8 +27745,8 @@
     "organizerPhone": "054-931-1414",
     "regDeadline": "2026-12-31",
     "regClosed": null,
-    "lat": 35.9129883,
-    "lng": 128.2568879,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28026,13 +27888,12 @@
     "organizerPhone": "02-569-5551",
     "regDeadline": "2027-03-21",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://kdjrun.kr/",
-    "geoApprox": true
+    "applyUrl": "http://kdjrun.kr/"
   },
   {
     "id": "rr-제24회-태화강-국제-마라톤-2027-03-27",
@@ -28077,8 +27938,8 @@
     "organizerPhone": "070-7703-3150",
     "regDeadline": "2027-02-28",
     "regClosed": null,
-    "lat": 35.1859098,
-    "lng": 128.5643511,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28152,8 +28013,8 @@
     "organizerPhone": "063-353-2025",
     "regDeadline": "2027-02-31",
     "regClosed": null,
-    "lat": 35.6403995,
-    "lng": 127.5209863,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28211,8 +28072,8 @@
     "organizerPhone": "031-575-7243",
     "regDeadline": "2026-12-31",
     "regClosed": null,
-    "lat": 36.808536,
-    "lng": 128.6077665,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28262,13 +28123,12 @@
     "organizerPhone": "070-7766-1238",
     "regDeadline": "2026-12-30",
     "regClosed": null,
-    "lat": 37.456,
-    "lng": 126.7052,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://k-player.or.kr/incheon2027",
-    "geoApprox": true
+    "applyUrl": "http://k-player.or.kr/incheon2027"
   },
   {
     "id": "ro-제9회-오션뷰-기장바다마라톤-2027-04-18",
@@ -28374,8 +28234,8 @@
     "organizerPhone": "033-651-0112",
     "regDeadline": "2027-02-15",
     "regClosed": null,
-    "lat": 37.6107756,
-    "lng": 129.0370309,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28400,8 +28260,8 @@
     "organizerPhone": "054-241-0855",
     "regDeadline": "2027-01-31",
     "regClosed": null,
-    "lat": 36.008568,
-    "lng": 129.3638367,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28452,13 +28312,12 @@
     "organizerPhone": "02-2647-4488",
     "regDeadline": "2027-02-22",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://soaam.runningdr.co.kr/",
-    "geoApprox": true
+    "applyUrl": "http://soaam.runningdr.co.kr/"
   },
   {
     "id": "rr-2027-금강울트라마라톤-2027-05-22",
@@ -28503,13 +28362,12 @@
     "organizerPhone": "02-2647-4488",
     "regDeadline": "2027-02-26",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://amarunsb.com/",
-    "geoApprox": true
+    "applyUrl": "http://amarunsb.com/"
   },
   {
     "id": "rr-제4회-마스터즈-하프-마라톤-2027-05-23",
@@ -28529,13 +28387,12 @@
     "organizerPhone": "02-2636-6543",
     "regDeadline": "2027-05-23",
     "regClosed": null,
-    "lat": 37.5666791,
-    "lng": 126.9782914,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://mastershalf.kr/",
-    "geoApprox": true
+    "applyUrl": "http://mastershalf.kr/"
   },
   {
     "id": "tri-2027-고성-아이언맨-70-3-대회-2027-06-11",
@@ -28553,13 +28410,12 @@
     "organizerPhone": null,
     "regDeadline": null,
     "regClosed": null,
-    "lat": 38.3808,
-    "lng": 128.4678,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://triathlon.or.kr/events/tour/",
-    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2134&page=1&sYear=all&vType=list&field=&keyword=",
-    "geoApprox": true
+    "applyUrl": "https://triathlon.or.kr/events/tour/overview/?mode=overview&tourcd=2134&page=1&sYear=all&vType=list&field=&keyword="
   },
   {
     "id": "rr-2027-쿨밸리트레일레이스-2027-07-18",
@@ -28577,8 +28433,8 @@
     "organizerPhone": "063-353-2025",
     "regDeadline": "2027-05-31",
     "regClosed": null,
-    "lat": 35.6403995,
-    "lng": 127.5209863,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28601,8 +28457,8 @@
     "organizerPhone": "063-353-2025",
     "regDeadline": "2026-11-27",
     "regClosed": null,
-    "lat": 35.6403995,
-    "lng": 127.5209863,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28652,8 +28508,8 @@
     "organizerPhone": "063-353-2025",
     "regDeadline": "2027-06-10",
     "regClosed": null,
-    "lat": 35.6403995,
-    "lng": 127.5209863,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
@@ -28701,8 +28557,8 @@
     "organizerPhone": "010-2412-5294",
     "regDeadline": "2026-09-30",
     "regClosed": null,
-    "lat": 36.7854391,
-    "lng": 127.1665027,
+    "lat": null,
+    "lng": null,
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
