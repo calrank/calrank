@@ -25931,15 +25931,6 @@
       "years": 10,
       "station": "인천",
       "stationKm": 9
-    },
-    "forecast": {
-      "tmn": 12.0,
-      "tmx": 15.0,
-      "morningTa": null,
-      "pop": 30,
-      "sky": "흐림",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
     }
   },
   {
@@ -25967,16 +25958,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.busanmarathon.com",
-    "forecast": {
-      "tmn": 15.0,
-      "tmx": 17.0,
-      "morningTa": null,
-      "pop": 30,
-      "sky": "흐림",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
-    }
+    "applyUrl": "http://www.busanmarathon.com"
   },
   {
     "id": "ro-부산바다마라톤-2026-12-06",
@@ -26060,15 +26042,6 @@
       "years": 10,
       "station": "홍성",
       "stationKm": 1
-    },
-    "forecast": {
-      "tmn": 15.0,
-      "tmx": 17.0,
-      "morningTa": null,
-      "pop": 30,
-      "sky": "흐림",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
     }
   },
   {
@@ -26105,15 +26078,6 @@
       "years": 10,
       "station": "목포",
       "stationKm": 5
-    },
-    "forecast": {
-      "tmn": 16.0,
-      "tmx": 20.0,
-      "morningTa": null,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
     }
   },
   {
@@ -26142,16 +26106,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://love.myrunup.kr",
-    "forecast": {
-      "tmn": 15.0,
-      "tmx": 19.0,
-      "morningTa": null,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
-    }
+    "applyUrl": "http://love.myrunup.kr"
   },
   {
     "id": "rm-제20회-양산전국마라톤-2026-12-06",
@@ -26176,16 +26131,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "http://ysmarathon.kr/",
-    "forecast": {
-      "tmn": 16.0,
-      "tmx": 17.0,
-      "morningTa": null,
-      "pop": 30,
-      "sky": "흐림",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
-    }
+    "applyUrl": "http://ysmarathon.kr/"
   },
   {
     "id": "rr-2026-화순고인돌마라톤-2026-12-06",
@@ -26211,16 +26157,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://xn--299a84k68cg1cr8pi6h5qsd0i.kr/index.asp",
-    "forecast": {
-      "tmn": 16.0,
-      "tmx": 19.0,
-      "morningTa": null,
-      "pop": 60,
-      "sky": "비",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
-    }
+    "applyUrl": "http://xn--299a84k68cg1cr8pi6h5qsd0i.kr/index.asp"
   },
   {
     "id": "rr-대전보문산트레일런-2026-12-06",
@@ -26254,15 +26191,6 @@
       "years": 10,
       "station": "서울",
       "stationKm": 15
-    },
-    "forecast": {
-      "tmn": 13.0,
-      "tmx": 15.0,
-      "morningTa": null,
-      "pop": 30,
-      "sky": "흐림",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-06 11:15"
     }
   },
   {
