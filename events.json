@@ -26778,7 +26778,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://gibukidsrun.kr"
+    "applyUrl": "http://gibukidsrun.kr",
+    "forecast": {
+      "tmn": -1.0,
+      "tmx": 8.0,
+      "morningTa": 0.0,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-09 06:17"
+    }
   },
   {
     "id": "rr-제3회-긍정의힘-마라톤-2026-12-12",
@@ -26815,6 +26824,15 @@
       "hottestMax": 16.2,
       "station": "서울",
       "stationKm": 9
+    },
+    "forecast": {
+      "tmn": 0.0,
+      "tmx": 8.0,
+      "morningTa": 0.5,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-09 06:17"
     }
   },
   {
@@ -26842,7 +26860,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.omrun.co.kr"
+    "applyUrl": "http://www.omrun.co.kr",
+    "forecast": {
+      "tmn": 0.0,
+      "tmx": 7.0,
+      "morningTa": 1.0,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-09 06:17"
+    }
   },
   {
     "id": "rr-2026-연합뉴스-하남-국제-트레일런-페스티벌-2026-12-12",
@@ -26870,7 +26897,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://yhitf.co.kr"
+    "applyUrl": "http://yhitf.co.kr",
+    "forecast": {
+      "tmn": -1.0,
+      "tmx": 8.0,
+      "morningTa": 0.0,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-09 06:17"
+    }
   },
   {
     "id": "rr-2026-성남-헤리티지-런-2026-12-12",
@@ -26896,7 +26932,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://charun.co.kr"
+    "applyUrl": "http://charun.co.kr",
+    "forecast": {
+      "tmn": 0.0,
+      "tmx": 9.0,
+      "morningTa": 0.5,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-09 06:17"
+    }
   },
   {
     "id": "rr-2026-평창-스노우런-2026-12-12",
@@ -26921,7 +26966,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://order.doortoout.com/12/8/78"
+    "applyUrl": "http://order.doortoout.com/12/8/78",
+    "forecast": {
+      "tmn": -7.0,
+      "tmx": 3.0,
+      "morningTa": -5.0,
+      "pop": 10,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-09 06:17"
+    }
   },
   {
     "id": "rr-화성레이스-2026-12-12",
@@ -26947,7 +27001,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://hwaseongrace.com"
+    "applyUrl": "http://hwaseongrace.com",
+    "forecast": {
+      "tmn": -2.0,
+      "tmx": 7.0,
+      "morningTa": -1.0,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-09 06:17"
+    }
   },
   {
     "id": "rr-제5회-밤섬-마라톤-2026-12-13",
