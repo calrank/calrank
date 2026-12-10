@@ -4292,6 +4292,11 @@
       "permanent": true
     },
     {
+      "source": "/e/rw-%EA%B2%BD%EC%A3%BC-%ED%86%B5%ED%8F%AC%ED%8A%B8%EB%A0%88%EC%9D%BC-2026-12-27.html",
+      "destination": "/e/rr-%EA%B2%BD%EC%A3%BC-%ED%86%B5%ED%8F%AC%ED%8A%B8%EB%A0%88%EC%9D%BC-2026-12-27.html",
+      "permanent": true
+    },
+    {
       "source": "/e/rw-%EA%B2%BD%EC%A3%BC%EC%8B%9C%EC%9C%A1%EC%83%81%EC%97%B0%EB%A7%B9%ED%9A%8C%EC%9E%A5%EB%B0%B0-%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2026-11-08.html",
       "destination": "/e/rm-%EA%B2%BD%EC%A3%BC%EC%8B%9C%EC%9C%A1%EC%83%81%EC%97%B0%EB%A7%B9%ED%9A%8C%EC%9E%A5%EB%B0%B0-%EB%A7%88%EB%9D%BC%ED%86%A4-2026-11-08.html",
       "permanent": true
@@ -4324,6 +4329,11 @@
     {
       "source": "/e/rw-%EB%AA%A9%EC%9A%95%EB%9F%B0-2026-2026-11-28.html",
       "destination": "/e/rr-%EB%AA%A9%EC%9A%95%EB%9F%B0-2026-2026-11-28.html",
+      "permanent": true
+    },
+    {
+      "source": "/e/rw-%EB%B6%80%EC%82%B0%EA%B8%88%EC%A0%95%EC%82%B0%EC%84%B1%ED%8A%B8%EB%A0%88%EC%9D%BC-2026-12-13.html",
+      "destination": "/e/rr-%EB%B6%80%EC%82%B0%EA%B8%88%EC%A0%95%EC%82%B0%EC%84%B1%ED%8A%B8%EB%A0%88%EC%9D%BC-2026-12-13.html",
       "permanent": true
     },
     {
@@ -4569,16 +4579,6 @@
     {
       "source": "/e/rw-%EC%A0%9C25%ED%9A%8C-%EC%95%B5%EB%B4%89%EC%82%B0-%EC%84%9C%EC%9A%B8%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%AC%EB%8B%9D-2026-10-03.html",
       "destination": "/e/ro-%EC%A0%9C25%ED%9A%8C-%EC%95%B5%EB%B4%89%EC%82%B0-%EC%84%9C%EC%9A%B8%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%AC%EB%8B%9D-2026-10-03.html",
-      "permanent": true
-    },
-    {
-      "source": "/e/rw-%EC%A0%9C26%ED%9A%8C-%EA%B0%95%ED%99%94%ED%95%B4%EB%B3%80%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2026-09-13.html",
-      "destination": "/e/rm-%EC%A0%9C26%ED%9A%8C-%EA%B0%95%ED%99%94%ED%95%B4%EB%B3%80%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2026-09-13.html",
-      "permanent": true
-    },
-    {
-      "source": "/e/rw-%EC%A0%9C26%ED%9A%8C-%EC%88%9C%EC%B2%9C-%EB%82%A8%EC%8A%B9%EB%A3%A1%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2026-11-14.html",
-      "destination": "/e/rm-%EC%A0%9C26%ED%9A%8C-%EC%88%9C%EC%B2%9C-%EB%82%A8%EC%8A%B9%EB%A3%A1%EB%A7%88%EB%9D%BC%ED%86%A4-2026-11-14.html",
       "permanent": true
     }
   ]
