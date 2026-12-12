@@ -26780,13 +26780,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://gibukidsrun.kr",
     "forecast": {
-      "tmn": -2.0,
+      "tmn": 1.0,
       "tmx": 6.0,
-      "morningTa": -0.4,
+      "morningTa": null,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -26826,13 +26826,13 @@
       "stationKm": 9
     },
     "forecast": {
-      "tmn": 0.0,
+      "tmn": 2.0,
       "tmx": 6.0,
-      "morningTa": 0.6,
+      "morningTa": null,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -26862,13 +26862,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://www.omrun.co.kr",
     "forecast": {
-      "tmn": -1.0,
+      "tmn": 1.0,
       "tmx": 5.0,
-      "morningTa": -0.4,
+      "morningTa": null,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -26899,13 +26899,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://yhitf.co.kr",
     "forecast": {
-      "tmn": -1.0,
+      "tmn": 1.0,
       "tmx": 7.0,
-      "morningTa": 0.0,
+      "morningTa": null,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -26934,13 +26934,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://charun.co.kr",
     "forecast": {
-      "tmn": -1.0,
+      "tmn": 1.0,
       "tmx": 7.0,
-      "morningTa": -0.2,
+      "morningTa": null,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -26968,13 +26968,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://order.doortoout.com/12/8/78",
     "forecast": {
-      "tmn": -7.0,
+      "tmn": -2.0,
       "tmx": 2.0,
-      "morningTa": -4.8,
-      "pop": 20,
+      "morningTa": null,
+      "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -27003,13 +27003,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://hwaseongrace.com",
     "forecast": {
-      "tmn": -2.0,
+      "tmn": 0.0,
       "tmx": 6.0,
-      "morningTa": -1.2,
+      "morningTa": null,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -27040,11 +27040,11 @@
     "forecast": {
       "tmn": 0.0,
       "tmx": 9.0,
-      "morningTa": 1.6,
+      "morningTa": 1.4,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -27078,11 +27078,11 @@
     "forecast": {
       "tmn": 2.0,
       "tmx": 11.0,
-      "morningTa": 3.4,
+      "morningTa": 4.0,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -27112,11 +27112,11 @@
     "forecast": {
       "tmn": 0.0,
       "tmx": 9.0,
-      "morningTa": 1.2,
+      "morningTa": 1.0,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -27148,11 +27148,11 @@
     "forecast": {
       "tmn": 0.0,
       "tmx": 9.0,
-      "morningTa": 0.8,
+      "morningTa": 1.4,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -27178,13 +27178,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://yssmarathon.com",
     "forecast": {
-      "tmn": 0.0,
+      "tmn": -1.0,
       "tmx": 8.0,
-      "morningTa": 1.0,
+      "morningTa": 0.8,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
@@ -27213,12 +27213,12 @@
     "applyUrl": "http://www.mtrailrun.kr/",
     "forecast": {
       "tmn": 4.0,
-      "tmx": 12.0,
-      "morningTa": 5.4,
+      "tmx": 11.0,
+      "morningTa": 6.0,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-11 19:51"
+      "asOf": "2026-12-12 11:22"
     }
   },
   {
