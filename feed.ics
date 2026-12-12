@@ -12,15 +12,15 @@ X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:rr-2026-소년소녀-가장-돕기-기부런-2026-12-12@calrank.vercel.
  app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:2026 소년소녀 가장 돕기 기부런
 LOCATION:상암동 평화광장
-DESCRIPTION:종목: 10km\, 5km\, 걷기\, 10km · 5km · 걷기\, 10km\,5km
- \,걷기\n시간: 07:30 집결\n장소: 상암동 평화광장\n접수 마
- 감: 2026-11-06\n주최: 소풍\n신청: http://gibukidsrun.kr\nhttps://ca
- lrank.kr/e/rr-2026-%EC%86%8C%EB%85%84%EC%86%8C%EB%85%80-%EA%B0%80%EC%9E%A5
- -%EB%8F%95%EA%B8%B0-%EA%B8%B0%EB%B6%80%EB%9F%B0-2026-12-12.html
+DESCRIPTION:종목: 10km\, 5km\, 걷기\, 10km\,5km\,걷기\n시간: 07:30 
+ 집결\n장소: 상암동 평화광장\n접수 마감: 2026-11-06\n주최:
+  소풍\n신청: http://gibukidsrun.kr\nhttps://calrank.kr/e/rr-2026-%EC%8
+ 6%8C%EB%85%84%EC%86%8C%EB%85%80-%EA%B0%80%EC%9E%A5-%EB%8F%95%EA%B8%B0-%EA%
+ B8%B0%EB%B6%80%EB%9F%B0-2026-12-12.html
 URL:https://calrank.kr/e/rr-2026-%EC%86%8C%EB%85%84%EC%86%8C%EB%85%80-%EA%B
  0%80%EC%9E%A5-%EB%8F%95%EA%B8%B0-%EA%B8%B0%EB%B6%80%EB%9F%B0-2026-12-12.ht
  ml
@@ -40,7 +40,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제3회-긍정의힘-마라톤-2026-12-12@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:제3회 긍정의힘 마라톤
 LOCATION:신정교 하부 영롱이 억새구장
@@ -68,14 +68,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-one-more-run-2026-12-12@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:2026 ONE MORE RUN
 LOCATION:영종구 씨사이드파크 일원
-DESCRIPTION:종목: 하프\, 10km\, 5km\, 하프 · 10km · 5km\, 하프\,1
- 0km\,5km\n시간: 오전9시 집결\n장소: 영종구 씨사이드파크 
- 일원\n접수 마감: 2026-11-10\n주최: 새마펄스\n신청: http://ww
- w.omrun.co.kr\nhttps://calrank.kr/e/rr-2026-one-more-run-2026-12-12.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\, 하프\,10km\,5km\n시간: 오전
+ 9시 집결\n장소: 영종구 씨사이드파크 일원\n접수 마감: 2
+ 026-11-10\n주최: 새마펄스\n신청: http://www.omrun.co.kr\nhttps://c
+ alrank.kr/e/rr-2026-one-more-run-2026-12-12.html
 URL:https://calrank.kr/e/rr-2026-one-more-run-2026-12-12.html
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -94,17 +94,17 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-연합뉴스-하남-국제-트레일런-페스티벌-2026-12-12
  @calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:2026 연합뉴스 하남 국제 트레일런 페스티벌
 LOCATION:미사경정공원 및 하남시 일대
-DESCRIPTION:종목: 10km\, 5km\, 15km\, 28km\, 10km · 5km · 15km · 28km\
- , 10km\,5km\,15km\,28km\n시간: 10:00 집결\n장소: 미사경정공원 
- 및 하남시 일대\n접수 마감: 2026-11-26\n주최: 연합뉴스\,하
- 남시\,한국체육대학교\n신청: http://yhitf.co.kr\nhttps://calrank
- .kr/e/rr-2026-%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4-%ED%95%98%EB%82%A8-%EA%
- B5%AD%EC%A0%9C-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%B0-%ED%8E%98%EC%8A%A4%ED%
- 8B%B0%EB%B2%8C-2026-12-12.html
+DESCRIPTION:종목: 10km\, 5km\, 15km\, 28km\, 10km\,5km\,15km\,28km\n시
+ 간: 10:00 집결\n장소: 미사경정공원 및 하남시 일대\n접수
+  마감: 2026-11-26\n주최: 연합뉴스\,하남시\,한국체육대학
+ 교\n신청: http://yhitf.co.kr\nhttps://calrank.kr/e/rr-2026-%EC%97%B0%ED
+ %95%A9%EB%89%B4%EC%8A%A4-%ED%95%98%EB%82%A8-%EA%B5%AD%EC%A0%9C-%ED%8A%B8%E
+ B%A0%88%EC%9D%BC%EB%9F%B0-%ED%8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-2026-12-12.
+ html
 URL:https://calrank.kr/e/rr-2026-%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4-%ED%9
  5%98%EB%82%A8-%EA%B5%AD%EC%A0%9C-%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%B0-%ED%
  8E%98%EC%8A%A4%ED%8B%B0%EB%B2%8C-2026-12-12.html
@@ -124,14 +124,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-성남-헤리티지-런-2026-12-12@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:2026 성남 헤리티지 런
 LOCATION:탄천종합운동장
-DESCRIPTION:종목: 10km\, 5km\, 10km · 5km\, 10km\,5km\n시간: 08:30 집
- 결\n장소: 탄천종합운동장\n접수 마감: 2026-12-01\n주최: 채
- 널A\n신청: http://charun.co.kr\nhttps://calrank.kr/e/rr-2026-%EC%84%B1%
- EB%82%A8-%ED%97%A4%EB%A6%AC%ED%8B%B0%EC%A7%80-%EB%9F%B0-2026-12-12.html
+DESCRIPTION:종목: 10km\, 5km\, 10km\,5km\n시간: 08:30 집결\n장소: 
+ 탄천종합운동장\n접수 마감: 2026-12-01\n주최: 채널A\n신청:
+  http://charun.co.kr\nhttps://calrank.kr/e/rr-2026-%EC%84%B1%EB%82%A8-%ED%
+ 97%A4%EB%A6%AC%ED%8B%B0%EC%A7%80-%EB%9F%B0-2026-12-12.html
 URL:https://calrank.kr/e/rr-2026-%EC%84%B1%EB%82%A8-%ED%97%A4%EB%A6%AC%ED%8
  B%B0%EC%A7%80-%EB%9F%B0-2026-12-12.html
 TRANSP:TRANSPARENT
@@ -150,15 +150,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-평창-스노우런-2026-12-12@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:2026 평창 스노우런
 LOCATION:알펜시아 스키점프센터
-DESCRIPTION:종목: 15km\, 7.5km\, 15km · 7.5km · 100m\n시간: 13:00 집
- 결\n장소: 알펜시아 스키점프센터\n접수 마감: 2026-12-04\n
- 주최: 평창관광문화재단\n신청: http://order.doortoout.com/12/8/
- 78\nhttps://calrank.kr/e/rr-2026-%ED%8F%89%EC%B0%BD-%EC%8A%A4%EB%85%B8%EC%
- 9A%B0%EB%9F%B0-2026-12-12.html
+DESCRIPTION:종목: 15km\, 7.5km\n시간: 13:00 집결\n장소: 알펜시
+ 아 스키점프센터\n접수 마감: 2026-12-04\n주최: 평창관광문
+ 화재단\n신청: http://order.doortoout.com/12/8/78\nhttps://calrank.kr/
+ e/rr-2026-%ED%8F%89%EC%B0%BD-%EC%8A%A4%EB%85%B8%EC%9A%B0%EB%9F%B0-2026-12-
+ 12.html
 URL:https://calrank.kr/e/rr-2026-%ED%8F%89%EC%B0%BD-%EC%8A%A4%EB%85%B8%EC%9
  A%B0%EB%9F%B0-2026-12-12.html
 TRANSP:TRANSPARENT
@@ -177,15 +177,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-화성레이스-2026-12-12@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:화성레이스
 LOCATION:봉담2생태체육공원
-DESCRIPTION:종목: 10km\, 5km\, 10km · 5km\, 10km\,5km\n시간: 오전 9
- 시 집결\n장소: 봉담2생태체육공원\n접수 마감: 2026-11-14\n
- 주최: 화성시러닝크루연맹\n신청: http://hwaseongrace.com\nhttp
- s://calrank.kr/e/rr-%ED%99%94%EC%84%B1%EB%A0%88%EC%9D%B4%EC%8A%A4-2026-12-
- 12.html
+DESCRIPTION:종목: 10km\, 5km\, 10km\,5km\n시간: 오전 9시 집결\n장
+ 소: 봉담2생태체육공원\n접수 마감: 2026-11-14\n주최: 화성
+ 시러닝크루연맹\n신청: http://hwaseongrace.com\nhttps://calrank.kr
+ /e/rr-%ED%99%94%EC%84%B1%EB%A0%88%EC%9D%B4%EC%8A%A4-2026-12-12.html
 URL:https://calrank.kr/e/rr-%ED%99%94%EC%84%B1%EB%A0%88%EC%9D%B4%EC%8A%A4-2
  026-12-12.html
 TRANSP:TRANSPARENT
@@ -204,7 +203,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제5회-밤섬-마라톤-2026-12-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:제5회 밤섬 마라톤
 LOCATION:상암월드컵공원 평화광장
@@ -231,15 +230,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제36회-진주마라톤-2026-12-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:제36회 진주마라톤
 LOCATION:진주노을공원
-DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀 · 하프 · 10km · 5k
- m\, 풀코스\, 풀\,하프\,10km\,5km\n시간: 9:30 집결\n장소: 진
- 주노을공원\n접수 마감: 2026-09-14\n주최: 진주시육상연맹\
- n신청: http://www.jinma.co.kr\nhttps://calrank.kr/e/rr-%EC%A0%9C36%ED%9A
- %8C-%EC%A7%84%EC%A3%BC%EB%A7%88%EB%9D%BC%ED%86%A4-2026-12-13.html
+DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\, 풀\,하프\,10
+ km\,5km\n시간: 9:30 집결\n장소: 진주노을공원\n접수 마감: 2
+ 026-09-14\n주최: 진주시육상연맹\n신청: http://www.jinma.co.kr\n
+ https://calrank.kr/e/rr-%EC%A0%9C36%ED%9A%8C-%EC%A7%84%EC%A3%BC%EB%A7%88%E
+ B%9D%BC%ED%86%A4-2026-12-13.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C36%ED%9A%8C-%EC%A7%84%EC%A3%BC%EB%A7%8
  8%EB%9D%BC%ED%86%A4-2026-12-13.html
 TRANSP:TRANSPARENT
@@ -258,7 +257,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-일자산tral-running-2026-12-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:제2회 일자산TRAL RUNNING
 LOCATION:일자산보훈병원앞
@@ -285,16 +284,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-시즌마감마라톤대회-2026-12-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:2026 시즌마감마라톤대회
 LOCATION:인천아사이드 경기장 북측 광장
-DESCRIPTION:종목: 하프\, 10km\, 5km\, 하프 · 10km · 5km\, 하프\,1
- 0km\,5km\n시간: 9시 출발 집결\n장소: 인천아사이드 경기장
-  북측 광장\n접수 마감: 2026-12-04\n주최: 기호일보\, 로드
- 스포츠\n신청: http://42195race.com/\nhttps://calrank.kr/e/rr-2026-%EC
- %8B%9C%EC%A6%8C%EB%A7%88%EA%B0%90%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9
- A%8C-2026-12-13.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\, 하프\,10km\,5km\n시간: 9시 
+ 출발 집결\n장소: 인천아사이드 경기장 북측 광장\n접수 
+ 마감: 2026-12-04\n주최: 기호일보\, 로드스포츠\n신청: http:/
+ /42195race.com/\nhttps://calrank.kr/e/rr-2026-%EC%8B%9C%EC%A6%8C%EB%A7%88%
+ EA%B0%90%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2026-12-13.html
 URL:https://calrank.kr/e/rr-2026-%EC%8B%9C%EC%A6%8C%EB%A7%88%EA%B0%90%EB%A7
  %88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2026-12-13.html
 TRANSP:TRANSPARENT
@@ -313,7 +311,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026이순신런페스타-2026-12-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:2026이순신런페스타
 LOCATION:아산신정호국민관광지야외음악당
@@ -340,7 +338,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-부산금정산성트레일-2026-12-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:부산금정산성트레일
 LOCATION:금정산성공원
@@ -367,7 +365,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-부산금정산성트레일-2026-12-13-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:[접수 마감] 부산금정산성트레일
 DESCRIPTION:종목: 18km\, 10km\, 18km\,10km\n시간: 09:00 집결\n장소:
@@ -391,14 +389,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-제2회-일자산-트레일-러닝-2026-12-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261213
 SUMMARY:제2회 일자산 트레일 러닝
 LOCATION:일자산보훈병원앞
-DESCRIPTION:종목: 8km · 4km\n장소: 일자산보훈병원앞\n접수 
- 마감: 2026-12-09\n신청: http://koreatrail.net/\nhttps://calrank.kr/e/r
- o-%EC%A0%9C2%ED%9A%8C-%EC%9D%BC%EC%9E%90%EC%82%B0-%ED%8A%B8%EB%A0%88%EC%9D
- %BC-%EB%9F%AC%EB%8B%9D-2026-12-13.html
+DESCRIPTION:종목: 8km · 4km\n장소: 일자산보훈병원앞\n신청: h
+ ttp://koreatrail.net/\nhttps://calrank.kr/e/ro-%EC%A0%9C2%ED%9A%8C-%EC%9D%
+ BC%EC%9E%90%EC%82%B0-%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D-2026-1
+ 2-13.html
 URL:https://calrank.kr/e/ro-%EC%A0%9C2%ED%9A%8C-%EC%9D%BC%EC%9E%90%EC%82%B0
  -%ED%8A%B8%EB%A0%88%EC%9D%BC-%EB%9F%AC%EB%8B%9D-2026-12-13.html
 TRANSP:TRANSPARENT
@@ -417,7 +415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-청춘-릴레이-마라톤-2026-12-19@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:제2회 청춘 릴레이 마라톤
 LOCATION:상암월드컵공원 평화의광장
@@ -445,17 +443,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026금산-송년-무료-초청-마라톤-축제-2026-12-19@calrank.
  vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261219
 SUMMARY:2026금산 송년 무료 초청 마라톤 축제
 LOCATION:금산세계인삼엑스포주차장
-DESCRIPTION:종목: 풀\, 10km\, 4km\, 20km\, 풀 · 20km · 10km · 4km\, 
- 풀코스\n시간: 9:00 집결\n장소: 금산세계인삼엑스포주차
- 장\n접수 마감: 2026-12-01\n주최: 전국마라톤협회\n신청: htt
- p://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478\nhttps://calra
- nk.kr/e/rr-2026%EA%B8%88%EC%82%B0-%EC%86%A1%EB%85%84-%EB%AC%B4%EB%A3%8C-%E
- C%B4%88%EC%B2%AD-%EB%A7%88%EB%9D%BC%ED%86%A4-%EC%B6%95%EC%A0%9C-2026-12-19
- .html
+DESCRIPTION:종목: 풀\, 10km\, 4km\, 20km\, 풀코스\n시간: 9:00 집
+ 결\n장소: 금산세계인삼엑스포주차장\n접수 마감: 2026-12-
+ 01\n주최: 전국마라톤협회\n신청: http://mara1080.com/event/48ef8
+ 481-d64a-4806-85ed-27293c4ea478\nhttps://calrank.kr/e/rr-2026%EA%B8%88%EC%
+ 82%B0-%EC%86%A1%EB%85%84-%EB%AC%B4%EB%A3%8C-%EC%B4%88%EC%B2%AD-%EB%A7%88%E
+ B%9D%BC%ED%86%A4-%EC%B6%95%EC%A0%9C-2026-12-19.html
 URL:https://calrank.kr/e/rr-2026%EA%B8%88%EC%82%B0-%EC%86%A1%EB%85%84-%EB%A
  C%B4%EB%A3%8C-%EC%B4%88%EC%B2%AD-%EB%A7%88%EB%9D%BC%ED%86%A4-%EC%B6%95%EC%
  A0%9C-2026-12-19.html
@@ -476,7 +473,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-슬로우런마라톤-a-k-a-동계훈련-2026-12-20@calrank.ver
  cel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261220
 SUMMARY:2026 슬로우런마라톤(a.k.a. 동계훈련)
 LOCATION:상암동 월드컵공원 평화의 광장
@@ -504,7 +501,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rw-2026-슬로우런마라톤-2026-12-20@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261220
 SUMMARY:2026 슬로우런마라톤
 LOCATION:서울
@@ -530,7 +527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-코리아-시즌-레이스-2026-12-26@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:코리아 시즌 레이스
 LOCATION:상암월드컵공원 평화광장
@@ -557,7 +554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-코리아-시즌-레이스-2026-12-26-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261216
 SUMMARY:[접수 마감] 코리아 시즌 레이스
 DESCRIPTION:종목: 5km\, 10km\, 하프\, 하프 · 10km · 5km\, 하프\,1
@@ -581,7 +578,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-경주-통포트레일-2026-12-27@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261227
 SUMMARY:경주 통포트레일
 LOCATION:경주남산 통일전주차장
@@ -608,7 +605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-경주-통포트레일-2026-12-27-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261226
 SUMMARY:[접수 마감] 경주 통포트레일
 DESCRIPTION:종목: 18km\, 10km\, 18km\,10km\n시간: 09:00 집결\n장소:
@@ -632,7 +629,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-2026-한강런-2026-12-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:2026 한강런
 LOCATION:안양천다목적광장
@@ -658,7 +655,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-2026-한강런-2026-12-28-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:[접수 마감] 2026 한강런
 DESCRIPTION:종목: 10km\, 5km\n시간: 09:00 집결\n장소: 안양천다
@@ -681,7 +678,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-한강런-준비중-2026-12-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:2026 한강런 준비중
 LOCATION:안양천다목적광장
@@ -707,7 +704,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-한강런-준비중-2026-12-28-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261212
 SUMMARY:[접수 마감] 2026 한강런 준비중
 DESCRIPTION:종목: 10km\, 5km\, 10km\,5km\n장소: 안양천다목적광
@@ -730,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2026-한강런-대회취소-2026-12-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:2026 한강런 (대회취소)
 LOCATION:안양천다목적광장
@@ -756,7 +753,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-대회취소-2026-12-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261228
 SUMMARY:대회취소
 LOCATION:대회취소
@@ -780,7 +777,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-제11회-새해일출런-2027-01-01@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270101
 SUMMARY:2027 제11회 새해일출런
 LOCATION:신정교하부육상트랙구장
@@ -807,7 +804,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-제11회-새해일출런-2027-01-01-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261214
 SUMMARY:[접수 마감] 2027 제11회 새해일출런
 DESCRIPTION:종목: 하프 · 10km · 5km\, 하프\, 10km\, 5km\n시간: 09
@@ -831,7 +828,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-제19회-전국새해알몸마라톤-2027-01-03@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270103
 SUMMARY:제19회 전국새해알몸마라톤
 LOCATION:대구 수성구 미술관로 88
@@ -859,7 +856,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-네버스탑-1500k-돌파-팀-마라톤-2027-01-04@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270104
 SUMMARY:2027 네버스탑 1500K 돌파 팀 마라톤
 LOCATION:전국
@@ -886,7 +883,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-네버스탑-1500k-돌파-팀-마라톤-2027-01-04-deadline@cal
  rank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[접수 마감] 2027 네버스탑 1500K 돌파 팀 마라톤
 DESCRIPTION:종목: 팀마라톤1500K\n장소: 전국\n접수 마감: 2026-
@@ -910,15 +907,73 @@ DESCRIPTION:2027 네버스탑 1500K 돌파 팀 마라톤 접수가 내일
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rm-팀마라톤-2027-네버스탑-돌파-팀-마라톤-2027-01-04@calra
+ nk.vercel.app
+DTSTAMP:20261212T105352Z
+DTSTART;VALUE=DATE:20270104
+SUMMARY:팀마라톤 2027 네버스탑 돌파 팀 마라톤
+LOCATION:전국
+DESCRIPTION:종목: 1500K\n시간: 00:00 집결\n장소: 전국\n접수 마
+ 감: 2026-12-31\n주최: 컴포트\n신청: http://comport.kr/sub/NEVERSTO
+ P/index.html\nhttps://calrank.kr/e/rm-%ED%8C%80%EB%A7%88%EB%9D%BC%ED%86%A4
+ -2027-%EB%84%A4%EB%B2%84%EC%8A%A4%ED%83%91-%EB%8F%8C%ED%8C%8C-%ED%8C%80-%E
+ B%A7%88%EB%9D%BC%ED%86%A4-2027-01-04.html
+URL:https://calrank.kr/e/rm-%ED%8C%80%EB%A7%88%EB%9D%BC%ED%86%A4-2027-%EB%8
+ 4%A4%EB%B2%84%EC%8A%A4%ED%83%91-%EB%8F%8C%ED%8C%8C-%ED%8C%80-%EB%A7%88%EB%
+ 9D%BC%ED%86%A4-2027-01-04.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:팀마라톤 2027 네버스탑 돌파 팀 마라톤 D-7 — 준
+ 비물과 교통편을 확인하세요
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:팀마라톤 2027 네버스탑 돌파 팀 마라톤 내일입
+ 니다 — 배번과 출발 시간을 확인하세요
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rm-팀마라톤-2027-네버스탑-돌파-팀-마라톤-2027-01-04-deadl
+ ine@calrank.vercel.app
+DTSTAMP:20261212T105352Z
+DTSTART;VALUE=DATE:20261231
+SUMMARY:[접수 마감] 팀마라톤 2027 네버스탑 돌파 팀 마라톤
+DESCRIPTION:종목: 1500K\n시간: 00:00 집결\n장소: 전국\n접수 마
+ 감: 2026-12-31\n주최: 컴포트\n신청: http://comport.kr/sub/NEVERSTO
+ P/index.html\nhttps://calrank.kr/e/rm-%ED%8C%80%EB%A7%88%EB%9D%BC%ED%86%A4
+ -2027-%EB%84%A4%EB%B2%84%EC%8A%A4%ED%83%91-%EB%8F%8C%ED%8C%8C-%ED%8C%80-%E
+ B%A7%88%EB%9D%BC%ED%86%A4-2027-01-04.html
+URL:https://calrank.kr/e/rm-%ED%8C%80%EB%A7%88%EB%9D%BC%ED%86%A4-2027-%EB%8
+ 4%A4%EB%B2%84%EC%8A%A4%ED%83%91-%EB%8F%8C%ED%8C%8C-%ED%8C%80-%EB%A7%88%EB%
+ 9D%BC%ED%86%A4-2027-01-04.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P3D
+DESCRIPTION:팀마라톤 2027 네버스탑 돌파 팀 마라톤 접수 마
+ 감 3일 전입니다
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:팀마라톤 2027 네버스탑 돌파 팀 마라톤 접수가 
+ 내일 마감됩니다
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rr-2027-서울-불암산트레일-2027-01-09@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270109
 SUMMARY:2027 서울 불암산트레일
 LOCATION:불암산자연공원관리사무소
-DESCRIPTION:종목: 12km\n장소: 불암산자연공원관리사무소\n접
- 수 마감: 2027-01-08\n주최: 명품/파브코리아\n신청: http://www
- .mtrailrun.kr/\nhttps://calrank.kr/e/rr-2027-%EC%84%9C%EC%9A%B8-%EB%B6%88%
- EC%95%94%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-09.html
+DESCRIPTION:종목: 12km\n시간: 09:00 집결\n장소: 불암산자연공
+ 원관리사무소\n접수 마감: 2027-01-08\n주최: 명품/파브코리
+ 아\n신청: http://www.mtrailrun.kr/\nhttps://calrank.kr/e/rr-2027-%EC%84
+ %9C%EC%9A%B8-%EB%B6%88%EC%95%94%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-0
+ 1-09.html
 URL:https://calrank.kr/e/rr-2027-%EC%84%9C%EC%9A%B8-%EB%B6%88%EC%95%94%EC%8
  2%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-09.html
 TRANSP:TRANSPARENT
@@ -938,13 +993,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-서울-불암산트레일-2027-01-09-deadline@calrank.vercel.ap
  p
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:[접수 마감] 2027 서울 불암산트레일
-DESCRIPTION:종목: 12km\n장소: 불암산자연공원관리사무소\n접
- 수 마감: 2027-01-08\n주최: 명품/파브코리아\n신청: http://www
- .mtrailrun.kr/\nhttps://calrank.kr/e/rr-2027-%EC%84%9C%EC%9A%B8-%EB%B6%88%
- EC%95%94%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-09.html
+DESCRIPTION:종목: 12km\n시간: 09:00 집결\n장소: 불암산자연공
+ 원관리사무소\n접수 마감: 2027-01-08\n주최: 명품/파브코리
+ 아\n신청: http://www.mtrailrun.kr/\nhttps://calrank.kr/e/rr-2027-%EC%84
+ %9C%EC%9A%B8-%EB%B6%88%EC%95%94%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-0
+ 1-09.html
 URL:https://calrank.kr/e/rr-2027-%EC%84%9C%EC%9A%B8-%EB%B6%88%EC%95%94%EC%8
  2%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-09.html
 TRANSP:TRANSPARENT
@@ -961,7 +1017,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-전마협-새해-동계-마라톤-2027-01-10@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:2027 전마협 새해 동계 마라톤
 LOCATION:금산 인삼 엑스포광장 주차장
@@ -990,7 +1046,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-전마협-새해-동계-마라톤-2027-01-10-deadline@calrank.v
  ercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:[접수 마감] 2027 전마협 새해 동계 마라톤
 DESCRIPTION:종목: 하프 · 10km · 5km\, 하프\, 10km\, 5km\n시간: 09
@@ -1018,7 +1074,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-제20회-제천의림지삼한초록길-알몸마라톤-2027-01-10@c
  alrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:제20회 제천의림지삼한초록길 알몸마라톤
 LOCATION:제천 의림지박물관 광장
@@ -1048,7 +1104,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-제20회-제천의림지삼한초록길-알몸마라톤-2027-01-10-d
  eadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[접수 마감] 제20회 제천의림지삼한초록길 알몸마
  라톤
@@ -1077,7 +1133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제21회-여수해양마라톤-2027-01-10@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:제21회 여수해양마라톤
 LOCATION:여수 진남경기장
@@ -1105,7 +1161,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제21회-여수해양마라톤-2027-01-10-deadline@calrank.vercel.ap
  p
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261218
 SUMMARY:[접수 마감] 제21회 여수해양마라톤
 DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 09:30 
@@ -1129,14 +1185,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-광주-무등산트레일-2027-01-17@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270117
 SUMMARY:광주 무등산트레일
 LOCATION:증심사버스종점 표지석앞
-DESCRIPTION:종목: 20km\, 12km\n장소: 증심사버스종점 표지석앞
- \n접수 마감: 2027-01-16\n주최: 파브코리아/명품\n신청: http:
- //www.mtrailrun.kr/\nhttps://calrank.kr/e/rr-%EA%B4%91%EC%A3%BC-%EB%AC%B4%
- EB%93%B1%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-17.html
+DESCRIPTION:종목: 20km\, 12km\n시간: 08:00 집결\n장소: 증심사버
+ 스종점 표지석앞\n접수 마감: 2027-01-16\n주최: 파브코리아
+ /명품\n신청: http://www.mtrailrun.kr/\nhttps://calrank.kr/e/rr-%EA%B4%
+ 91%EC%A3%BC-%EB%AC%B4%EB%93%B1%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01
+ -17.html
 URL:https://calrank.kr/e/rr-%EA%B4%91%EC%A3%BC-%EB%AC%B4%EB%93%B1%EC%82%B0%
  ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-17.html
 TRANSP:TRANSPARENT
@@ -1155,13 +1212,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-광주-무등산트레일-2027-01-17-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270116
 SUMMARY:[접수 마감] 광주 무등산트레일
-DESCRIPTION:종목: 20km\, 12km\n장소: 증심사버스종점 표지석앞
- \n접수 마감: 2027-01-16\n주최: 파브코리아/명품\n신청: http:
- //www.mtrailrun.kr/\nhttps://calrank.kr/e/rr-%EA%B4%91%EC%A3%BC-%EB%AC%B4%
- EB%93%B1%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-17.html
+DESCRIPTION:종목: 20km\, 12km\n시간: 08:00 집결\n장소: 증심사버
+ 스종점 표지석앞\n접수 마감: 2027-01-16\n주최: 파브코리아
+ /명품\n신청: http://www.mtrailrun.kr/\nhttps://calrank.kr/e/rr-%EA%B4%
+ 91%EC%A3%BC-%EB%AC%B4%EB%93%B1%EC%82%B0%ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01
+ -17.html
 URL:https://calrank.kr/e/rr-%EA%B4%91%EC%A3%BC-%EB%AC%B4%EB%93%B1%EC%82%B0%
  ED%8A%B8%EB%A0%88%EC%9D%BC-2027-01-17.html
 TRANSP:TRANSPARENT
@@ -1178,7 +1236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-jeju-4full-마라톤대회-2027-01-22@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270122
 SUMMARY:2027 JEJU 4FULL 마라톤대회
 LOCATION:제주특별자치도 일원
@@ -1204,7 +1262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-북극곰-마라톤-2027-01-23@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270123
 SUMMARY:2027 북극곰 마라톤
 LOCATION:신정교 하부 영롱이 억새구장
@@ -1231,7 +1289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-북극곰-마라톤-2027-01-23-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270117
 SUMMARY:[접수 마감] 2027 북극곰 마라톤
 DESCRIPTION:종목: 하프 · 10km · 5km\, 하프\, 10km\, 5km\n시간: 09
@@ -1255,7 +1313,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-스노우-트레일-런-태백-2027-2027-01-24@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270124
 SUMMARY:스노우 트레일 런 태백 2027
 LOCATION:태백 고원체육관
@@ -1283,7 +1341,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-스노우-트레일-런-태백-2027-2027-01-24-deadline@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[접수 마감] 스노우 트레일 런 태백 2027
 DESCRIPTION:종목: 17k\, 30k\n시간: 08:00 집결\n장소: 태백 고원
@@ -1310,7 +1368,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-대관령시리즈-겨울편-트레일런-트레킹-2027-01-30@calra
  nk.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:대관령시리즈 겨울편 트레일런&트레킹
 LOCATION:대관령 하늘목장
@@ -1340,7 +1398,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-대관령시리즈-겨울편-트레일런-트레킹-2027-01-30-deadl
  ine@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:[접수 마감] 대관령시리즈 겨울편 트레일런&트레킹
 DESCRIPTION:종목: 10km\, 5km\, 600m\, 1.2km\n시간: 09:30 집결\n장소
@@ -1368,7 +1426,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-동계훈련마라톤대회-2027-01-30@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270130
 SUMMARY:2027 동계훈련마라톤대회
 LOCATION:화성궁평항일원
@@ -1396,7 +1454,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-동계훈련마라톤대회-2027-01-30-deadline@calrank.vercel.
  app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270115
 SUMMARY:[접수 마감] 2027 동계훈련마라톤대회
 DESCRIPTION:종목: 하프\, 10km\, 32km\n시간: 9시 30분 집결\n장소
@@ -1422,7 +1480,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-평창-대관령-알몸마라톤-2027-01-31@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:2027 평창 대관령 알몸마라톤
 LOCATION:대관령눈꽃축제장
@@ -1450,7 +1508,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-전마협-고흥-누리호-마라톤-대회-2027-02-13@calrank.
  vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270213
 SUMMARY:2027 전마협 고흥 누리호 마라톤 대회
 LOCATION:고흥만 수변노을공원
@@ -1480,7 +1538,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-희망드림-제24회-동계마라톤대회-2027-02-14@calrank.verce
  l.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270214
 SUMMARY:희망드림 제24회 동계마라톤대회
 LOCATION:여의도 한강 물빛광장
@@ -1507,7 +1565,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-초코런-2027-02-14@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270214
 SUMMARY:2027 초코런
 LOCATION:신정교하부육상트랙구장
@@ -1533,7 +1591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-초코런-2027-02-14-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270127
 SUMMARY:[접수 마감] 2027 초코런
 DESCRIPTION:종목: 10km\, 5km\n시간: 09:00 집결\n장소: 신정교하
@@ -1557,7 +1615,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-전마협-청주-무심천-투데이-마라톤-토-2027-02-20@c
  alrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:2027 전마협 청주 무심천 투데이 마라톤(토)
 LOCATION:청주 무심천 롤러스케이트장
@@ -1585,7 +1643,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-희망-청춘-런-2027-02-20@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:2027 희망 청춘 런
 LOCATION:신정교 하부 영롱이 억새구장
@@ -1612,7 +1670,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-희망-청춘-런-2027-02-20-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270211
 SUMMARY:[접수 마감] 2027 희망 청춘 런
 DESCRIPTION:종목: 하프\, 10km\, 5km\, 32 km\, 하프 · 10km · 5km\n
@@ -1636,7 +1694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제23회-밀양아리랑마라톤-2027-02-20@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:제23회 밀양아리랑마라톤
 LOCATION:밀양종합운동장
@@ -1664,7 +1722,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제23회-밀양아리랑마라톤-2027-02-20-deadline@calrank.vercel
  .app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:[접수 마감] 제23회 밀양아리랑마라톤
 DESCRIPTION:종목: 하프\, 10km\, 5km\, 하프\,10km\,5km\n시간: 10:00 
@@ -1691,7 +1749,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-전마협-청주-무심천-투데이-마라톤-2027-02-20@calra
  nk.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:2027 전마협 청주 무심천 투데이 마라톤
 LOCATION:청주 무심천 롤러스케이트장
@@ -1721,7 +1779,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-전마협-청주-무심천-투데이-마라톤-2027-02-20-deadl
  ine@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261220
 SUMMARY:[접수 마감] 2027 전마협 청주 무심천 투데이 마라톤
 DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 청주 무심천 롤러스
@@ -1750,7 +1808,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-전마협-청주-무심천-노을-마라톤-2027-02-20@calrank.
  vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:2027 전마협 청주 무심천 노을 마라톤
 LOCATION:청주 무심천 롤러스케이트장
@@ -1779,15 +1837,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-낭만러너마라톤-2027-02-20@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:2027 낭만러너마라톤
 LOCATION:신정교 하부 영롱이 억새구장
-DESCRIPTION:종목: 하프\, 10km\, 5km\, 32 km\n장소: 신정교 하부 
- 영롱이 억새구장\n접수 마감: 2027-02-14\n주최: (사)중소자
- 영업총연합회\n신청: http://hope-young.kr\nhttps://calrank.kr/e/rr-
- 2027-%EB%82%AD%EB%A7%8C%EB%9F%AC%EB%84%88%EB%A7%88%EB%9D%BC%ED%86%A4-2027-
- 02-20.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\, 32 km\, 32km\n시간: 09:00 집
+ 결\n장소: 신정교 하부 영롱이 억새구장\n접수 마감: 2027-
+ 02-14\n주최: (사)중소자영업총연합회\n신청: http://hope-young
+ .kr\nhttps://calrank.kr/e/rr-2027-%EB%82%AD%EB%A7%8C%EB%9F%AC%EB%84%88%EB%
+ A7%88%EB%9D%BC%ED%86%A4-2027-02-20.html
 URL:https://calrank.kr/e/rr-2027-%EB%82%AD%EB%A7%8C%EB%9F%AC%EB%84%88%EB%A7
  %88%EB%9D%BC%ED%86%A4-2027-02-20.html
 TRANSP:TRANSPARENT
@@ -1806,14 +1864,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-낭만러너마라톤-2027-02-20-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270214
 SUMMARY:[접수 마감] 2027 낭만러너마라톤
-DESCRIPTION:종목: 하프\, 10km\, 5km\, 32 km\n장소: 신정교 하부 
- 영롱이 억새구장\n접수 마감: 2027-02-14\n주최: (사)중소자
- 영업총연합회\n신청: http://hope-young.kr\nhttps://calrank.kr/e/rr-
- 2027-%EB%82%AD%EB%A7%8C%EB%9F%AC%EB%84%88%EB%A7%88%EB%9D%BC%ED%86%A4-2027-
- 02-20.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\, 32 km\, 32km\n시간: 09:00 집
+ 결\n장소: 신정교 하부 영롱이 억새구장\n접수 마감: 2027-
+ 02-14\n주최: (사)중소자영업총연합회\n신청: http://hope-young
+ .kr\nhttps://calrank.kr/e/rr-2027-%EB%82%AD%EB%A7%8C%EB%9F%AC%EB%84%88%EB%
+ A7%88%EB%9D%BC%ED%86%A4-2027-02-20.html
 URL:https://calrank.kr/e/rr-2027-%EB%82%AD%EB%A7%8C%EB%9F%AC%EB%84%88%EB%A7
  %88%EB%9D%BC%ED%86%A4-2027-02-20.html
 TRANSP:TRANSPARENT
@@ -1831,7 +1889,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-전마협-청주-무심천-투데이-마라톤-2027-02-21@calra
  nk.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:2027 전마협 청주 무심천 투데이 마라톤
 LOCATION:청주 무심천 롤러스케이트장
@@ -1861,7 +1919,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-전마협-청주-무심천-투데이-마라톤-2027-02-21-deadl
  ine@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[접수 마감] 2027 전마협 청주 무심천 투데이 마라톤
 DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 오전 9
@@ -1890,7 +1948,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-전마협-청주-무심천-투데이-마라톤-일-2027-02-21@c
  alrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:2027 전마협 청주 무심천 투데이 마라톤(일)
 LOCATION:청주 무심천 롤러스케이트장
@@ -1918,14 +1976,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-고구려마라톤-2027-02-21@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:2027 고구려마라톤
 LOCATION:성북구 우이천 다목적광장
-DESCRIPTION:종목: 풀\, 하프\, 10km\, 32Km 코스\n장소: 성북구 
- 우이천 다목적광장\n접수 마감: 2026-01-22\n주최: 러너블 
- 주식회사\n신청: http://runable.me\nhttps://calrank.kr/e/rr-2027-%EA%
- B3%A0%EA%B5%AC%EB%A0%A4%EB%A7%88%EB%9D%BC%ED%86%A4-2027-02-21.html
+DESCRIPTION:종목: 풀\, 하프\, 10km\, 32Km 코스\, 풀코스\n시간: 
+ 9:00 집결\n장소: 성북구 우이천 다목적광장\n접수 마감: 2
+ 026-01-22\n주최: 러너블 주식회사\n신청: http://runable.me\nhttp
+ s://calrank.kr/e/rr-2027-%EA%B3%A0%EA%B5%AC%EB%A0%A4%EB%A7%88%EB%9D%BC%ED%
+ 86%A4-2027-02-21.html
 URL:https://calrank.kr/e/rr-2027-%EA%B3%A0%EA%B5%AC%EB%A0%A4%EB%A7%88%EB%9D
  %BC%ED%86%A4-2027-02-21.html
 TRANSP:TRANSPARENT
@@ -1944,7 +2003,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-런텐-세종-전국-10k-대회-2027-02-27@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:런텐 세종 전국 대회
 LOCATION:금강 러닝성지
@@ -1972,7 +2031,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-런텐-세종-전국-10k-대회-2027-02-27-deadline@calrank.vercel.a
  pp
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:[접수 마감] 런텐 세종 전국 대회
 DESCRIPTION:종목: 10km\, 5km\n시간: 09:00 집결\n장소: 금강 러닝
@@ -1997,7 +2056,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-희망드림-제24회-동계-국제마라톤대회-2027-02-27@calran
  k.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270227
 SUMMARY:희망드림 제24회 동계 국제마라톤대회
 LOCATION:여의도(한강) 물빛광장
@@ -2027,7 +2086,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-희망드림-제24회-동계-국제마라톤대회-2027-02-27-deadli
  ne@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270110
 SUMMARY:[접수 마감] 희망드림 제24회 동계 국제마라톤대회
 DESCRIPTION:종목: 하프\, 10km\, 5km\, 32km\n시간: 08:00 집결\n장
@@ -2055,7 +2114,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-정읍동학마라톤-2027-02-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:2027 정읍동학마라톤
 LOCATION:정읍 체육트레이닝센터(운동장)
@@ -2082,7 +2141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-정읍동학마라톤-2027-02-28-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:[접수 마감] 2027 정읍동학마라톤
 DESCRIPTION:종목: 풀\, 10km\, 5km\, 30km\, 풀코스\n시간: 08:30 집
@@ -2107,7 +2166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제11회-산불조심한국-서울마라톤-2027-02-28@calrank.verce
  l.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:제11회 산불조심한국 서울마라톤
 LOCATION:수서 광평교
@@ -2137,7 +2196,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제11회-산불조심한국-서울마라톤-2027-02-28-deadline@calr
  ank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:[접수 마감] 제11회 산불조심한국 서울마라톤
 DESCRIPTION:종목: 풀\, 하프\, 10km\, 6km\, 풀코스\, 풀\,하프\,10
@@ -2165,7 +2224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-경기수원국제하프마라톤-2027-02-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:2027 경기수원국제하프마라톤
 LOCATION:수원종합운동장
@@ -2192,7 +2251,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-대구마라톤-2027-02-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:2027 대구마라톤
 LOCATION:국채보상운동기념공원
@@ -2219,7 +2278,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-전북특별자치도-3-1절-마라톤-2027-02-28@calrank.verce
  l.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:2027 전북특별자치도 3.1절 마라톤
 LOCATION:전주월드컵경기장
@@ -2248,7 +2307,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-전북특별자치도-3-1절-마라톤-2027-02-28-deadline@calr
  ank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270120
 SUMMARY:[접수 마감] 2027 전북특별자치도 3.1절 마라톤
 DESCRIPTION:종목: 31km\,하프\,10km\,5km\, 하프\, 10km\, 5km\, 31km\n
@@ -2275,7 +2334,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-고구려마라톤-2027-02-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:2027 고구려마라톤
 LOCATION:한강시민공원 뚝섬유원지 수변마
@@ -2301,7 +2360,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-고구려마라톤-2027-02-28-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270121
 SUMMARY:[접수 마감] 2027 고구려마라톤
 DESCRIPTION:종목: 풀\, 하프\, 10km\, 32km\n장소: 한강시민공원 
@@ -2324,7 +2383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-2027-경기수원국제마라톤-2027-02-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:2027 경기수원국제마라톤
 LOCATION:수원종합운동장
@@ -2351,7 +2410,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-건강달리기-2027-대구마라톤-2027-02-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:건강달리기 2027 대구마라톤
 LOCATION:국채보상공원 및 시내 일원
@@ -2379,7 +2438,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-머니투데이방송-삼일절-마라톤-2027-03-01@calrank.ve
  rcel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270301
 SUMMARY:2027 머니투데이방송 삼일절 마라톤
 LOCATION:뚝섬한강공원 수변무대
@@ -2408,15 +2467,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-안양천-새봄맞이-마라톤-2027-03-06@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270306
 SUMMARY:2027 안양천 새봄맞이 마라톤
 LOCATION:신정교 하부 영롱이 억새구장
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 신정교 하부 영롱이
-  억새구장\n접수 마감: 2027-02-28\n주최: (사)국민성공시대\
- n신청: http://new-spring.kr/\nhttps://calrank.kr/e/rr-2027-%EC%95%88%EC%
- 96%91%EC%B2%9C-%EC%83%88%EB%B4%84%EB%A7%9E%EC%9D%B4-%EB%A7%88%EB%9D%BC%ED%
- 86%A4-2027-03-06.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 신
+ 정교 하부 영롱이 억새구장\n접수 마감: 2027-02-28\n주최: (
+ 사)국민성공시대\n신청: http://new-spring.kr/\nhttps://calrank.kr/
+ e/rr-2027-%EC%95%88%EC%96%91%EC%B2%9C-%EC%83%88%EB%B4%84%EB%A7%9E%EC%9D%B4
+ -%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-06.html
 URL:https://calrank.kr/e/rr-2027-%EC%95%88%EC%96%91%EC%B2%9C-%EC%83%88%EB%B
  4%84%EB%A7%9E%EC%9D%B4-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-06.html
 TRANSP:TRANSPARENT
@@ -2436,14 +2495,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-안양천-새봄맞이-마라톤-2027-03-06-deadline@calrank.ve
  rcel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:[접수 마감] 2027 안양천 새봄맞이 마라톤
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 신정교 하부 영롱이
-  억새구장\n접수 마감: 2027-02-28\n주최: (사)국민성공시대\
- n신청: http://new-spring.kr/\nhttps://calrank.kr/e/rr-2027-%EC%95%88%EC%
- 96%91%EC%B2%9C-%EC%83%88%EB%B4%84%EB%A7%9E%EC%9D%B4-%EB%A7%88%EB%9D%BC%ED%
- 86%A4-2027-03-06.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 신
+ 정교 하부 영롱이 억새구장\n접수 마감: 2027-02-28\n주최: (
+ 사)국민성공시대\n신청: http://new-spring.kr/\nhttps://calrank.kr/
+ e/rr-2027-%EC%95%88%EC%96%91%EC%B2%9C-%EC%83%88%EB%B4%84%EB%A7%9E%EC%9D%B4
+ -%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-06.html
 URL:https://calrank.kr/e/rr-2027-%EC%95%88%EC%96%91%EC%B2%9C-%EC%83%88%EB%B
  4%84%EB%A7%9E%EC%9D%B4-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-06.html
 TRANSP:TRANSPARENT
@@ -2462,7 +2521,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-무주-반딧불-하프-마라톤-2027-03-07@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:2027 무주 반딧불 하프 마라톤
 LOCATION:무주 등나무운동장
@@ -2489,7 +2548,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-부천국제10km로드레이스-2027-03-07@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:2027 부천국제10km로드레이스
 LOCATION:부천시청 차없는거리
@@ -2517,7 +2576,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-부천국제10km로드레이스-2027-03-07-deadline@calrank.ver
  cel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:[접수 마감] 2027 부천국제10km로드레이스
 DESCRIPTION:종목: 10km\, 3.5km 건강달리기\, 10km · 3.5km 건강달
@@ -2543,15 +2602,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제15회-안중근-평화-마라톤-2027-03-07@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:제15회 안중근 평화 마라톤
 LOCATION:여의도한강공원 물빛광장
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 여의도한강공원 물
- 빛광장\n접수 마감: 2027-02-28\n주최: 안중근청년아카데미\
- n신청: http://ajgrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C15%ED%9A%8C-%
- EC%95%88%EC%A4%91%EA%B7%BC-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-
- 2027-03-07.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 08:00 집결\n장소: 여
+ 의도한강공원 물빛광장\n접수 마감: 2027-02-28\n주최: 안중
+ 근청년아카데미\n신청: http://ajgrun.kr/\nhttps://calrank.kr/e/rr-
+ %EC%A0%9C15%ED%9A%8C-%EC%95%88%EC%A4%91%EA%B7%BC-%ED%8F%89%ED%99%94-%EB%A7
+ %88%EB%9D%BC%ED%86%A4-2027-03-07.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C15%ED%9A%8C-%EC%95%88%EC%A4%91%EA%B7%B
  C-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-07.html
 TRANSP:TRANSPARENT
@@ -2571,14 +2630,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제15회-안중근-평화-마라톤-2027-03-07-deadline@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:[접수 마감] 제15회 안중근 평화 마라톤
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 여의도한강공원 물
- 빛광장\n접수 마감: 2027-02-28\n주최: 안중근청년아카데미\
- n신청: http://ajgrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C15%ED%9A%8C-%
- EC%95%88%EC%A4%91%EA%B7%BC-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-
- 2027-03-07.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 08:00 집결\n장소: 여
+ 의도한강공원 물빛광장\n접수 마감: 2027-02-28\n주최: 안중
+ 근청년아카데미\n신청: http://ajgrun.kr/\nhttps://calrank.kr/e/rr-
+ %EC%A0%9C15%ED%9A%8C-%EC%95%88%EC%A4%91%EA%B7%BC-%ED%8F%89%ED%99%94-%EB%A7
+ %88%EB%9D%BC%ED%86%A4-2027-03-07.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C15%ED%9A%8C-%EC%95%88%EC%A4%91%EA%B7%B
  C-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-07.html
 TRANSP:TRANSPARENT
@@ -2598,7 +2657,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-건강달리기-2027-부천국제로드레이스-2027-03-07@calrank.
  vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:건강달리기 2027 부천국제로드레이스
 LOCATION:부천시청 차없는거리
@@ -2627,7 +2686,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-건강달리기-2027-부천국제로드레이스-2027-03-07-deadline
  @calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270106
 SUMMARY:[접수 마감] 건강달리기 2027 부천국제로드레이스
 DESCRIPTION:종목: 10km\n시간: 08:00 집결\n장소: 부천시청 차없
@@ -2654,7 +2713,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-2027-무주-반딧불-마라톤-2027-03-07@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:2027 무주 반딧불 마라톤
 LOCATION:무주 등나무운동장
@@ -2682,7 +2741,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-2027-무주-반딧불-마라톤-2027-03-07-deadline@calrank.vercel.a
  pp
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:[접수 마감] 2027 무주 반딧불 마라톤
 DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 8:30 집결\n장소: 무
@@ -2707,7 +2766,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제21회-창녕부곡온천마라톤-2027-03-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270313
 SUMMARY:제21회 창녕부곡온천마라톤
 LOCATION:창녕스포츠파크 5구장
@@ -2735,7 +2794,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제21회-창녕부곡온천마라톤-2027-03-13-deadline@calrank.ver
  cel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270108
 SUMMARY:[접수 마감] 제21회 창녕부곡온천마라톤
 DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:30 집결\n장소: 창
@@ -2762,7 +2821,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-금산-인삼-웰빙-마라톤대회-2027-03-13@calrank.vercel.
  app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270313
 SUMMARY:2027 금산 인삼 웰빙 마라톤대회
 LOCATION:금산인삼엑스포주차장
@@ -2792,7 +2851,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제15회-산불예방-남산-우정마라톤-2027-03-14@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270314
 SUMMARY:제15회 산불예방 남산 우정마라톤
 LOCATION:장충단공원 (장충단 야구장 앞
@@ -2821,7 +2880,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제15회-산불예방-남산-우정마라톤-2027-03-14-deadline@cal
  rank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270214
 SUMMARY:[접수 마감] 제15회 산불예방 남산 우정마라톤
 DESCRIPTION:종목: 15km\, 8km\n시간: 9:00 집결\n장소: 장충단공
@@ -2848,7 +2907,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-부산다대포마라톤-2027-03-14@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270314
 SUMMARY:2027 부산다대포마라톤
 LOCATION:부산 다대포해변공원 도로 앞
@@ -2875,7 +2934,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-부산다대포마라톤-2027-03-14-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261220
 SUMMARY:[접수 마감] 2027 부산다대포마라톤
 DESCRIPTION:종목: 하프\, 10km\, 5km\, 하프 · 10km · 5km\n시간: 09
@@ -2899,7 +2958,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제28회-이천-도자기-마라톤-2027-03-14@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270314
 SUMMARY:제28회 이천 도자기 마라톤
 LOCATION:이천종합운동장
@@ -2926,14 +2985,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027성주참외전국마라톤-2027-03-14@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270314
 SUMMARY:2027성주참외전국마라톤
 LOCATION:성주별고을운동장
-DESCRIPTION:종목: 추후안내\n장소: 성주별고을운동장\n접수 
- 마감: 2026-12-31\n주최: 성주군체육회\n신청: http://sjmelon.kr\
- nhttps://calrank.kr/e/rr-2027%EC%84%B1%EC%A3%BC%EC%B0%B8%EC%99%B8%EC%A0%84
- %EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-14.html
+DESCRIPTION:종목: 추후안내\n시간: 09:00 집결\n장소: 성주별
+ 고을운동장\n접수 마감: 2026-12-31\n주최: 성주군체육회\n
+ 신청: http://sjmelon.kr\nhttps://calrank.kr/e/rr-2027%EC%84%B1%EC%A3%BC%
+ EC%B0%B8%EC%99%B8%EC%A0%84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-14.
+ html
 URL:https://calrank.kr/e/rr-2027%EC%84%B1%EC%A3%BC%EC%B0%B8%EC%99%B8%EC%A0%
  84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-14.html
 TRANSP:TRANSPARENT
@@ -2953,13 +3013,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027성주참외전국마라톤-2027-03-14-deadline@calrank.vercel.a
  pp
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[접수 마감] 2027성주참외전국마라톤
-DESCRIPTION:종목: 추후안내\n장소: 성주별고을운동장\n접수 
- 마감: 2026-12-31\n주최: 성주군체육회\n신청: http://sjmelon.kr\
- nhttps://calrank.kr/e/rr-2027%EC%84%B1%EC%A3%BC%EC%B0%B8%EC%99%B8%EC%A0%84
- %EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-14.html
+DESCRIPTION:종목: 추후안내\n시간: 09:00 집결\n장소: 성주별
+ 고을운동장\n접수 마감: 2026-12-31\n주최: 성주군체육회\n
+ 신청: http://sjmelon.kr\nhttps://calrank.kr/e/rr-2027%EC%84%B1%EC%A3%BC%
+ EC%B0%B8%EC%99%B8%EC%A0%84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-14.
+ html
 URL:https://calrank.kr/e/rr-2027%EC%84%B1%EC%A3%BC%EC%B0%B8%EC%99%B8%EC%A0%
  84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-14.html
 TRANSP:TRANSPARENT
@@ -2977,14 +3038,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-청춘레이스-2027-03-14@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270314
 SUMMARY:제2회 청춘레이스
 LOCATION:우이천 다목적광장
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 우이천 다목적광장\
- n접수 마감: 2027-03-07\n주최: 행복한가게\n신청: http://youngr
- ace.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%B2%AD%EC%B6%98%EB
- %A0%88%EC%9D%B4%EC%8A%A4-2027-03-14.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 우
+ 이천 다목적광장\n접수 마감: 2027-03-07\n주최: 행복한가게
+ \n신청: http://youngrace.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8
+ C-%EC%B2%AD%EC%B6%98%EB%A0%88%EC%9D%B4%EC%8A%A4-2027-03-14.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%B2%AD%EC%B6%98%EB%A0%88
  %EC%9D%B4%EC%8A%A4-2027-03-14.html
 TRANSP:TRANSPARENT
@@ -3003,13 +3064,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-청춘레이스-2027-03-14-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270307
 SUMMARY:[접수 마감] 제2회 청춘레이스
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 우이천 다목적광장\
- n접수 마감: 2027-03-07\n주최: 행복한가게\n신청: http://youngr
- ace.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%B2%AD%EC%B6%98%EB
- %A0%88%EC%9D%B4%EC%8A%A4-2027-03-14.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 우
+ 이천 다목적광장\n접수 마감: 2027-03-07\n주최: 행복한가게
+ \n신청: http://youngrace.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8
+ C-%EC%B2%AD%EC%B6%98%EB%A0%88%EC%9D%B4%EC%8A%A4-2027-03-14.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%B2%AD%EC%B6%98%EB%A0%88
  %EC%9D%B4%EC%8A%A4-2027-03-14.html
 TRANSP:TRANSPARENT
@@ -3026,7 +3087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-제11회-포항철강마라톤-2027-03-20@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270320
 SUMMARY:2027 제11회 포항철강마라톤
 LOCATION:송도해수욕장 일원
@@ -3054,7 +3115,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-제11회-포항철강마라톤-2027-03-20-deadline@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:[접수 마감] 2027 제11회 포항철강마라톤
 DESCRIPTION:종목: 10km\, 5km\, 5km 학생\n시간: 09:00 집결\n장소: 
@@ -3080,7 +3141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-동아일보-서울국제마라톤-2027-03-21@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270321
 SUMMARY:동아일보 서울국제마라톤
 LOCATION:서울 광화문
@@ -3106,7 +3167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-2027-서울마라톤-2027-03-21@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270321
 SUMMARY:2027 서울마라톤
 LOCATION:광화문광장
@@ -3132,15 +3193,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-아산희망나눔-마라톤-2027-03-21@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270321
 SUMMARY:2027 아산희망나눔 마라톤
 LOCATION:아산 은행나무길
-DESCRIPTION:종목: 10km\, 5km\, 걷기\n장소: 아산 은행나무길\n
- 접수 마감: 2026-03-20\n주최: 주식회사 오소컴퍼니\n신청: h
- ttp://asanhope2027.imweb.me/\nhttps://calrank.kr/e/rr-2027-%EC%95%84%EC%82
- %B0%ED%9D%AC%EB%A7%9D%EB%82%98%EB%88%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-0
- 3-21.html
+DESCRIPTION:종목: 10km\, 5km\, 걷기\n시간: 09:00 집결\n장소: 아
+ 산 은행나무길\n접수 마감: 2026-03-20\n주최: 주식회사 오
+ 소컴퍼니\n신청: http://asanhope2027.imweb.me/\nhttps://calrank.kr/e/
+ rr-2027-%EC%95%84%EC%82%B0%ED%9D%AC%EB%A7%9D%EB%82%98%EB%88%94-%EB%A7%88%E
+ B%9D%BC%ED%86%A4-2027-03-21.html
 URL:https://calrank.kr/e/rr-2027-%EC%95%84%EC%82%B0%ED%9D%AC%EB%A7%9D%EB%82
  %98%EB%88%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-21.html
 TRANSP:TRANSPARENT
@@ -3159,14 +3220,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제12회-김대중-평화-마라톤-2027-03-27@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270327
 SUMMARY:제12회 김대중 평화 마라톤
 LOCATION:뚝섬한강공원 수변무대
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 뚝섬한강공원 수변
- 무대\n접수 마감: 2027-03-21\n주최: 김대중재단\n신청: http:/
- /kdjrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C12%ED%9A%8C-%EA%B9%80%EB%8C%
- 80%EC%A4%91-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 08:00 집결\n장소: 뚝
+ 섬한강공원 수변무대\n접수 마감: 2027-03-21\n주최: 김대중
+ 재단\n신청: http://kdjrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C12%ED%
+ 9A%8C-%EA%B9%80%EB%8C%80%EC%A4%91-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED
+ %86%A4-2027-03-27.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C12%ED%9A%8C-%EA%B9%80%EB%8C%80%EC%A4%9
  1-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
 TRANSP:TRANSPARENT
@@ -3186,13 +3248,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제12회-김대중-평화-마라톤-2027-03-27-deadline@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270321
 SUMMARY:[접수 마감] 제12회 김대중 평화 마라톤
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 뚝섬한강공원 수변
- 무대\n접수 마감: 2027-03-21\n주최: 김대중재단\n신청: http:/
- /kdjrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C12%ED%9A%8C-%EA%B9%80%EB%8C%
- 80%EC%A4%91-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 08:00 집결\n장소: 뚝
+ 섬한강공원 수변무대\n접수 마감: 2027-03-21\n주최: 김대중
+ 재단\n신청: http://kdjrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C12%ED%
+ 9A%8C-%EA%B9%80%EB%8C%80%EC%A4%91-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED
+ %86%A4-2027-03-27.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C12%ED%9A%8C-%EA%B9%80%EB%8C%80%EC%A4%9
  1-%ED%8F%89%ED%99%94-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
 TRANSP:TRANSPARENT
@@ -3211,15 +3274,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제24회-태화강-국제-마라톤-2027-03-27@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270327
 SUMMARY:제24회 태화강 국제 마라톤
 LOCATION:태화강 국가정원 야외공연장
-DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\n장소: 태화강 국가정
- 원 야외공연장\n접수 마감: 2027-02-21\n주최: (주)울산매일
- 신문사\n신청: http://www.ulsanmaeilmara.com\nhttps://calrank.kr/e/rr-
- %EC%A0%9C24%ED%9A%8C-%ED%83%9C%ED%99%94%EA%B0%95-%EA%B5%AD%EC%A0%9C-%EB%A7
- %88%EB%9D%BC%ED%86%A4-2027-03-27.html
+DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 08:20 
+ 집결\n장소: 태화강 국가정원 야외공연장\n접수 마감: 202
+ 7-02-21\n주최: (주)울산매일신문사\n신청: http://www.ulsanmaeil
+ mara.com\nhttps://calrank.kr/e/rr-%EC%A0%9C24%ED%9A%8C-%ED%83%9C%ED%99%94%
+ EA%B0%95-%EA%B5%AD%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C24%ED%9A%8C-%ED%83%9C%ED%99%94%EA%B0%9
  5-%EA%B5%AD%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
 TRANSP:TRANSPARENT
@@ -3239,14 +3302,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제24회-태화강-국제-마라톤-2027-03-27-deadline@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270221
 SUMMARY:[접수 마감] 제24회 태화강 국제 마라톤
-DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\n장소: 태화강 국가정
- 원 야외공연장\n접수 마감: 2027-02-21\n주최: (주)울산매일
- 신문사\n신청: http://www.ulsanmaeilmara.com\nhttps://calrank.kr/e/rr-
- %EC%A0%9C24%ED%9A%8C-%ED%83%9C%ED%99%94%EA%B0%95-%EA%B5%AD%EC%A0%9C-%EB%A7
- %88%EB%9D%BC%ED%86%A4-2027-03-27.html
+DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 08:20 
+ 집결\n장소: 태화강 국가정원 야외공연장\n접수 마감: 202
+ 7-02-21\n주최: (주)울산매일신문사\n신청: http://www.ulsanmaeil
+ mara.com\nhttps://calrank.kr/e/rr-%EC%A0%9C24%ED%9A%8C-%ED%83%9C%ED%99%94%
+ EA%B0%95-%EA%B5%AD%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C24%ED%9A%8C-%ED%83%9C%ED%99%94%EA%B0%9
  5-%EA%B5%AD%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
 TRANSP:TRANSPARENT
@@ -3266,15 +3329,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-입춘대길-춘천소양강마라톤-2027-03-27@calrank.ver
  cel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270327
 SUMMARY:제2회 입춘대길 춘천소양강마라톤
 LOCATION:강원춘천시 소양강댐 하류주차장
-DESCRIPTION:종목: 10km\, 5km\n장소: 강원춘천시 소양강댐 하류
- 주차장\n접수 마감: 2027-02-12\n주최: 강원도민일보\n신청: 
- http://ccpmarathon.kr/spring\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-
- %EC%9E%85%EC%B6%98%EB%8C%80%EA%B8%B8-%EC%B6%98%EC%B2%9C%EC%86%8C%EC%96%91%
- EA%B0%95%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
+DESCRIPTION:종목: 10km\, 5km\n시간: 오전 9시 집결\n장소: 강원
+ 춘천시 소양강댐 하류주차장\n접수 마감: 2027-02-12\n주최:
+  강원도민일보\n신청: http://ccpmarathon.kr/spring\nhttps://calrank
+ .kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%9E%85%EC%B6%98%EB%8C%80%EA%B8%B8-%EC%B6%9
+ 8%EC%B2%9C%EC%86%8C%EC%96%91%EA%B0%95%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-2
+ 7.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%9E%85%EC%B6%98%EB%8C%80
  %EA%B8%B8-%EC%B6%98%EC%B2%9C%EC%86%8C%EC%96%91%EA%B0%95%EB%A7%88%EB%9D%BC%
  ED%86%A4-2027-03-27.html
@@ -3295,14 +3359,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-입춘대길-춘천소양강마라톤-2027-03-27-deadline@ca
  lrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270212
 SUMMARY:[접수 마감] 제2회 입춘대길 춘천소양강마라톤
-DESCRIPTION:종목: 10km\, 5km\n장소: 강원춘천시 소양강댐 하류
- 주차장\n접수 마감: 2027-02-12\n주최: 강원도민일보\n신청: 
- http://ccpmarathon.kr/spring\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-
- %EC%9E%85%EC%B6%98%EB%8C%80%EA%B8%B8-%EC%B6%98%EC%B2%9C%EC%86%8C%EC%96%91%
- EA%B0%95%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-27.html
+DESCRIPTION:종목: 10km\, 5km\n시간: 오전 9시 집결\n장소: 강원
+ 춘천시 소양강댐 하류주차장\n접수 마감: 2027-02-12\n주최:
+  강원도민일보\n신청: http://ccpmarathon.kr/spring\nhttps://calrank
+ .kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%9E%85%EC%B6%98%EB%8C%80%EA%B8%B8-%EC%B6%9
+ 8%EC%B2%9C%EC%86%8C%EC%96%91%EA%B0%95%EB%A7%88%EB%9D%BC%ED%86%A4-2027-03-2
+ 7.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%9E%85%EC%B6%98%EB%8C%80
  %EA%B8%B8-%EC%B6%98%EC%B2%9C%EC%86%8C%EC%96%91%EA%B0%95%EB%A7%88%EB%9D%BC%
  ED%86%A4-2027-03-27.html
@@ -3322,7 +3387,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제34회-315마라톤-2027-03-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:제34회 315마라톤
 LOCATION:3.15해양누리공원
@@ -3348,7 +3413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제34회-315마라톤-2027-03-28-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:[접수 마감] 제34회 315마라톤
 DESCRIPTION:종목: 10km\, 5km\, 10km · 5km\n시간: 10:00 집결\n장소:
@@ -3371,7 +3436,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제26회-합천벚꽃마라톤-2027-03-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:제26회 합천벚꽃마라톤
 LOCATION:합천공설운동장
@@ -3399,7 +3464,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제26회-합천벚꽃마라톤-2027-03-28-deadline@calrank.vercel.ap
  p
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[접수 마감] 제26회 합천벚꽃마라톤
 DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 09:00 
@@ -3423,7 +3488,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제3회-영광광풍마라톤-2027-03-28@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270328
 SUMMARY:제3회 영광광풍마라톤
 LOCATION:영광 스포디움
@@ -3451,7 +3516,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-장수트레일레이스-spring-노스페이스-2027-04-03@calrank.v
  ercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270403
 SUMMARY:JTR 70 장수트레일레이스 Spring 노스페이스
 LOCATION:장수종합경기장
@@ -3479,14 +3544,14 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-버닝런-2027-2027-04-03@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270403
 SUMMARY:버닝런 2027
 LOCATION:한강공원 여의도 너른들판
-DESCRIPTION:종목: 10km\, 5km\, 7km\n장소: 한강공원 여의도 너른
- 들판\n접수 마감: 2027-03-02\n주최: (주)비즈한국\, 런앤런\n
- 신청: http://www.burningrun.co.kr\nhttps://calrank.kr/e/rr-%EB%B2%84%EB%
- 8B%9D%EB%9F%B0-2027-2027-04-03.html
+DESCRIPTION:종목: 10km\, 5km\, 7km\n시간: 08:30 집결\n장소: 한강
+ 공원 여의도 너른들판\n접수 마감: 2027-03-02\n주최: (주)비
+ 즈한국\, 런앤런\n신청: http://www.burningrun.co.kr\nhttps://calran
+ k.kr/e/rr-%EB%B2%84%EB%8B%9D%EB%9F%B0-2027-2027-04-03.html
 URL:https://calrank.kr/e/rr-%EB%B2%84%EB%8B%9D%EB%9F%B0-2027-2027-04-03.htm
  l
 TRANSP:TRANSPARENT
@@ -3505,13 +3570,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-버닝런-2027-2027-04-03-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270302
 SUMMARY:[접수 마감] 버닝런 2027
-DESCRIPTION:종목: 10km\, 5km\, 7km\n장소: 한강공원 여의도 너른
- 들판\n접수 마감: 2027-03-02\n주최: (주)비즈한국\, 런앤런\n
- 신청: http://www.burningrun.co.kr\nhttps://calrank.kr/e/rr-%EB%B2%84%EB%
- 8B%9D%EB%9F%B0-2027-2027-04-03.html
+DESCRIPTION:종목: 10km\, 5km\, 7km\n시간: 08:30 집결\n장소: 한강
+ 공원 여의도 너른들판\n접수 마감: 2027-03-02\n주최: (주)비
+ 즈한국\, 런앤런\n신청: http://www.burningrun.co.kr\nhttps://calran
+ k.kr/e/rr-%EB%B2%84%EB%8B%9D%EB%9F%B0-2027-2027-04-03.html
 URL:https://calrank.kr/e/rr-%EB%B2%84%EB%8B%9D%EB%9F%B0-2027-2027-04-03.htm
  l
 TRANSP:TRANSPARENT
@@ -3528,7 +3593,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ro-대구국제마라톤-2027-04-04@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:대구국제마라톤
 LOCATION:대구 수성
@@ -3554,7 +3619,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-영주소백산마라톤-2027-04-04@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:2027 영주소백산마라톤
 LOCATION:영주시민운동장
@@ -3581,7 +3646,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-영주소백산마라톤-2027-04-04-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261231
 SUMMARY:[접수 마감] 2027 영주소백산마라톤
 DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 9시 집
@@ -3605,7 +3670,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제16회-양천마라톤대회-2027-04-10@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270410
 SUMMARY:제16회 양천마라톤대회
 LOCATION:(목동) 안양천 해마루축구장
@@ -3633,7 +3698,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제16회-양천마라톤대회-2027-04-10-deadline@calrank.vercel.ap
  p
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270201
 SUMMARY:[접수 마감] 제16회 양천마라톤대회
 DESCRIPTION:종목: 하프\, 10km\, 5km\, 패밀리런\n시간: 8:30분출
@@ -3657,15 +3722,16 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-월드런-마라톤-페스타-2027-04-10@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270410
 SUMMARY:2027 월드런 마라톤 페스타
 LOCATION:금산세계인삼엑스포광장
-DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\n장소: 금산세계인삼
- 엑스포광장\n접수 마감: 2027-03-31\n주최: 전국마라톤협회\
- n신청: http://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a\nh
- ttps://calrank.kr/e/rr-2027-%EC%9B%94%EB%93%9C%EB%9F%B0-%EB%A7%88%EB%9D%BC
- %ED%86%A4-%ED%8E%98%EC%8A%A4%ED%83%80-2027-04-10.html
+DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 8:00 집
+ 결\n장소: 금산세계인삼엑스포광장\n접수 마감: 2027-03-31\
+ n주최: 전국마라톤협회\n신청: http://mara1080.com/event/3dfc6737
+ -6633-40a0-bffb-0d07c69d638a\nhttps://calrank.kr/e/rr-2027-%EC%9B%94%EB%93
+ %9C%EB%9F%B0-%EB%A7%88%EB%9D%BC%ED%86%A4-%ED%8E%98%EC%8A%A4%ED%83%80-2027-
+ 04-10.html
 URL:https://calrank.kr/e/rr-2027-%EC%9B%94%EB%93%9C%EB%9F%B0-%EB%A7%88%EB%9
  D%BC%ED%86%A4-%ED%8E%98%EC%8A%A4%ED%83%80-2027-04-10.html
 TRANSP:TRANSPARENT
@@ -3685,14 +3751,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-월드런-마라톤-페스타-2027-04-10-deadline@calrank.verce
  l.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:[접수 마감] 2027 월드런 마라톤 페스타
-DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\n장소: 금산세계인삼
- 엑스포광장\n접수 마감: 2027-03-31\n주최: 전국마라톤협회\
- n신청: http://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d638a\nh
- ttps://calrank.kr/e/rr-2027-%EC%9B%94%EB%93%9C%EB%9F%B0-%EB%A7%88%EB%9D%BC
- %ED%86%A4-%ED%8E%98%EC%8A%A4%ED%83%80-2027-04-10.html
+DESCRIPTION:종목: 풀\, 하프\, 10km\, 5km\, 풀코스\n시간: 8:00 집
+ 결\n장소: 금산세계인삼엑스포광장\n접수 마감: 2027-03-31\
+ n주최: 전국마라톤협회\n신청: http://mara1080.com/event/3dfc6737
+ -6633-40a0-bffb-0d07c69d638a\nhttps://calrank.kr/e/rr-2027-%EC%9B%94%EB%93
+ %9C%EB%9F%B0-%EB%A7%88%EB%9D%BC%ED%86%A4-%ED%8E%98%EC%8A%A4%ED%83%80-2027-
+ 04-10.html
 URL:https://calrank.kr/e/rr-2027-%EC%9B%94%EB%93%9C%EB%9F%B0-%EB%A7%88%EB%9
  D%BC%ED%86%A4-%ED%8E%98%EC%8A%A4%ED%83%80-2027-04-10.html
 TRANSP:TRANSPARENT
@@ -3712,15 +3779,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제23회-청남대울트라마라톤대회-2027-04-10@calrank.vercel
  .app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270410
 SUMMARY:제23회 청남대울트라마라톤대회
 LOCATION:청남대
-DESCRIPTION:종목: 100km\n장소: 청남대\n접수 마감: 2027-02-28\n
- 주최: 청남대울트라마라톤조직위\n신청: http://cndu.kr\nhttp
- s://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%B2%AD%EB%82%A8%EB%8C%80%EC%9A
- %B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2027-04
- -10.html
+DESCRIPTION:종목: 100km\n시간: 15:00 집결\n장소: 청남대\n접수 
+ 마감: 2027-02-28\n주최: 청남대울트라마라톤조직위\n신청: 
+ http://cndu.kr\nhttps://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%B2%AD%EB%
+ 82%A8%EB%8C%80%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C
+ %80%ED%9A%8C-2027-04-10.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%B2%AD%EB%82%A8%EB%8C%8
  0%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-
  2027-04-10.html
@@ -3741,14 +3808,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제23회-청남대울트라마라톤대회-2027-04-10-deadline@calra
  nk.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270228
 SUMMARY:[접수 마감] 제23회 청남대울트라마라톤대회
-DESCRIPTION:종목: 100km\n장소: 청남대\n접수 마감: 2027-02-28\n
- 주최: 청남대울트라마라톤조직위\n신청: http://cndu.kr\nhttp
- s://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%B2%AD%EB%82%A8%EB%8C%80%EC%9A
- %B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-2027-04
- -10.html
+DESCRIPTION:종목: 100km\n시간: 15:00 집결\n장소: 청남대\n접수 
+ 마감: 2027-02-28\n주최: 청남대울트라마라톤조직위\n신청: 
+ http://cndu.kr\nhttps://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%B2%AD%EB%
+ 82%A8%EB%8C%80%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C
+ %80%ED%9A%8C-2027-04-10.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%B2%AD%EB%82%A8%EB%8C%8
  0%EC%9A%B8%ED%8A%B8%EB%9D%BC%EB%A7%88%EB%9D%BC%ED%86%A4%EB%8C%80%ED%9A%8C-
  2027-04-10.html
@@ -3768,7 +3835,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-인천k-마라톤-2027-04-11@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270411
 SUMMARY:2027 인천k-마라톤
 LOCATION:인천아시아드주경기장(예정)
@@ -3795,7 +3862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-인천k-마라톤-2027-04-11-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261230
 SUMMARY:[접수 마감] 2027 인천k-마라톤
 DESCRIPTION:종목: 풀\, 10km\, 5km\, 풀코스\n시간: 08:00 집결\n장
@@ -3819,15 +3886,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-안양천-벚꽃-마라톤-2027-04-11@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270411
 SUMMARY:제2회 안양천 벚꽃 마라톤
 LOCATION:안양천 영롱이 억새구장
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 안양천 영롱이 억새
- 구장\n접수 마감: 2027-04-04\n주최: (사)대한생활체육연맹\n
- 신청: http://flowerrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-
- %EC%95%88%EC%96%91%EC%B2%9C-%EB%B2%9A%EA%BD%83-%EB%A7%88%EB%9D%BC%ED%86%A4
- -2027-04-11.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 안
+ 양천 영롱이 억새구장\n접수 마감: 2027-04-04\n주최: (사)대
+ 한생활체육연맹\n신청: http://flowerrun.kr/\nhttps://calrank.kr/e/
+ rr-%EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C-%EB%B2%9A%EA%BD%83-%EB%
+ A7%88%EB%9D%BC%ED%86%A4-2027-04-11.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C
  -%EB%B2%9A%EA%BD%83-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-04-11.html
 TRANSP:TRANSPARENT
@@ -3847,14 +3914,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-안양천-벚꽃-마라톤-2027-04-11-deadline@calrank.verce
  l.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270404
 SUMMARY:[접수 마감] 제2회 안양천 벚꽃 마라톤
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 안양천 영롱이 억새
- 구장\n접수 마감: 2027-04-04\n주최: (사)대한생활체육연맹\n
- 신청: http://flowerrun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-
- %EC%95%88%EC%96%91%EC%B2%9C-%EB%B2%9A%EA%BD%83-%EB%A7%88%EB%9D%BC%ED%86%A4
- -2027-04-11.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 안
+ 양천 영롱이 억새구장\n접수 마감: 2027-04-04\n주최: (사)대
+ 한생활체육연맹\n신청: http://flowerrun.kr/\nhttps://calrank.kr/e/
+ rr-%EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C-%EB%B2%9A%EA%BD%83-%EB%
+ A7%88%EB%9D%BC%ED%86%A4-2027-04-11.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C
  -%EB%B2%9A%EA%BD%83-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-04-11.html
 TRANSP:TRANSPARENT
@@ -3873,7 +3940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제6회-산악울트라-utmb-itra-2027-04-17@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270417
 SUMMARY:제6회 산악울트라 UTMB\,ITRA
 LOCATION:수서역7번출구
@@ -3900,7 +3967,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제6회-산악울트라-utmb-itra-2027-04-17-deadline@calrank.vercel
  .app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:[접수 마감] 제6회 산악울트라 UTMB\,ITRA
 DESCRIPTION:종목: 90km\, 38km\n장소: 수서역7번출구\n접수 마감
@@ -3926,7 +3993,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-제9회-오션뷰-기장바다마라톤-2027-04-18@calrank.vercel.ap
  p
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:제9회 오션뷰 기장바다마라톤
 LOCATION:오시리아 동부산관광9로
@@ -3956,7 +4023,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:ro-제9회-오션뷰-기장바다마라톤-2027-04-18-deadline@calrank.
  vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270220
 SUMMARY:[접수 마감] 제9회 오션뷰 기장바다마라톤
 DESCRIPTION:종목: 하프\,10km\,3km 슬로우조깅\, 하프\, 10km\, 3km
@@ -3984,7 +4051,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제6회-산악울트라-utmb-itra-2027-04-18@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:제6회 산악울트라 UTMB\,ITRA
 LOCATION:수서역7번출구
@@ -4012,7 +4079,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제6회-산악울트라-utmb-itra-2027-04-18-deadline@calrank.vercel
  .app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270331
 SUMMARY:[접수 마감] 제6회 산악울트라 UTMB\,ITRA
 DESCRIPTION:종목: 90km\, 38km\n시간: 09:00 집결\n장소: 수서역7
@@ -4038,15 +4105,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-나눔-레이스-인-용인-2027-04-18@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:2027 나눔 레이스 인 용인
 LOCATION:세리박 위드 용인
-DESCRIPTION:종목: 10km\, 5km\, 15km\n장소: 세리박 위드 용인\n접
- 수 마감: 2026-12-15\n주최: 한국장애인문화협회 등\n신청: h
- ttp://nanumrun.or.kr/main.php\nhttps://calrank.kr/e/rr-2027-%EB%82%98%EB%8
- 8%94-%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%9D%B8-%EC%9A%A9%EC%9D%B8-2027-04-18.h
- tml
+DESCRIPTION:종목: 10km\, 5km\, 15km\n시간: 08:00 집결\n장소: 세리
+ 박 위드 용인\n접수 마감: 2026-12-15\n주최: 한국장애인문
+ 화협회 등\n신청: http://nanumrun.or.kr/main.php\nhttps://calrank.kr/
+ e/rr-2027-%EB%82%98%EB%88%94-%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%9D%B8-%EC%9A%
+ A9%EC%9D%B8-2027-04-18.html
 URL:https://calrank.kr/e/rr-2027-%EB%82%98%EB%88%94-%EB%A0%88%EC%9D%B4%EC%8
  A%A4-%EC%9D%B8-%EC%9A%A9%EC%9D%B8-2027-04-18.html
 TRANSP:TRANSPARENT
@@ -4066,14 +4133,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-나눔-레이스-인-용인-2027-04-18-deadline@calrank.vercel.
  app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20261215
 SUMMARY:[접수 마감] 2027 나눔 레이스 인 용인
-DESCRIPTION:종목: 10km\, 5km\, 15km\n장소: 세리박 위드 용인\n접
- 수 마감: 2026-12-15\n주최: 한국장애인문화협회 등\n신청: h
- ttp://nanumrun.or.kr/main.php\nhttps://calrank.kr/e/rr-2027-%EB%82%98%EB%8
- 8%94-%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%9D%B8-%EC%9A%A9%EC%9D%B8-2027-04-18.h
- tml
+DESCRIPTION:종목: 10km\, 5km\, 15km\n시간: 08:00 집결\n장소: 세리
+ 박 위드 용인\n접수 마감: 2026-12-15\n주최: 한국장애인문
+ 화협회 등\n신청: http://nanumrun.or.kr/main.php\nhttps://calrank.kr/
+ e/rr-2027-%EB%82%98%EB%88%94-%EB%A0%88%EC%9D%B4%EC%8A%A4-%EC%9D%B8-%EC%9A%
+ A9%EC%9D%B8-2027-04-18.html
 URL:https://calrank.kr/e/rr-2027-%EB%82%98%EB%88%94-%EB%A0%88%EC%9D%B4%EC%8
  A%A4-%EC%9D%B8-%EC%9A%A9%EC%9D%B8-2027-04-18.html
 TRANSP:TRANSPARENT
@@ -4093,15 +4160,16 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제4회-무등산더블하트국제트레일런-2027-04-18@calrank.v
  ercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270418
 SUMMARY:제4회 무등산더블하트국제트레일런
 LOCATION:조선대학교
-DESCRIPTION:종목: 16km/36km\, 51.8km\n장소: 조선대학교\n접수 마
- 감: 2027-03-30\n주최: 한국백혈병소아암협회/시유케이컴\n
- 신청: http://www.cuk-sports.com/\nhttps://calrank.kr/e/rr-%EC%A0%9C4%ED%
- 9A%8C-%EB%AC%B4%EB%93%B1%EC%82%B0%EB%8D%94%EB%B8%94%ED%95%98%ED%8A%B8%EA%B
- 5%AD%EC%A0%9C%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%B0-2027-04-18.html
+DESCRIPTION:종목: 16km/36km\, 51.8km\, 16km\, 36km\n시간: 06:00 집결\
+ n장소: 조선대학교\n접수 마감: 2027-03-30\n주최: 한국백혈
+ 병소아암협회/시유케이컴\n신청: http://www.cuk-sports.com/\nht
+ tps://calrank.kr/e/rr-%EC%A0%9C4%ED%9A%8C-%EB%AC%B4%EB%93%B1%EC%82%B0%EB%8
+ D%94%EB%B8%94%ED%95%98%ED%8A%B8%EA%B5%AD%EC%A0%9C%ED%8A%B8%EB%A0%88%EC%9D%
+ BC%EB%9F%B0-2027-04-18.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C4%ED%9A%8C-%EB%AC%B4%EB%93%B1%EC%82%B0
  %EB%8D%94%EB%B8%94%ED%95%98%ED%8A%B8%EA%B5%AD%EC%A0%9C%ED%8A%B8%EB%A0%88%E
  C%9D%BC%EB%9F%B0-2027-04-18.html
@@ -4122,14 +4190,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제4회-무등산더블하트국제트레일런-2027-04-18-deadline@
  calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270330
 SUMMARY:[접수 마감] 제4회 무등산더블하트국제트레일런
-DESCRIPTION:종목: 16km/36km\, 51.8km\n장소: 조선대학교\n접수 마
- 감: 2027-03-30\n주최: 한국백혈병소아암협회/시유케이컴\n
- 신청: http://www.cuk-sports.com/\nhttps://calrank.kr/e/rr-%EC%A0%9C4%ED%
- 9A%8C-%EB%AC%B4%EB%93%B1%EC%82%B0%EB%8D%94%EB%B8%94%ED%95%98%ED%8A%B8%EA%B
- 5%AD%EC%A0%9C%ED%8A%B8%EB%A0%88%EC%9D%BC%EB%9F%B0-2027-04-18.html
+DESCRIPTION:종목: 16km/36km\, 51.8km\, 16km\, 36km\n시간: 06:00 집결\
+ n장소: 조선대학교\n접수 마감: 2027-03-30\n주최: 한국백혈
+ 병소아암협회/시유케이컴\n신청: http://www.cuk-sports.com/\nht
+ tps://calrank.kr/e/rr-%EC%A0%9C4%ED%9A%8C-%EB%AC%B4%EB%93%B1%EC%82%B0%EB%8
+ D%94%EB%B8%94%ED%95%98%ED%8A%B8%EA%B5%AD%EC%A0%9C%ED%8A%B8%EB%A0%88%EC%9D%
+ BC%EB%9F%B0-2027-04-18.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C4%ED%9A%8C-%EB%AC%B4%EB%93%B1%EC%82%B0
  %EB%8D%94%EB%B8%94%ED%95%98%ED%8A%B8%EA%B5%AD%EC%A0%9C%ED%8A%B8%EB%A0%88%E
  C%9D%BC%EB%9F%B0-2027-04-18.html
@@ -4149,7 +4218,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-강릉-옥계헌화로11k-run-2027-04-24@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270424
 SUMMARY:2027 강릉 옥계헌화로11k RUN
 LOCATION:강릉시 옥계면
@@ -4177,7 +4246,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-강릉-옥계헌화로11k-run-2027-04-24-deadline@calrank.verce
  l.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:[접수 마감] 2027 강릉 옥계헌화로11k RUN
 DESCRIPTION:종목: 11k-개인\, 11k-커플런(2인-남\, 여)\n장소: 강
@@ -4204,7 +4273,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-개인-커플런-2인-남-여-2027-강릉-옥계헌화로-run-2027-0
  4-24@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270424
 SUMMARY:-개인 -커플런(2인-남 여) 2027 강릉 옥계헌화로 RUN
 LOCATION:강릉시 옥계면
@@ -4234,7 +4303,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-개인-커플런-2인-남-여-2027-강릉-옥계헌화로-run-2027-0
  4-24-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270215
 SUMMARY:[접수 마감] -개인 -커플런(2인-남 여) 2027 강릉 옥계
  헌화로 RUN
@@ -4263,7 +4332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-통일기원포항마라톤-2027-04-25@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270425
 SUMMARY:2027 통일기원포항마라톤
 LOCATION:포항종합운동장
@@ -4291,7 +4360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-통일기원포항마라톤-2027-04-25-deadline@calrank.vercel.
  app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270131
 SUMMARY:[접수 마감] 2027 통일기원포항마라톤
 DESCRIPTION:종목: 하프\, 10km\, 5km\, 장애인5km\n시간: 08:00 집
@@ -4317,7 +4386,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제39회지리산utmb-index-itra국제-2027-05-16@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270516
 SUMMARY:제39회지리산UTMB INDEX/ITRA국제
 LOCATION:화엄사주차징 성삼재 중산리
@@ -4345,7 +4414,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-소아암환우돕기-제24회-서울시민마라톤-2027-05-16@calr
  ank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270516
 SUMMARY:소아암환우돕기 제24회 서울시민마라톤
 LOCATION:여의도(한강) 물빛광장
@@ -4375,7 +4444,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-소아암환우돕기-제24회-서울시민마라톤-2027-05-16-dead
  line@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270222
 SUMMARY:[접수 마감] 소아암환우돕기 제24회 서울시민마라
  톤
@@ -4404,7 +4473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rm-제39회지리산utmb-index-및-itra-2027-05-16@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270516
 SUMMARY:제39회지리산UTMB INDEX 및 ITRA
 LOCATION:화엄사주차징
@@ -4432,7 +4501,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-제39회지리산utmb-index-및-itra-2027-05-16-deadline@calrank.ver
  cel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270420
 SUMMARY:[접수 마감] 제39회지리산UTMB INDEX 및 ITRA
 DESCRIPTION:종목: 48km\, 40km\n시간: 03:00 집결\n장소: 화엄사주
@@ -4458,7 +4527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-금강울트라마라톤-2027-05-22@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270522
 SUMMARY:2027 금강울트라마라톤
 LOCATION:금강보행교 남단 수변광장
@@ -4485,7 +4554,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-금강울트라마라톤-2027-05-22-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:[접수 마감] 2027 금강울트라마라톤
 DESCRIPTION:종목: 100km\, 50km\n시간: 17:00 집결\n장소: 금강보
@@ -4510,15 +4579,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-안양천-장미꽃-축제-마라톤-2027-05-22@calrank.verc
  el.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270522
 SUMMARY:제2회 안양천 장미꽃 축제 마라톤
 LOCATION:신정교 하부 영롱이 억새구장
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 신정교 하부 영롱이
-  억새구장\n접수 마감: 2027-05-16\n주최: (사)행복한가게\n
- 신청: http://roserun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%E
- C%95%88%EC%96%91%EC%B2%9C-%EC%9E%A5%EB%AF%B8%EA%BD%83-%EC%B6%95%EC%A0%9C-%
- EB%A7%88%EB%9D%BC%ED%86%A4-2027-05-22.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 신
+ 정교 하부 영롱이 억새구장\n접수 마감: 2027-05-16\n주최: (
+ 사)행복한가게\n신청: http://roserun.kr/\nhttps://calrank.kr/e/rr-%
+ EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C-%EC%9E%A5%EB%AF%B8%EA%BD%83
+ -%EC%B6%95%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-05-22.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C
  -%EC%9E%A5%EB%AF%B8%EA%BD%83-%EC%B6%95%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A
  4-2027-05-22.html
@@ -4539,14 +4608,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제2회-안양천-장미꽃-축제-마라톤-2027-05-22-deadline@cal
  rank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270516
 SUMMARY:[접수 마감] 제2회 안양천 장미꽃 축제 마라톤
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 신정교 하부 영롱이
-  억새구장\n접수 마감: 2027-05-16\n주최: (사)행복한가게\n
- 신청: http://roserun.kr/\nhttps://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%E
- C%95%88%EC%96%91%EC%B2%9C-%EC%9E%A5%EB%AF%B8%EA%BD%83-%EC%B6%95%EC%A0%9C-%
- EB%A7%88%EB%9D%BC%ED%86%A4-2027-05-22.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 09:00 집결\n장소: 신
+ 정교 하부 영롱이 억새구장\n접수 마감: 2027-05-16\n주최: (
+ 사)행복한가게\n신청: http://roserun.kr/\nhttps://calrank.kr/e/rr-%
+ EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C-%EC%9E%A5%EB%AF%B8%EA%BD%83
+ -%EC%B6%95%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-05-22.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C2%ED%9A%8C-%EC%95%88%EC%96%91%EC%B2%9C
  -%EC%9E%A5%EB%AF%B8%EA%BD%83-%EC%B6%95%EC%A0%9C-%EB%A7%88%EB%9D%BC%ED%86%A
  4-2027-05-22.html
@@ -4567,7 +4636,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-희망드림-제24회-새벽강변-국제마라톤-2027-05-23@calran
  k.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270523
 SUMMARY:희망드림 제24회 새벽강변 국제마라톤
 LOCATION:여의도(한강) 물빛광장
@@ -4597,7 +4666,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-희망드림-제24회-새벽강변-국제마라톤-2027-05-23-deadli
  ne@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270226
 SUMMARY:[접수 마감] 희망드림 제24회 새벽강변 국제마라톤
 DESCRIPTION:종목: 하프\, 10km\, 5km\, 3km가족런\n시간: 08:00 집
@@ -4625,7 +4694,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제4회-마스터즈-하프-마라톤-2027-05-23@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270523
 SUMMARY:제4회 마스터즈 하프 마라톤
 LOCATION:뚝섬한강공원 수변무대
@@ -4651,16 +4720,43 @@ DESCRIPTION:제4회 마스터즈 하프 마라톤 내일입니다 — 배
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:rm-제4회-마스터즈-마라톤-2027-05-23@calrank.vercel.app
+DTSTAMP:20261212T105352Z
+DTSTART;VALUE=DATE:20270523
+SUMMARY:제4회 마스터즈 마라톤
+LOCATION:뚝섬한강공원 수변무대
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 08:00 집결\n장소: 뚝
+ 섬한강공원 수변무대\n접수 마감: 2027-05-23\n주최: (사)사
+ 회안전예방중앙회\n신청: http://mastershalf.kr/\nhttps://calrank.
+ kr/e/rm-%EC%A0%9C4%ED%9A%8C-%EB%A7%88%EC%8A%A4%ED%84%B0%EC%A6%88-%EB%A7%88
+ %EB%9D%BC%ED%86%A4-2027-05-23.html
+URL:https://calrank.kr/e/rm-%EC%A0%9C4%ED%9A%8C-%EB%A7%88%EC%8A%A4%ED%84%B0
+ %EC%A6%88-%EB%A7%88%EB%9D%BC%ED%86%A4-2027-05-23.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P7D
+DESCRIPTION:제4회 마스터즈 마라톤 D-7 — 준비물과 교통편
+ 을 확인하세요
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:제4회 마스터즈 마라톤 내일입니다 — 배번과 
+ 출발 시간을 확인하세요
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:rr-2027-백양산-숲길건강달리기-2027-05-30@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270530
 SUMMARY:2027 백양산 숲길건강달리기
 LOCATION:학생문화회관(성지곡)
-DESCRIPTION:종목: 하프\, 10km\, 6km\n장소: 학생문화회관(성지
- 곡)\n접수 마감: 2027-04-30\n주최: (사)부산아마추어마라톤
- 클럽연맹\n신청: http://www.bsama.co.kr/\nhttps://calrank.kr/e/rr-202
- 7-%EB%B0%B1%EC%96%91%EC%82%B0-%EC%88%B2%EA%B8%B8%EA%B1%B4%EA%B0%95%EB%8B%A
- C%EB%A6%AC%EA%B8%B0-2027-05-30.html
+DESCRIPTION:종목: 하프\, 10km\, 6km\n시간: 07시 집결\n장소: 학
+ 생문화회관(성지곡)\n접수 마감: 2027-04-30\n주최: (사)부산
+ 아마추어마라톤클럽연맹\n신청: http://www.bsama.co.kr/\nhttps:
+ //calrank.kr/e/rr-2027-%EB%B0%B1%EC%96%91%EC%82%B0-%EC%88%B2%EA%B8%B8%EA%B
+ 1%B4%EA%B0%95%EB%8B%AC%EB%A6%AC%EA%B8%B0-2027-05-30.html
 URL:https://calrank.kr/e/rr-2027-%EB%B0%B1%EC%96%91%EC%82%B0-%EC%88%B2%EA%B
  8%B8%EA%B1%B4%EA%B0%95%EB%8B%AC%EB%A6%AC%EA%B8%B0-2027-05-30.html
 TRANSP:TRANSPARENT
@@ -4680,14 +4776,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-백양산-숲길건강달리기-2027-05-30-deadline@calrank.ver
  cel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270430
 SUMMARY:[접수 마감] 2027 백양산 숲길건강달리기
-DESCRIPTION:종목: 하프\, 10km\, 6km\n장소: 학생문화회관(성지
- 곡)\n접수 마감: 2027-04-30\n주최: (사)부산아마추어마라톤
- 클럽연맹\n신청: http://www.bsama.co.kr/\nhttps://calrank.kr/e/rr-202
- 7-%EB%B0%B1%EC%96%91%EC%82%B0-%EC%88%B2%EA%B8%B8%EA%B1%B4%EA%B0%95%EB%8B%A
- C%EB%A6%AC%EA%B8%B0-2027-05-30.html
+DESCRIPTION:종목: 하프\, 10km\, 6km\n시간: 07시 집결\n장소: 학
+ 생문화회관(성지곡)\n접수 마감: 2027-04-30\n주최: (사)부산
+ 아마추어마라톤클럽연맹\n신청: http://www.bsama.co.kr/\nhttps:
+ //calrank.kr/e/rr-2027-%EB%B0%B1%EC%96%91%EC%82%B0-%EC%88%B2%EA%B8%B8%EA%B
+ 1%B4%EA%B0%95%EB%8B%AC%EB%A6%AC%EA%B8%B0-2027-05-30.html
 URL:https://calrank.kr/e/rr-2027-%EB%B0%B1%EC%96%91%EC%82%B0-%EC%88%B2%EA%B
  8%B8%EA%B1%B4%EA%B0%95%EB%8B%AC%EB%A6%AC%EA%B8%B0-2027-05-30.html
 TRANSP:TRANSPARENT
@@ -4706,7 +4802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:tri-2027-고성-아이언맨-70-3-대회-2027-06-11@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270611
 SUMMARY:2027 고성 아이언맨 70.3 대회
 LOCATION:고성군 당항포 엑스포 공원
@@ -4733,15 +4829,15 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-제23회-영덕해변전국마라톤-2027-06-13@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270613
 SUMMARY:제23회 영덕해변전국마라톤
 LOCATION:고래불해수욕장일원 해안도로
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 고래불해수욕장일
- 원 해안도로\n접수 마감: 2027-03-25\n주최: 영덕군\n신청: ht
- tp://www.runmp.kr\nhttps://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%98%81%
- EB%8D%95%ED%95%B4%EB%B3%80%EC%A0%84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-20
- 27-06-13.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 008시30분 하프출발 
+ 집결\n장소: 고래불해수욕장일원 해안도로\n접수 마감: 2
+ 027-03-25\n주최: 영덕군\n신청: http://www.runmp.kr\nhttps://calrank
+ .kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%98%81%EB%8D%95%ED%95%B4%EB%B3%80%EC%A0%8
+ 4%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-06-13.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%98%81%EB%8D%95%ED%95%B
  4%EB%B3%80%EC%A0%84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-06-13.html
 TRANSP:TRANSPARENT
@@ -4761,14 +4857,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제23회-영덕해변전국마라톤-2027-06-13-deadline@calrank.ver
  cel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270325
 SUMMARY:[접수 마감] 제23회 영덕해변전국마라톤
-DESCRIPTION:종목: 하프\, 10km\, 5km\n장소: 고래불해수욕장일
- 원 해안도로\n접수 마감: 2027-03-25\n주최: 영덕군\n신청: ht
- tp://www.runmp.kr\nhttps://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%98%81%
- EB%8D%95%ED%95%B4%EB%B3%80%EC%A0%84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-20
- 27-06-13.html
+DESCRIPTION:종목: 하프\, 10km\, 5km\n시간: 008시30분 하프출발 
+ 집결\n장소: 고래불해수욕장일원 해안도로\n접수 마감: 2
+ 027-03-25\n주최: 영덕군\n신청: http://www.runmp.kr\nhttps://calrank
+ .kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%98%81%EB%8D%95%ED%95%B4%EB%B3%80%EC%A0%8
+ 4%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-06-13.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C23%ED%9A%8C-%EC%98%81%EB%8D%95%ED%95%B
  4%EB%B3%80%EC%A0%84%EA%B5%AD%EB%A7%88%EB%9D%BC%ED%86%A4-2027-06-13.html
 TRANSP:TRANSPARENT
@@ -4787,7 +4883,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-쿨밸리트레일레이스-2027-07-18@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270718
 SUMMARY:2027 쿨밸리트레일레이스
 LOCATION:장수종합경기장
@@ -4814,7 +4910,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-쿨밸리트레일레이스-2027-07-18-deadline@calrank.vercel.
  app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270531
 SUMMARY:[접수 마감] 2027 쿨밸리트레일레이스
 DESCRIPTION:종목: 18km\n시간: 08:00 집결\n장소: 장수종합경기
@@ -4839,7 +4935,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-장수-나이트-트레일-2027-08-14@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270814
 SUMMARY:2027 장수 나이트 트레일
 LOCATION:장수종합경기장
@@ -4866,15 +4962,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제40회utmbindex-itra-지리산-종주-2027-08-15@calrank.vercel.ap
  p
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270815
 SUMMARY:제40회UTMBINDEX/ITRA 지리산 종주
 LOCATION:화엄사 성삼재 중산리
-DESCRIPTION:종목: 48km\, 40km\, 34km\, 21km\n장소: 화엄사 성삼재 
- 중산리\n접수 마감: 2027-07-31\n주최: (사)한국산악마라톤
- 목포연맹\n신청: http://koreatrail.net\nhttps://calrank.kr/e/rr-%EC%A
- 0%9C40%ED%9A%8Cutmbindex-itra-%EC%A7%80%EB%A6%AC%EC%82%B0-%EC%A2%85%EC%A3%
- BC-2027-08-15.html
+DESCRIPTION:종목: 48km\, 40km\, 34km\, 21km\, 42km\n시간: 03:00 집결\
+ n장소: 화엄사 성삼재 중산리\n접수 마감: 2027-07-31\n주최:
+  (사)한국산악마라톤목포연맹\n신청: http://koreatrail.net\nht
+ tps://calrank.kr/e/rr-%EC%A0%9C40%ED%9A%8Cutmbindex-itra-%EC%A7%80%EB%A6%A
+ C%EC%82%B0-%EC%A2%85%EC%A3%BC-2027-08-15.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C40%ED%9A%8Cutmbindex-itra-%EC%A7%80%EB
  %A6%AC%EC%82%B0-%EC%A2%85%EC%A3%BC-2027-08-15.html
 TRANSP:TRANSPARENT
@@ -4894,14 +4990,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제40회utmbindex-itra-지리산-종주-2027-08-15-deadline@calrank.
  vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270731
 SUMMARY:[접수 마감] 제40회UTMBINDEX/ITRA 지리산 종주
-DESCRIPTION:종목: 48km\, 40km\, 34km\, 21km\n장소: 화엄사 성삼재 
- 중산리\n접수 마감: 2027-07-31\n주최: (사)한국산악마라톤
- 목포연맹\n신청: http://koreatrail.net\nhttps://calrank.kr/e/rr-%EC%A
- 0%9C40%ED%9A%8Cutmbindex-itra-%EC%A7%80%EB%A6%AC%EC%82%B0-%EC%A2%85%EC%A3%
- BC-2027-08-15.html
+DESCRIPTION:종목: 48km\, 40km\, 34km\, 21km\, 42km\n시간: 03:00 집결\
+ n장소: 화엄사 성삼재 중산리\n접수 마감: 2027-07-31\n주최:
+  (사)한국산악마라톤목포연맹\n신청: http://koreatrail.net\nht
+ tps://calrank.kr/e/rr-%EC%A0%9C40%ED%9A%8Cutmbindex-itra-%EC%A7%80%EB%A6%A
+ C%EC%82%B0-%EC%A2%85%EC%A3%BC-2027-08-15.html
 URL:https://calrank.kr/e/rr-%EC%A0%9C40%ED%9A%8Cutmbindex-itra-%EC%A7%80%EB
  %A6%AC%EC%82%B0-%EC%A2%85%EC%A3%BC-2027-08-15.html
 TRANSP:TRANSPARENT
@@ -4921,7 +5017,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-제40회-김완기배-utmb지리산-종주-2027-08-15@calrank.vercel
  .app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270815
 SUMMARY:제40회 김완기배 UTMB지리산 종주
 LOCATION:화엄사\,중산리\,중산리
@@ -4950,7 +5046,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rm-제40회-김완기배-utmb지리산-종주-2027-08-15-deadline@calra
  nk.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270731
 SUMMARY:[접수 마감] 제40회 김완기배 UTMB지리산 종주
 DESCRIPTION:종목: 42km\, 40km\n시간: 03:00 집결\n장소: 화엄사\,
@@ -4978,7 +5074,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-장수트레일레이스-fall-with-노스페이스-2027-09-25@calran
  k.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270925
 SUMMARY:JTR r JTR 40J 장수트레일레이스 Fall with 노스페이스
 LOCATION:장수종합경기장
@@ -5007,7 +5103,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-장수트레일레이스-fall-with-노스페이스-2027-09-25-deadli
  ne@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270610
 SUMMARY:[접수 마감] JTR r JTR 40J 장수트레일레이스 Fall with 
  노스페이스
@@ -5035,7 +5131,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-제3회-이순신트레일런-2027-09-26@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270926
 SUMMARY:2027 제3회 이순신트레일런
 LOCATION:아산시 신정호 공원
@@ -5063,7 +5159,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-제3회-이순신트레일런-2027-09-26-deadline@calrank.verce
  l.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270831
 SUMMARY:[접수 마감] 2027 제3회 이순신트레일런
 DESCRIPTION:종목: 60km\, 46\, 30km\n시간: 08:30 집결\n장소: 아산
@@ -5090,7 +5186,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:rr-제7회-천안삼거리-흥타령울트라마라톤-2027-10-09@calra
  nk.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20271009
 SUMMARY:제7회 천안삼거리 흥타령울트라마라톤
 LOCATION:천안삼거리공원
@@ -5118,7 +5214,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-경포마라톤대회-2027-10-16@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20271016
 SUMMARY:2027 경포마라톤대회
 LOCATION:강릉 경포해변 중앙광장
@@ -5145,7 +5241,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rr-2027-경포마라톤대회-2027-10-16-deadline@calrank.vercel.app
-DTSTAMP:20261211T104649Z
+DTSTAMP:20261212T105352Z
 DTSTART;VALUE=DATE:20270721
 SUMMARY:[접수 마감] 2027 경포마라톤대회
 DESCRIPTION:종목: 하프\, 10km\, 하프단체전\n시간: 08.:30 집결\
