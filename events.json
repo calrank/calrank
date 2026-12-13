@@ -26968,7 +26968,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://bamseom.com/"
+    "applyUrl": "http://bamseom.com/",
+    "forecast": {
+      "tmn": 5.0,
+      "tmx": 7.0,
+      "morningTa": null,
+      "pop": null,
+      "sky": "",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-13 18:03"
+    }
   },
   {
     "id": "rr-제36회-진주마라톤-2026-12-13",
@@ -26997,7 +27006,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.jinma.co.kr"
+    "applyUrl": "http://www.jinma.co.kr",
+    "forecast": {
+      "tmn": 8.0,
+      "tmx": 9.0,
+      "morningTa": null,
+      "pop": null,
+      "sky": "",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-13 18:03"
+    }
   },
   {
     "id": "rr-제2회-일자산tral-running-2026-12-13",
@@ -27022,7 +27040,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://koreatrail.net"
+    "applyUrl": "http://koreatrail.net",
+    "forecast": {
+      "tmn": 5.0,
+      "tmx": 7.0,
+      "morningTa": null,
+      "pop": null,
+      "sky": "",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-13 18:03"
+    }
   },
   {
     "id": "rr-2026-시즌마감마라톤대회-2026-12-13",
@@ -27049,7 +27076,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://42195race.com/"
+    "applyUrl": "http://42195race.com/",
+    "forecast": {
+      "tmn": 5.0,
+      "tmx": 6.0,
+      "morningTa": null,
+      "pop": null,
+      "sky": "",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-13 18:03"
+    }
   },
   {
     "id": "rr-2026이순신런페스타-2026-12-13",
@@ -27072,7 +27108,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://yssmarathon.com"
+    "applyUrl": "http://yssmarathon.com",
+    "forecast": {
+      "tmn": 5.0,
+      "tmx": 6.0,
+      "morningTa": null,
+      "pop": null,
+      "sky": "",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-13 18:03"
+    }
   },
   {
     "id": "rr-부산금정산성트레일-2026-12-13",
@@ -27099,13 +27144,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://www.mtrailrun.kr/",
     "forecast": {
-      "tmn": 7.0,
-      "tmx": 13.0,
-      "morningTa": 8.5,
-      "pop": 30,
-      "sky": "흐림",
+      "tmn": 8.0,
+      "tmx": 9.0,
+      "morningTa": null,
+      "pop": null,
+      "sky": "",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-13 10:05"
+      "asOf": "2026-12-13 18:03"
     }
   },
   {
