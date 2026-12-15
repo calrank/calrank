@@ -27200,6 +27200,15 @@
       "hottestMax": 13.6,
       "station": "서울",
       "stationKm": 6
+    },
+    "forecast": {
+      "tmn": -4.0,
+      "tmx": 1.0,
+      "morningTa": -4.0,
+      "pop": 20,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-16 00:21"
     }
   },
   {
@@ -27228,7 +27237,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
+    "applyUrl": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
+    "forecast": {
+      "tmn": -4.0,
+      "tmx": 2.0,
+      "morningTa": -3.0,
+      "pop": 30,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-16 00:21"
+    }
   },
   {
     "id": "rr-2026-슬로우런마라톤-a-k-a-동계훈련-2026-12-20",
