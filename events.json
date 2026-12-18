@@ -27202,13 +27202,13 @@
       "stationKm": 6
     },
     "forecast": {
-      "tmn": -5.0,
+      "tmn": -4.0,
       "tmx": 2.0,
-      "morningTa": -4.0,
+      "morningTa": -3.4,
       "pop": 30,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-18 09:25"
+      "asOf": "2026-12-19 00:42"
     }
   },
   {
@@ -27240,12 +27240,12 @@
     "applyUrl": "http://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478",
     "forecast": {
       "tmn": -4.0,
-      "tmx": 3.0,
-      "morningTa": -3.2,
+      "tmx": 4.0,
+      "morningTa": -2.2,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-18 09:25"
+      "asOf": "2026-12-19 00:42"
     }
   },
   {
@@ -27286,11 +27286,11 @@
     "forecast": {
       "tmn": -5.0,
       "tmx": 4.0,
-      "morningTa": -4.0,
+      "morningTa": -4.2,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-18 09:25"
+      "asOf": "2026-12-19 00:42"
     }
   },
   {
