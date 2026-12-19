@@ -27200,15 +27200,6 @@
       "hottestMax": 13.6,
       "station": "서울",
       "stationKm": 6
-    },
-    "forecast": {
-      "tmn": -4.0,
-      "tmx": 2.0,
-      "morningTa": -3.4,
-      "pop": 30,
-      "sky": "맑음",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-19 00:42"
     }
   },
   {
@@ -27275,13 +27266,13 @@
       "stationKm": 1
     },
     "forecast": {
-      "tmn": -5.0,
-      "tmx": 4.0,
-      "morningTa": -4.2,
+      "tmn": -4.0,
+      "tmx": 3.0,
+      "morningTa": -3.0,
       "pop": 30,
       "sky": "흐림",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-19 00:42"
+      "asOf": "2026-12-20 08:49"
     }
   },
   {
