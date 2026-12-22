@@ -27347,6 +27347,15 @@
       "hottestMax": 11.4,
       "station": "서울",
       "stationKm": 6
+    },
+    "forecast": {
+      "tmn": -12.0,
+      "tmx": -7.0,
+      "morningTa": -12.0,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-23 01:39"
     }
   },
   {
