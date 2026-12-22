@@ -1,18 +1,18 @@
 {
  "https://assets.ctfassets.net/761l7gh5x5an/6cmP3f8KY4mTfI6hAYCduP/5e606e6e9a6ca688a35e625a25947a3f/Clarification_Guide_of_the_UCI_Technical_Regulation_-_20230101_-_ENG.pdf": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-22",
   "hash": "6171f39ff3ba1137",
   "ok": true
  },
  "https://res.cloudinary.com/utmb-world/image/upload/v1763970659/malaysia/Pages/Rules/Penalties_other_races_fd10f645e6.pdf.pdf": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-22",
   "hash": "a80a9650e371809b",
   "ok": true
  },
  "https://wildstrubel.utmb.world/mandatory-equipment": {
-  "changed": "2026-12-15",
-  "checked": "2026-12-15",
-  "hash": "d31af2da8bd38352",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
+  "hash": "f98e63ed83fb5e79",
   "ok": true
  },
  "https://worldathletics.org/download/download?filename=61b09e88-36c9-4782-8563-2adce1e15ff0.pdf&urlslug=C2.1A%20%E2%80%93%20Athletic%20Shoe%20Regulations%20(effective%20from%2020%20April%202026)": {
@@ -28,7 +28,7 @@
   "ok": false
  },
  "https://www.jtu.or.jp/wordpress/wp-content/uploads/2026/03/World-Triathlon_Competition-Rules_2026_0330_jp.pdf": {
-  "checked": "2026-12-15",
+  "checked": "2026-12-22",
   "hash": "54678328008e3e94",
   "ok": true
  },
@@ -41,9 +41,9 @@
   "ok": false
  },
  "https://www.worldskate.org/speed/about/regulations.html": {
-  "changed": "2026-12-01",
-  "checked": "2026-12-15",
-  "hash": "badca9f301a29158",
+  "changed": "2026-12-22",
+  "checked": "2026-12-22",
+  "hash": "850fe928d149068e",
   "ok": true
  }
 }
