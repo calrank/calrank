@@ -27378,7 +27378,7 @@
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-24 01:29"
+      "asOf": "2026-12-24 10:21"
     }
   },
   {
@@ -27404,7 +27404,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://www.mtrailrun.kr/"
+    "applyUrl": "http://www.mtrailrun.kr/",
+    "forecast": {
+      "tmn": -11.0,
+      "tmx": -2.0,
+      "morningTa": -10.5,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-24 10:21"
+    }
   },
   {
     "id": "rm-2026-한강런-2026-12-28",
