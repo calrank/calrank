@@ -27353,15 +27353,6 @@
       "hottestMax": 11.4,
       "station": "서울",
       "stationKm": 6
-    },
-    "forecast": {
-      "tmn": -12.0,
-      "tmx": -6.0,
-      "morningTa": -11.5,
-      "pop": 0,
-      "sky": "맑음",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-26 10:03"
     }
   },
   {
@@ -27389,13 +27380,13 @@
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
     "applyUrl": "http://www.mtrailrun.kr/",
     "forecast": {
-      "tmn": -11.0,
-      "tmx": -2.0,
-      "morningTa": -10.0,
+      "tmn": -9.0,
+      "tmx": -1.0,
+      "morningTa": -8.5,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-26 10:03"
+      "asOf": "2026-12-27 09:35"
     }
   },
   {
@@ -27420,7 +27411,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "http://hgrun.kr/"
+    "applyUrl": "http://hgrun.kr/",
+    "forecast": {
+      "tmn": -3.0,
+      "tmx": 2.0,
+      "morningTa": -2.2,
+      "pop": 60,
+      "sky": "눈",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-27 09:35"
+    }
   },
   {
     "id": "rr-2026-한강런-준비중-2026-12-28",
@@ -27493,7 +27493,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://hgru"
+    "applyUrl": "http://hgru",
+    "forecast": {
+      "tmn": -4.0,
+      "tmx": 2.0,
+      "morningTa": -3.2,
+      "pop": 60,
+      "sky": "눈",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-27 09:35"
+    }
   },
   {
     "id": "ro-2027-제11회-새해일출런-2027-01-01",
