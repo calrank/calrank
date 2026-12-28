@@ -27420,16 +27420,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "http://hgrun.kr/",
-    "forecast": {
-      "tmn": -2.0,
-      "tmx": 3.0,
-      "morningTa": -0.5,
-      "pop": 0,
-      "sky": "맑음",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-28 09:55"
-    }
+    "applyUrl": "http://hgrun.kr/"
   },
   {
     "id": "rr-2026-한강런-준비중-2026-12-28",
@@ -27502,16 +27493,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "http://www.roadrun.co.kr/schedule/list.php",
-    "applyUrl": "http://hgru",
-    "forecast": {
-      "tmn": -3.0,
-      "tmx": 2.0,
-      "morningTa": -1.5,
-      "pop": 0,
-      "sky": "맑음",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-28 09:55"
-    }
+    "applyUrl": "http://hgru"
   },
   {
     "id": "ro-2027-제11회-새해일출런-2027-01-01",
@@ -27537,7 +27519,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/"
+    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
+    "forecast": {
+      "tmn": -12.0,
+      "tmx": -6.0,
+      "morningTa": -11.5,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-29 04:57"
+    }
   },
   {
     "id": "ro-제19회-전국새해알몸마라톤-2027-01-03",
