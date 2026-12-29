@@ -3672,6 +3672,11 @@
       "permanent": true
     },
     {
+      "source": "/e/rr-%EC%A0%9C40%ED%9A%8Cutmbindex-itra%EC%A7%80%EB%A6%AC%EC%82%B0%ED%8A%B8%EB%A0%88%ED%82%B9-2027-08-15.html",
+      "destination": "/e/rr-%EC%A0%9C40%ED%9A%8Cutmbindex-itra-%EC%A7%80%EB%A6%AC%EC%82%B0%ED%8A%B8%EB%A0%88%ED%82%B9-2027-08-15.html",
+      "permanent": true
+    },
+    {
       "source": "/e/rr-%EC%A0%9C4%ED%9A%8C-%EB%AC%B8%EA%B2%BD-%EC%98%A4%EB%AF%B8%EC%9E%90%EB%9F%B0-2026-09-19.html",
       "destination": "/e/rm-%EC%A0%9C4%ED%9A%8C-%EB%AC%B8%EA%B2%BD-%EC%98%A4%EB%AF%B8%EC%9E%90%EB%9F%B0-2026-09-19.html",
       "permanent": true
@@ -4574,11 +4579,6 @@
     {
       "source": "/e/rw-%EC%A0%9C12%ED%9A%8C-%EC%B0%BD%EC%9B%90%ED%8A%B9%EB%A1%80%EC%8B%9C%EC%9E%A5%EB%B0%B0-%EA%B4%91%EB%A0%A4%EC%B2%9C%EB%A7%88%EB%9D%BC%ED%86%A4-2026-11-15.html",
       "destination": "/e/rr-%EC%A0%9C12%ED%9A%8C-%EC%B0%BD%EC%9B%90%ED%8A%B9%EB%A1%80%EC%8B%9C%EC%9E%A5%EB%B0%B0-%EA%B4%91%EB%A0%A4%EC%B2%9C%EB%A7%88%EB%9D%BC%ED%86%A4-2026-11-15.html",
-      "permanent": true
-    },
-    {
-      "source": "/e/rw-%EC%A0%9C14%ED%9A%8C-%EA%B4%91%EB%AA%85%EC%8B%9C%EC%9E%A5%EB%B0%B0%EA%B1%B4%EA%B0%95%EB%8B%AC%EB%A6%AC%EA%B8%B0-2026-10-04.html",
-      "destination": "/e/rr-%EC%A0%9C14%ED%9A%8C-%EA%B4%91%EB%AA%85%EC%8B%9C%EC%9E%A5%EB%B0%B0%EA%B1%B4%EA%B0%95%EB%8B%AC%EB%A6%AC%EA%B8%B0-2026-10-04.html",
       "permanent": true
     }
   ]
