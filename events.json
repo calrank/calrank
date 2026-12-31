@@ -27648,7 +27648,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/"
+    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
+    "forecast": {
+      "tmn": -14.0,
+      "tmx": -7.0,
+      "morningTa": -11.6,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-31 10:38"
+    }
   },
   {
     "id": "ro-제19회-전국새해알몸마라톤-2027-01-03",
@@ -27673,7 +27682,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://r.dgrunner.co.kr/"
+    "applyUrl": "http://r.dgrunner.co.kr/",
+    "forecast": {
+      "tmn": -8.0,
+      "tmx": 1.0,
+      "morningTa": -8.0,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2026-12-31 10:38"
+    }
   },
   {
     "id": "rr-2027-네버스탑-1500k-돌파-팀-마라톤-2027-01-04",
