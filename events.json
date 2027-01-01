@@ -27661,16 +27661,7 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://www.runneron.com/marathon",
-    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/",
-    "forecast": {
-      "tmn": -14.0,
-      "tmx": -7.0,
-      "morningTa": -11.6,
-      "pop": 0,
-      "sky": "맑음",
-      "src": "KMA 단기예보",
-      "asOf": "2026-12-31 10:38"
-    }
+    "applyUrl": "http://www.xn--zl2bt5ndwfh3g20k.kr/"
   },
   {
     "id": "ro-제19회-전국새해알몸마라톤-2027-01-03",
@@ -27698,12 +27689,12 @@
     "applyUrl": "http://r.dgrunner.co.kr/",
     "forecast": {
       "tmn": -8.0,
-      "tmx": 1.0,
-      "morningTa": -8.0,
+      "tmx": 2.0,
+      "morningTa": -7.4,
       "pop": 0,
       "sky": "맑음",
       "src": "KMA 단기예보",
-      "asOf": "2026-12-31 10:38"
+      "asOf": "2027-01-02 02:16"
     }
   },
   {
@@ -27750,7 +27741,16 @@
     "saves": 0,
     "savesTrend7d": 0,
     "sourceUrl": "https://runningmap.kr",
-    "applyUrl": "http://comport.kr/sub/NEVERSTOP/index.html"
+    "applyUrl": "http://comport.kr/sub/NEVERSTOP/index.html",
+    "forecast": {
+      "tmn": -8.0,
+      "tmx": -1.0,
+      "morningTa": -5.4,
+      "pop": 0,
+      "sky": "맑음",
+      "src": "KMA 단기예보",
+      "asOf": "2027-01-02 02:16"
+    }
   },
   {
     "id": "rr-2027-서울-불암산트레일-2027-01-09",
